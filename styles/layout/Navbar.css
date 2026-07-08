@@ -1,0 +1,283 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+  position:sticky;
+  top:0;
+  z-index:1000;
+
+  width:100%;
+
+  background:#D4AF37;
+
+  box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.nav-container{
+
+  width:min(1400px,92%);
+
+  margin:auto;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  padding:16px 0;
+
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:12px;
+
+  text-decoration:none;
+
+  color:#fff;
+
+}
+
+.logo span{
+
+  font-family:"Playfair Display",serif;
+
+  font-size:30px;
+
+  font-weight:600;
+
+  line-height:1;
+
+}
+
+.logo img{
+
+  object-fit:contain;
+
+}
+
+/* ===========================
+   NAV LINKS
+=========================== */
+
+.nav{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:34px;
+
+}
+
+.nav a{
+
+  text-decoration:none;
+
+  color:#fff;
+
+  font-size:17px;
+
+  font-weight:500;
+
+  transition:.3s ease;
+
+  position:relative;
+
+}
+
+.nav a:hover{
+
+  color:#111;
+
+}
+
+.nav a.active{
+
+  color:#111;
+
+  font-weight:700;
+
+}
+
+/* Underline Animation */
+
+.nav a::after{
+
+  content:"";
+
+  position:absolute;
+
+  left:0;
+
+  bottom:-6px;
+
+  width:0;
+
+  height:2px;
+
+  background:#111;
+
+  transition:.3s;
+
+}
+
+.nav a:hover::after,
+
+.nav a.active::after{
+
+  width:100%;
+
+}
+
+/* ===========================
+   MENU BUTTON
+=========================== */
+
+.menu-btn{
+
+  display:none;
+
+  border:none;
+
+  background:transparent;
+
+  font-size:30px;
+
+  cursor:pointer;
+
+  color:#111;
+
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media (max-width:992px){
+
+  .logo span{
+
+    font-size:24px;
+
+  }
+
+  .nav{
+
+    gap:22px;
+
+  }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:768px){
+
+  .menu-btn{
+
+    display:block;
+
+  }
+
+  .nav{
+
+    position:absolute;
+
+    top:76px;
+
+    left:0;
+
+    width:100%;
+
+    background:#111;
+
+    display:none;
+
+    flex-direction:column;
+
+    gap:24px;
+
+    padding:30px;
+
+    text-align:center;
+
+  }
+
+  .nav.active{
+
+    display:flex;
+
+  }
+
+  .nav a{
+
+    color:#fff;
+
+    font-size:18px;
+
+  }
+
+  .nav a.active{
+
+    color:#D4AF37;
+
+  }
+
+  .nav a:hover{
+
+    color:#D4AF37;
+
+  }
+
+  .logo span{
+
+    font-size:22px;
+
+  }
+
+}
+
+/* ===========================
+   SMALL DEVICES
+=========================== */
+
+@media (max-width:480px){
+
+  .nav-container{
+
+    width:94%;
+
+  }
+
+  .logo img{
+
+    width:40px;
+
+    height:40px;
+
+  }
+
+  .logo span{
+
+    font-size:18px;
+
+  }
+
+}

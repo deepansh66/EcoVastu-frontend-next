@@ -1,0 +1,445 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap");
+
+/* =====================================================
+   APPOINTMENT PAGE
+===================================================== */
+
+.appointment-section{
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:70px;
+
+    padding:120px 7%;
+
+    background-image:
+    linear-gradient(
+        rgba(94,91,91,.88),
+        rgba(132,129,129,.88)
+    ),
+    url("https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=2070&auto=format&fit=crop");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+}
+
+/* =====================================================
+   LEFT
+===================================================== */
+
+.appointment-left{
+
+    flex:1;
+
+    min-width:320px;
+
+}
+
+.appointment-left h1{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:72px;
+
+    font-weight:500;
+
+    line-height:1.05;
+
+    color:#FFFFFF;
+
+    margin-bottom:28px;
+
+}
+
+.appointment-left h1 span{
+
+    color:#C9A96E;
+
+}
+
+.appointment-description{
+
+    max-width:650px;
+
+    color:#FFFFFF;
+
+    font-size:19px;
+
+    line-height:1.9;
+
+    margin-bottom:40px;
+
+    font-family:"DM Sans",sans-serif;
+
+}
+
+/* =====================================================
+   FEATURES
+===================================================== */
+
+.appointment-features{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:18px;
+
+}
+
+.feature-box{
+
+    padding:16px 22px;
+
+    border-radius:40px;
+
+    background:rgba(255,255,255,.75);
+
+    border:1px solid rgba(201,169,110,.18);
+
+    color:#6B4F1D;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.feature-box:hover{
+
+    transform:translateY(-4px);
+
+    background:#FFFFFF;
+
+}
+
+/* =====================================================
+   RIGHT
+===================================================== */
+
+.appointment-right{
+
+    flex:1;
+
+    min-width:340px;
+
+}
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.appointment-form{
+
+    background:rgba(255,255,255,.88);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:22px;
+
+    padding:45px;
+
+    border:1px solid rgba(201,169,110,.14);
+
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+.appointment-form h2{
+
+    text-align:center;
+
+    color:#071A33;
+
+    font-family:"Playfair Display",serif;
+
+    font-size:34px;
+
+    margin-bottom:8px;
+
+}
+
+.appointment-form input,
+.appointment-form select{
+
+    width:100%;
+
+    padding:18px;
+
+    border-radius:14px;
+
+    border:1px solid #E5E7EB;
+
+    background:#FAFAFA;
+
+    outline:none;
+
+    font-size:16px;
+
+    transition:.3s;
+
+    font-family:"DM Sans",sans-serif;
+
+}
+
+.appointment-form input:focus,
+.appointment-form select:focus{
+
+    border-color:#C9A96E;
+
+    background:#FFFFFF;
+
+    box-shadow:0 0 0 4px rgba(201,169,110,.12);
+
+}
+
+.appointment-form button{
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:18px;
+
+    background:#C9A96E;
+
+    color:#FFFFFF;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.appointment-form button:hover{
+
+    background:#B88932;
+
+    transform:translateY(-3px);
+
+}
+
+.appointment-form button:disabled{
+
+    opacity:.7;
+
+    cursor:not-allowed;
+
+    transform:none;
+
+}
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.success-message{
+
+    text-align:center;
+
+    color:#15803D;
+
+    font-weight:600;
+
+}
+
+.error-message{
+
+    text-align:center;
+
+    color:#DC2626;
+
+    font-weight:600;
+
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media(max-width:992px){
+
+.appointment-section{
+
+flex-direction:column;
+
+padding:90px 6%;
+
+gap:50px;
+
+background-attachment:scroll;
+
+}
+
+.appointment-left,
+.appointment-right{
+
+width:100%;
+
+max-width:100%;
+
+}
+
+.appointment-left{
+
+text-align:center;
+
+}
+
+.appointment-left h1{
+
+font-size:54px;
+
+}
+
+.appointment-description{
+
+max-width:100%;
+
+font-size:18px;
+
+}
+
+.appointment-features{
+
+justify-content:center;
+
+}
+
+.appointment-form{
+
+max-width:650px;
+
+margin:auto;
+
+}
+
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:768px){
+
+.appointment-section{
+
+padding:70px 5%;
+
+gap:40px;
+
+}
+
+.appointment-left h1{
+
+font-size:40px;
+
+line-height:1.15;
+
+}
+
+.appointment-description{
+
+font-size:16px;
+
+}
+
+.appointment-features{
+
+flex-direction:column;
+
+}
+
+.feature-box{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.appointment-form{
+
+padding:30px;
+
+}
+
+.appointment-form h2{
+
+font-size:28px;
+
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form button{
+
+padding:16px;
+
+font-size:15px;
+
+}
+
+}
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media(max-width:480px){
+
+.appointment-section{
+
+padding:60px 4%;
+
+}
+
+.appointment-left h1{
+
+font-size:32px;
+
+}
+
+.appointment-description{
+
+font-size:15px;
+
+}
+
+.appointment-form{
+
+padding:24px;
+
+}
+
+.appointment-form h2{
+
+font-size:24px;
+
+}
+
+}

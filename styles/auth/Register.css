@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap");
+
+.register-section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:80px;
+    padding:110px 7%;
+    background:linear-gradient(135deg,#faf7f2,#f3ede4);
+}
+
+.register-left{
+    flex:1;
+}
+
+.register-left h1{
+    font-family:"Playfair Display",serif;
+    font-size:72px;
+    margin-bottom:28px;
+    color:#111827;
+}
+
+.register-left h1 span{
+    color:#C9A96E;
+}
+
+.register-description{
+    max-width:650px;
+    font-size:18px;
+    line-height:1.9;
+    color:#4B5563;
+    margin-bottom:40px;
+}
+
+.register-features{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+}
+
+.register-feature{
+    padding:16px 22px;
+    border-radius:40px;
+    background:#fff;
+    color:#6B4F1D;
+    font-weight:600;
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+}
+
+.register-right{
+    flex:1;
+    min-width:340px;
+}
+
+.register-form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    padding:45px;
+    background:rgba(255,255,255,.9);
+    border-radius:22px;
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+}
+
+.register-form h2{
+    text-align:center;
+    font-family:"Playfair Display",serif;
+    color:#071A33;
+}
+
+.register-form input{
+    padding:18px;
+    border-radius:12px;
+    border:1px solid #E5E7EB;
+    outline:none;
+}
+
+.register-form input:focus{
+    border-color:#C9A96E;
+    box-shadow:0 0 0 4px rgba(201,169,110,.12);
+}
+
+.register-form button{
+    padding:18px;
+    border:none;
+    border-radius:12px;
+    background:#C9A96E;
+    color:#fff;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.register-form button:hover{
+    background:#B88932;
+}
+
+.otp-btn{
+    background:#071A33 !important;
+}
+
+.otp-btn:hover{
+    background:#102B4D !important;
+}
+
+.register-message{
+    text-align:center;
+    color:#B88932;
+}
+
+.register-footer{
+    text-align:center;
+}
+
+.login-link{
+    color:#C9A96E;
+    text-decoration:none;
+    font-weight:600;
+}
+
+@media(max-width:992px){
+
+.register-section{
+flex-direction:column;
+padding:90px 6%;
+}
+
+.register-left{
+text-align:center;
+}
+
+.register-features{
+justify-content:center;
+}
+
+.register-left h1{
+font-size:52px;
+}
+
+}
+
+@media(max-width:768px){
+
+.register-left h1{
+font-size:42px;
+}
+
+.register-description{
+font-size:16px;
+}
+
+.register-form{
+padding:30px;
+}
+
+}
+
+@media(max-width:480px){
+
+.register-left h1{
+font-size:34px;
+}
+
+.register-feature{
+width:100%;
+text-align:center;
+}
+
+.register-form{
+padding:24px;
+}
+
+}
