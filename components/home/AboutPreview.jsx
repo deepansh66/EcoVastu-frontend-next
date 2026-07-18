@@ -12,7 +12,7 @@ export default function AboutPreview() {
       <div className="about-image">
 
         <Image
-          src="/about/about-home.jfif"
+          src="/about/about-home.webp"
           alt="EcoVastu Spaces"
           width={600}
           height={700}

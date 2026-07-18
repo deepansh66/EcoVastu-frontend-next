@@ -7,7 +7,7 @@ const blogs = [
   {
     id: 1,
     title: "Vastu Consultant in Punjab: Complete Guide",
-    image: "/blog/blog1.jfif",
+    image: "/blog/blog1.webp",
     description:
       "Learn how professional Vastu consultation can improve residential and commercial spaces.",
     slug: "/blog",
@@ -15,7 +15,7 @@ const blogs = [
   {
     id: 2,
     title: "South Facing House Vastu Explained",
-    image: "/blog/blog2.jfif",
+    image: "/blog/blog2.webp",
     description:
       "Understand common myths, practical tips, and Vastu recommendations for south-facing homes.",
     slug: "/blog",
@@ -23,7 +23,7 @@ const blogs = [
   {
     id: 3,
     title: "5 Common Vastu Mistakes to Avoid",
-    image: "/blog/blog3.jfif",
+    image: "/blog/blog3.webp",
     description:
       "Discover the most common planning mistakes and how to avoid them while designing your home.",
     slug: "/blog",

@@ -7,7 +7,7 @@ const services = [
 
   {
     title: "Residential Vastu",
-    image: "/services/residential.jfif",
+    image: "/services/residential.webp",
     description:
       "Professional Vastu consultation for homes, villas and apartments.",
     link: "/services",
@@ -15,7 +15,7 @@ const services = [
 
   {
     title: "Commercial Vastu",
-    image: "/services/commercial.jfif",
+    image: "/services/commercial.webp",
     description:
       "Planning solutions for offices, showrooms, factories and businesses.",
     link: "/services",
@@ -23,7 +23,7 @@ const services = [
 
   {
     title: "Architecture Planning",
-    image: "/services/architecture.jfif",
+    image: "/services/architecture.webp",
     description:
       "Modern architectural planning integrated with Vastu principles.",
     link: "/services",
@@ -31,7 +31,7 @@ const services = [
 
   {
     title: "Interior Design",
-    image: "/services/interior.jfif",
+    image: "/services/interior.webp",
     description:
       "Functional, elegant and harmonious interior planning for every space.",
     link: "/services",
