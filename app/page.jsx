@@ -1,21 +1,21 @@
-import HeroSection from "@/components/home/Hero";
-import SplitSection from "@/components/home/ServicesSplit";
+import Hero from "@/components/home/Hero";
+import AboutPreview from "@/components/home/AboutPreview";
+import ServicesSection from "@/components/home/ServicesSection";
+import WhyChooseUs from "@/components/home/WhyChooseUs";
+import Testimonials from "@/components/home/Testimonials";
+import LatestBlogs from "@/components/home/LatestBlogs";
+import HomeFAQ from "@/components/home/HomeFAQ"; // ← Add this line
 
-export const metadata = {
-  title: "EcoVastu Spaces | Vastu Consultant in Punjab",
-  description:
-    "Professional Vastu consultation for homes, offices, commercial spaces and new construction. EcoVastu Spaces provides expert guidance across Punjab and Pan India.",
-};
-
-export default function HomePage() {
+export default function Home() {
   return (
     <>
-      <HeroSection />
-
-      <SplitSection />
-
-
-
+      <Hero />
+      <AboutPreview />
+      <ServicesSection />
+      <WhyChooseUs />
+      <Testimonials />
+      <LatestBlogs />
+      <HomeFAQ /> 
     </>
   );
 }

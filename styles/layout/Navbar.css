@@ -281,3 +281,40 @@
   }
 
 }
+/* Google Translate */
+
+#google_translate_element{
+
+    margin-left:20px;
+
+}
+
+.goog-te-gadget{
+
+    font-size:14px !important;
+
+}
+
+.goog-te-gadget-simple{
+
+    border:none !important;
+
+    border-radius:8px;
+
+    padding:8px 12px;
+
+    background:#fff;
+
+}
+
+.goog-te-gadget-simple img{
+
+    display:none;
+
+}
+
+.goog-te-gadget-simple span{
+
+    color:#222 !important;
+
+}

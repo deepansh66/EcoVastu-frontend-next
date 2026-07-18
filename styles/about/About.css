@@ -260,7 +260,7 @@
 
     max-width:500px;
 
-    color:#FAFAF7;
+    color:#FAFAF7 !important;
 
     font-size:36px;
 
@@ -271,6 +271,7 @@
     font-family:"Cormorant Garamond",serif;
 
 }
+
 /* =========================================================
    STATS
 ========================================================= */
@@ -1009,9 +1010,9 @@ width:100%;
 min-height:360px;
 padding:30px;
 }
-.hero-quote{
+/* .hero-quote{
 font-size:24px;
-}
+} */
 .year-badge{
 font-size:22px;
 padding:12px 18px;

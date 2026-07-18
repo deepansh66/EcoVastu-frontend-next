@@ -1,5 +1,5 @@
 import Link from "next/link";
-import "../../styles/home/Hero.css";
+import "@/styles/home/Hero.css";
 
 export default function Hero() {
   return (

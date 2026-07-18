@@ -1,0 +1,117 @@
+.why-section{
+
+    max-width:1300px;
+
+    margin:120px auto;
+
+    padding:0 20px;
+
+}
+
+.why-heading{
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:auto;
+
+    margin-bottom:70px;
+
+}
+
+.why-heading h2{
+
+    font-size:48px;
+
+    margin:20px 0;
+
+    color:#222;
+
+}
+
+.why-heading p{
+
+    font-size:18px;
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+
+.why-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:35px;
+
+}
+
+.why-card{
+
+    background:#fff;
+
+    padding:45px;
+
+    border-radius:24px;
+
+    text-align:center;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.why-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.why-card img{
+
+    margin-bottom:25px;
+
+}
+
+.why-card h3{
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+}
+
+.why-card p{
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+
+@media(max-width:900px){
+
+.why-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.why-heading h2{
+
+font-size:38px;
+
+}
+
+.why-card{
+
+padding:35px;
+
+}
+
+}

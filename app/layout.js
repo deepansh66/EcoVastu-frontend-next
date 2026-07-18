@@ -1,6 +1,6 @@
 import "@/styles/globals/globals.css";
 import "@/styles/globals/animations.css";
-
+import GoogleTranslate from "@/components/ui/GoogleTranslate";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 

@@ -3,27 +3,27 @@ import Link from "next/link";
 import "@/styles/layout/Footer.css";
 
 export default function Footer() {
-
   return (
-
     <footer className="footer">
 
       <div className="footer-container">
 
-        <h2>
+        <div className="footer-brand">
 
-          EcoVastu Spaces
+          <h2>EcoVastu Spaces</h2>
 
-        </h2>
+          <p>
+            Professional Vastu Consultation,
+            Architecture & Interior Planning.
+            Helping families and businesses
+            create harmonious living and working spaces.
+          </p>
 
-        <p>
-
-          Professional Vastu Consultation,
-          Architecture & Interior Planning.
-
-        </p>
+        </div>
 
         <div className="footer-links">
+
+          <h3>Quick Links</h3>
 
           <Link href="/">Home</Link>
 
@@ -31,11 +31,29 @@ export default function Footer() {
 
           <Link href="/services">Services</Link>
 
+          <Link href="/blog">Blog</Link>
+
           <Link href="/contact">Contact</Link>
 
         </div>
 
-        <p className="copyright">
+        <div className="footer-contact">
+
+          <h3>Contact</h3>
+
+          <p>📍 Punjab, India</p>
+
+          <p>📞 +91 77107 88800</p>
+
+          <p>✉️ ecovastuspaces@gmail.com</p>
+
+        </div>
+
+      </div>
+
+      <div className="footer-bottom">
+
+        <p>
 
           © {new Date().getFullYear()} EcoVastu Spaces.
           All Rights Reserved.
@@ -45,7 +63,5 @@ export default function Footer() {
       </div>
 
     </footer>
-
   );
-
 }

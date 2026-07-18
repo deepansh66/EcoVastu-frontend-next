@@ -1,0 +1,338 @@
+/* ==========================
+   HOME FAQ
+========================== */
+
+.home-faq{
+    padding:120px 20px;
+    background:#faf9f6;
+}
+
+.home-faq-container{
+    max-width:900px;
+    margin:auto;
+}
+
+/* ==========================
+   Reveal Animation
+========================== */
+
+.faq-reveal{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all .8s ease;
+}
+
+.faq-reveal.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ==========================
+   Header
+========================== */
+
+.home-faq-top{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.faq-eyebrow{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    background:#f4ead7;
+
+    color:#b48b39;
+
+    font-size:.85rem;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:18px;
+}
+
+.home-faq-top h2{
+
+    font-size:48px;
+
+    font-weight:700;
+
+    color:#1f2937;
+
+    line-height:1.25;
+
+    margin-bottom:20px;
+}
+
+.home-faq-top h2 span{
+
+    color:#c9a96e;
+}
+
+.faq-description{
+
+    max-width:650px;
+
+    margin:auto;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#6b7280;
+}
+
+/* ==========================
+   FAQ List
+========================== */
+
+.home-faq-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+/* ==========================
+   FAQ Card
+========================== */
+
+.home-faq-item{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 30px rgba(0,0,0,.06);
+
+    transition:.3s ease;
+}
+
+.home-faq-item:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   Question
+========================== */
+
+.home-faq-question{
+
+    width:100%;
+
+    border:none;
+
+    background:transparent;
+
+    padding:26px 30px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    text-align:left;
+}
+
+.home-faq-question h3{
+
+    font-size:20px;
+
+    font-weight:600;
+
+    color:#222;
+
+    line-height:1.5;
+
+    margin:0;
+
+    padding-right:20px;
+}
+
+.home-faq-question span{
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+    background:#f7f7f7;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    color:#c9a96e;
+
+    flex-shrink:0;
+
+    transition:.3s;
+}
+
+/* ==========================
+   Answer
+========================== */
+
+.home-faq-answer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:max-height .4s ease;
+}
+
+.home-faq-answer.open{
+
+    max-height:500px;
+}
+
+.home-faq-answer-inner{
+
+    padding:0 30px 28px;
+}
+
+.home-faq-answer p{
+
+    color:#6b7280;
+
+    line-height:1.9;
+
+    font-size:17px;
+
+    margin:0;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+.home-faq-footer{
+
+    text-align:center;
+
+    margin-top:50px;
+}
+
+.home-faq-footer a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    text-decoration:none;
+
+    color:#c9a96e;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.home-faq-footer a:hover{
+
+    color:#222;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width:992px){
+
+.home-faq{
+
+padding:100px 20px;
+
+}
+
+.home-faq-top h2{
+
+font-size:38px;
+
+}
+
+}
+
+@media (max-width:768px){
+
+.home-faq{
+
+padding:80px 18px;
+
+}
+
+.home-faq-top h2{
+
+font-size:30px;
+
+}
+
+.faq-description{
+
+font-size:16px;
+
+}
+
+.home-faq-question{
+
+padding:22px;
+
+}
+
+.home-faq-question h3{
+
+font-size:18px;
+
+}
+
+.home-faq-answer-inner{
+
+padding:0 22px 22px;
+
+}
+
+.home-faq-answer p{
+
+font-size:16px;
+
+}
+
+.home-faq-question span{
+
+width:34px;
+
+height:34px;
+
+font-size:24px;
+
+}
+
+}

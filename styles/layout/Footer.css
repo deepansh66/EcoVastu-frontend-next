@@ -1,0 +1,168 @@
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.footer{
+
+    background:#1f1f1f;
+    color:#fff;
+    margin-top:100px;
+
+}
+
+.footer-container{
+
+    max-width:1200px;
+    margin:auto;
+    padding:70px 20px;
+
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:60px;
+
+}
+
+.footer-brand h2{
+
+    font-size:34px;
+    color:#C9A96E;
+    margin-bottom:20px;
+
+}
+
+.footer-brand p{
+
+    color:#d6d6d6;
+    line-height:1.9;
+    font-size:17px;
+
+}
+
+.footer-links,
+.footer-contact{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.footer-links h3,
+.footer-contact h3{
+
+    font-size:22px;
+    margin-bottom:20px;
+    color:#C9A96E;
+
+}
+
+.footer-links a{
+
+    color:#d6d6d6;
+    margin-bottom:14px;
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:#C9A96E;
+    padding-left:6px;
+
+}
+
+.footer-contact p{
+
+    color:#d6d6d6;
+    margin-bottom:16px;
+    line-height:1.8;
+
+}
+
+/* =======================================
+   Bottom
+======================================= */
+
+.footer-bottom{
+
+    border-top:1px solid rgba(255,255,255,.1);
+
+    text-align:center;
+
+    padding:25px 20px;
+
+}
+
+.footer-bottom p{
+
+    color:#bfbfbf;
+    font-size:15px;
+
+}
+
+/* =======================================
+   Responsive
+======================================= */
+
+@media(max-width:992px){
+
+.footer-container{
+
+grid-template-columns:1fr;
+
+gap:40px;
+
+text-align:center;
+
+}
+
+.footer-links,
+.footer-contact{
+
+align-items:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.footer{
+
+margin-top:70px;
+
+}
+
+.footer-container{
+
+padding:50px 20px;
+
+}
+
+.footer-brand h2{
+
+font-size:28px;
+
+}
+
+.footer-links h3,
+.footer-contact h3{
+
+font-size:20px;
+
+}
+
+.footer-brand p,
+.footer-contact p,
+.footer-links a{
+
+font-size:16px;
+
+}
+
+.footer-bottom{
+
+padding:20px;
+
+}
+
+}

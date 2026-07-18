@@ -1,5 +1,5 @@
 "use client";
-
+import GoogleTranslate from "@/components/ui/GoogleTranslate";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
@@ -76,6 +76,7 @@ export default function Navbar() {
 
           ))}
 
+           <GoogleTranslate />          
         </nav>
 
         <button
