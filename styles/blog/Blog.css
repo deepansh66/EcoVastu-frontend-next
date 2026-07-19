@@ -87,6 +87,7 @@ html{
 .blog-overlay p{
     max-width:700px;
     font-size:20px;
+    color: white;
     line-height:1.8;
     opacity:.95;
 }

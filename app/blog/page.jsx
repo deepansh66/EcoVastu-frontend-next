@@ -102,793 +102,758 @@ export default function BlogPage() {
         }}
       />
 
-      {/* Hero */}
+{/* Hero */}
 
-      <section className="blog-hero">
+<section className="blog-hero">
 
-        <Image
-          src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=2070&auto=format&fit=crop"
-          alt="EcoVastu Blog"
-          fill
-          priority
-          className="blog-hero-image"
-        />
+  <Image
+    src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=2070&auto=format&fit=crop"
+    alt="EcoVastu Blog"
+    fill
+    priority
+    className="blog-hero-image"
+  />
 
-        <div className="blog-overlay">
+  <div className="blog-overlay">
 
-          <span>
-            Knowledge Hub
-          </span>
-
-          <h1>
-
-            EcoVastu Spaces Blog
-
-          </h1>
-
-          <p>
-
-            Practical articles on Vastu,
-            Architecture &
-            Interior Design.
-
-          </p>
-
-        </div>
-
-      </section>
-
-      {/* Breadcrumb */}
-
-      <nav className="breadcrumb">
-
-        <Link href="/">
-          Home
-        </Link>
-
-        <span>/</span>
-
-        <span>
-          Blog
-        </span>
-
-      </nav>
-
-      {/* ===========================
-          BLOG LIST
-      =========================== */}
-
-      <section className="blog-list">
-
-        {/* BLOG CARD 1 */}
-
-        <div className="blog-card">
-
-          <Image
-            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop"
-            alt="Vastu Consultant Punjab"
-            width={500}
-            height={300}
-          />
-
-          <div>
-
-            <span className="blog-date">
-
-              May 25, 2026 • 6 min read
-
-            </span>
-
-            <h2>
-
-              Vastu Consultant Punjab
-
-            </h2>
-
-            <p>
-
-              Learn five important things
-              before hiring a Vastu consultant.
-
-            </p>
-
-            <a href="#vastu-consultant">
-
-              Read Article ↓
-
-            </a>
-
-          </div>
-
-        </div>
-
-        {/* BLOG CARD 2 */}
-
-        <div className="blog-card">
-
-          <Image
-            src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=2070&auto=format&fit=crop"
-            alt="South Facing House Vastu"
-            width={500}
-            height={300}
-          />
-
-          <div>
-
-            <span className="blog-date">
-
-              July 2026 • 10 min read
-
-            </span>
-
-            <h2>
-
-              South Facing House Vastu
-
-            </h2>
-
-            <p>
-
-              Is a south-facing house really
-              bad? Learn the myths, facts
-              and professional assessment.
-
-            </p>
-
-            <a href="#south-facing">
-
-              Read Article ↓
-
-            </a>
-
-          </div>
-
-        </div>
-
-      </section>
-
-      {/* ===========================
-          BLOG ARTICLE 1
-      =========================== */}
-
-      <article
-        id="vastu-consultant"
-        className="blog-content"
-      >
-
-      <header className="single-blog-header">
-
-    <span className="blog-category">
-      Vastu Consultation
+    <span>
+      Knowledge Hub
     </span>
 
-    <h2>
-      Vastu Consultant Punjab – Professional Consultation Checklist
-    </h2>
+    <h1>
+      EcoVastu Spaces Blog
+    </h1>
 
-    <div className="blog-meta">
+    <p>
+      Vastu, Architecture aur Interior Design se jude practical aur
+      professional articles.
+    </p>
 
-      <span>📅 May 25, 2026</span>
+  </div>
 
-      <span>⏱ 6 min read</span>
+</section>
 
-      <span>🔄 Updated July 2026</span>
+{/* Breadcrumb */}
 
-    </div>
+<nav className="breadcrumb">
+
+  <Link href="/">
+    Home
+  </Link>
+
+  <span>/</span>
+
+  <span>
+    Blog
+  </span>
+
+</nav>
+
+{/* BLOG LIST */}
+
+<section className="blog-list">
+
+  <div className="blog-card">
 
     <Image
       src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop"
-      alt="Professional Vastu Consultant in Punjab"
-      width={1200}
-      height={650}
-      className="blog-feature-image"
+      alt="Vastu Consultant Punjab"
+      width={500}
+      height={300}
     />
 
-  </header>
+    <div>
 
-  <div className="table-of-contents">
+      <span className="blog-date">
+        25 May 2026 • 6 min read
+      </span>
 
-    <h3>
-      Table of Contents
-    </h3>
+      <h2>
+        Punjab Mein Vastu Consultant Kaise Chune?
+      </h2>
 
-    <ul>
+      <p>
+        Professional Vastu Consultant hire karne se pehle dhyan rakhne
+        wali 5 important baatein.
+      </p>
 
-      <li>
-        <a href="#importance">
-          Why Choosing the Right Consultant Matters
-        </a>
-      </li>
-
-      <li>
-        <a href="#point1">
-          1. Site Visit
-        </a>
-      </li>
-
-      <li>
-        <a href="#point2">
-          2. Architectural Background
-        </a>
-      </li>
-
-      <li>
-        <a href="#point3">
-          3. Written Report
-        </a>
-      </li>
-
-      <li>
-        <a href="#point4">
-          4. Demolition Recommendations
-        </a>
-      </li>
-
-      <li>
-        <a href="#point5">
-          5. Senior Expert Involvement
-        </a>
-      </li>
-
-    </ul>
-
-  </div>
-
-  <section id="importance">
-
-    <p className="lead">
-
-      Today, almost every city in Punjab has several Vastu consultants.
-      Some offer online consultations, some work through referrals,
-      while others provide advice over a simple phone call.
-
-    </p>
-
-    <p>
-
-      However, building a home is usually a once-in-a-lifetime
-      investment. A single planning mistake can lead to unnecessary
-      expenses, redesign work and years of inconvenience.
-
-    </p>
-
-    <blockquote>
-
-      Choosing the right Vastu consultant is not just about following
-      traditional principles—it is about making informed decisions
-      before construction begins.
-
-    </blockquote>
-
-
-  </section>
-  <section id="point1">
-
-    <h3>
-
-      1. Does the Consultant Conduct a Site Visit?
-
-    </h3>
-
-    <p>
-
-      A professional consultation should begin with a proper
-      understanding of the property itself.
-
-    </p>
-
-    <p>
-
-      During a site visit, factors such as orientation,
-      surroundings, natural light,
-      neighbouring structures,
-      access roads and site conditions
-      can be evaluated before
-      recommendations are made.
-
-    </p>
-
-    <div className="highlight-box">
-
-      A recommendation given without
-      understanding the actual property
-      is often incomplete.
+      <a href="#vastu-consultant">
+        Article Padhein ↓
+      </a>
 
     </div>
 
-  </section>
+  </div>
 
-  <section id="point2">
+  <div className="blog-card">
 
-    <h3>
+    <Image
+      src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=2070&auto=format&fit=crop"
+      alt="South Facing House Vastu"
+      width={500}
+      height={300}
+    />
 
-      2. Does the Consultant Understand Architecture?
+    <div>
 
-    </h3>
+      <span className="blog-date">
+        July 2026 • 10 min read
+      </span>
 
-    <p>
+      <h2>
+        South Facing House Vastu
+      </h2>
 
-      Vastu and Architecture should complement
-      each other.
+      <p>
+        Kya South Facing House sach mein bura hota hai?
+        Myths, facts aur practical assessment samjhiye.
+      </p>
 
-    </p>
+      <a href="#south-facing">
+        Article Padhein ↓
+      </a>
 
-    <p>
-
-      A consultant who understands
-      planning, circulation,
-      ventilation,
-      daylight and functionality
-      can recommend practical solutions
-      instead of unrealistic changes.
-
-    </p>
-
-    <p>
-
-      The objective should always be to
-      create a home that is both
-      comfortable and functional.
-
-    </p>
-
-  </section>
-
-  <section id="point3">
-
-    <h3>
-
-      3. Do You Receive a Written Report?
-
-    </h3>
-
-    <p>
-
-      Every recommendation should be
-      properly documented.
-
-    </p>
-
-    <p>
-
-      A written report provides
-      clarity for homeowners,
-      architects and contractors.
-
-    </p>
-
-    <p>
-
-      It also prevents confusion during
-      the construction process.
-
-    </p>
-
-  </section>
-
-  <section id="point4">
-
-    <h3>
-
-      4. Does Every Recommendation End with Demolition?
-
-    </h3>
-
-    <p>
-
-      Good planning reduces the need
-      for unnecessary reconstruction.
-
-    </p>
-
-    <p>
-
-      Practical recommendations should
-      aim to improve the property while
-      respecting the client's budget,
-      timeline and existing conditions.
-
-    </p>
-
-  </section>
-
-  <section id="point5">
-
-    <h3>
-
-      5. Is the Senior Expert Personally Involved?
-
-    </h3>
-
-    <p>
-
-      Experience plays an important role
-      in analysing properties
-      and recommending practical solutions.
-
-    </p>
-
-    <p>
-
-      Ensure that the consultation is
-      handled by the experienced consultant
-      rather than being delegated entirely
-      to junior staff.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>
-
-      Final Thoughts
-
-    </h2>
-
-    <p>
-
-      Selecting the right Vastu consultant
-      should never be based only on
-      advertisements or social media popularity.
-
-    </p>
-
-    <p>
-
-      A thoughtful consultation combines
-      Vastu principles,
-      architectural planning,
-      functionality and
-      long-term practicality.
-
-    </p>
-
-  </section>
-
-  <div className="blog-button-wrapper">
-
-    <Link
-      href="https://wa.me/917710788800"
-      target="_blank"
-      className="blog-button"
-    >
-
-      Book Consultation
-
-    </Link>
+    </div>
 
   </div>
 
-      </article>
+</section>
+
+{/* ===========================
+BLOG ARTICLE 1
+=========================== */}
+
+<article
+  id="vastu-consultant"
+  className="blog-content"
+>
+
+<header className="single-blog-header">
+
+  <span className="blog-category">
+    Vastu Consultation
+  </span>
+
+  <h2>
+    Punjab Mein Professional Vastu Consultant Chunne Ki Complete Checklist
+  </h2>
+
+  <div className="blog-meta">
+
+    <span>📅 25 May 2026</span>
+
+    <span>⏱ 6 min read</span>
+
+    <span>🔄 Updated July 2026</span>
+
+  </div>
+
+  <Image
+    src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop"
+    alt="Professional Vastu Consultant in Punjab"
+    width={1200}
+    height={650}
+    className="blog-feature-image"
+  />
+
+</header>
+
+<div className="table-of-contents">
+
+  <h3>
+    Table of Contents
+  </h3>
+
+  <ul>
+
+    <li>
+      <a href="#importance">
+        Sahi Consultant Chunana Kyu Zaroori Hai?
+      </a>
+    </li>
+
+    <li>
+      <a href="#point1">
+        1. Site Visit
+      </a>
+    </li>
+
+    <li>
+      <a href="#point2">
+        2. Architecture Ki Knowledge
+      </a>
+    </li>
+
+    <li>
+      <a href="#point3">
+        3. Written Report
+      </a>
+    </li>
+
+    <li>
+      <a href="#point4">
+        4. Kya Har Solution Mein Tod-Phod Zaroori Hai?
+      </a>
+    </li>
+
+    <li>
+      <a href="#point5">
+        5. Senior Expert Khud Consultation Karte Hain?
+      </a>
+    </li>
+
+  </ul>
+
+</div>
+
+<section id="importance">
+
+  <p className="lead">
+
+    Aaj Punjab ke lagbhag har shehar mein kai Vastu Consultants available
+    hain. Kuch online consultation dete hain, kuch referral ke through
+    kaam karte hain aur kuch sirf phone par hi advice de dete hain.
+
+  </p>
+
+  <p>
+
+    Lekin ghar banana ya property kharidna zindagi ke sabse bade
+    investments mein se ek hota hai. Planning mein ek chhoti si galti bhi
+    future mein extra kharcha, redesign aur unnecessary pareshani ka
+    kaaran ban sakti hai.
+
+  </p>
+
+  <blockquote>
+
+    Sahi Vastu Consultant chunna sirf traditional principles follow
+    karna nahi hai. Yeh construction shuru hone se pehle soch samajhkar
+    sahi decision lena hai.
+
+  </blockquote>
+
+</section>
+
+<section id="point1">
+
+  <h3>
+
+    1. Kya Consultant Site Visit Karte Hain?
+
+  </h3>
+
+  <p>
+
+    Professional consultation ki shuruaat property ko achhi tarah samajhne
+    se honi chahiye.
+
+  </p>
+
+  <p>
+
+    Site visit ke dauran property ki direction, surroundings, natural
+    light, neighbouring buildings, access road aur overall site condition
+    ko observe karke hi recommendation deni chahiye.
+
+  </p>
+
+  <div className="highlight-box">
+
+    Property ko dekhe bina di gayi recommendation aksar incomplete hoti
+    hai.
+
+  </div>
+
+</section>
+
+<section id="point2">
+
+  <h3>
+
+    2. Kya Consultant Architecture Samajhte Hain?
+
+  </h3>
+
+  <p>
+
+    Vastu aur Architecture ek dusre ke complementary hone chahiye.
+
+  </p>
+
+  <p>
+
+    Jo consultant planning, circulation, ventilation, daylight aur
+    functionality samajhta hai, woh practical solutions de sakta hai
+    bina unrealistic changes suggest kiye.
+
+  </p>
+
+  <p>
+
+    Hamara objective hamesha aisa ghar banana hona chahiye jo comfortable,
+    functional aur practical ho.
+
+  </p>
+
+</section>
+
+<section id="point3">
+
+  <h3>
+
+    3. Kya Aapko Written Report Milti Hai?
+
+  </h3>
+
+  <p>
+
+    Har recommendation proper documentation ke saath honi chahiye.
+
+  </p>
+
+  <p>
+
+    Written report homeowners, architects aur contractors ke liye clear
+    guidance provide karti hai.
+
+  </p>
+
+  <p>
+
+    Isse construction ke dauran confusion bhi kam hota hai.
+
+  </p>
+
+</section>
+
+<section id="point4">
+
+  <h3>
+
+    4. Kya Har Recommendation Mein Tod-Phod Hi Solution Hai?
+
+  </h3>
+
+  <p>
+
+    Achhi planning unnecessary reconstruction ki need ko kam karti hai.
+
+  </p>
+
+  <p>
+
+    Practical recommendations ka purpose property ko improve karna hona
+    chahiye, client ke budget, timeline aur existing conditions ko dhyan
+    mein rakhte hue.
+
+  </p>
+
+</section>
+
+<section id="point5">
+
+  <h3>
+
+    5. Kya Senior Expert Khud Consultation Karte Hain?
+
+  </h3>
+
+  <p>
+
+    Experience property analyse karne aur practical solutions dene mein
+    bahut important role play karta hai.
+
+  </p>
+
+  <p>
+
+    Hamesha ensure karein ki consultation experienced consultant khud
+    handle kare, sirf junior staff ke through na ho.
+
+  </p>
+
+</section>
+
+<section>
+
+  <h2>
+
+    Final Thoughts
+
+  </h2>
+
+  <p>
+
+    Sirf advertisements ya social media popularity dekhkar Vastu
+    Consultant choose nahi karna chahiye.
+
+  </p>
+
+  <p>
+
+    Ek achhi consultation mein Vastu principles, architectural planning,
+    functionality aur long-term practicality ka balance hona zaroori hai.
+
+  </p>
+
+</section>
+
+<div className="blog-button-wrapper">
+
+  <Link
+    href="https://wa.me/917710788800"
+    target="_blank"
+    className="blog-button"
+  >
+
+    Consultation Book Karein
+
+  </Link>
+
+</div>
+
+</article>
 
       {/* ===========================
           BLOG ARTICLE 2
       =========================== */}
 
       <article
-        id="south-facing"
-        className="blog-content"
-      >
- <header className="single-blog-header">
+  id="south-facing"
+  className="blog-content"
+>
 
-    <span className="blog-category">
-      Vastu Planning
-    </span>
+<header className="single-blog-header">
 
-    <h2>
-      South Facing House Vastu – Myths, Facts & Practical Guide
-    </h2>
+  <span className="blog-category">
+    Vastu Planning
+  </span>
 
-    <div className="blog-meta">
+  <h2>
+    South Facing House Vastu – Myths, Facts aur Practical Guide
+  </h2>
 
-      <span>📅 July 15, 2026</span>
+  <div className="blog-meta">
 
-      <span>⏱ 12 min read</span>
+    <span>📅 15 July 2026</span>
 
-      <span>🔄 Updated July 2026</span>
+    <span>⏱ 12 min read</span>
 
-    </div>
-
-    <Image
-      src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=2070&auto=format&fit=crop"
-      alt="South Facing House Vastu"
-      width={1200}
-      height={650}
-      className="blog-feature-image"
-    />
-
-  </header>
-
-  <div className="table-of-contents">
-
-    <h3>Table of Contents</h3>
-
-    <ul>
-
-      <li>
-        <a href="#intro">
-          Introduction
-        </a>
-      </li>
-
-      <li>
-        <a href="#myth">
-          Is South Facing Really Bad?
-        </a>
-      </li>
-
-      <li>
-        <a href="#fear">
-          Why People Fear South Facing Houses
-        </a>
-      </li>
-
-      <li>
-        <a href="#framework">
-          EcoVastu Observation Framework
-        </a>
-      </li>
-
-      <li>
-        <a href="#plot-flat">
-          Plot vs Flat vs Existing Home
-        </a>
-      </li>
-
-      <li>
-        <a href="#science">
-          Building Science & Vastu
-        </a>
-      </li>
-
-      <li>
-        <a href="#checklist">
-          Practical Checklist
-        </a>
-      </li>
-
-      <li>
-        <a href="#conclusion">
-          Final Thoughts
-        </a>
-      </li>
-
-    </ul>
+    <span>🔄 Updated July 2026</span>
 
   </div>
 
-  <section id="intro">
+  <Image
+    src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=2070&auto=format&fit=crop"
+    alt="South Facing House Vastu"
+    width={1200}
+    height={650}
+    className="blog-feature-image"
+  />
 
-    <p className="lead">
+</header>
 
-      One of the most common questions people ask before buying
-      a property is:
+<div className="table-of-contents">
 
-    </p>
+  <h3>
+    Table of Contents
+  </h3>
 
-    <blockquote>
+  <ul>
 
-      "The house is south facing.
-      Should we reject it?"
+    <li>
+      <a href="#intro">
+        Introduction
+      </a>
+    </li>
 
-    </blockquote>
+    <li>
+      <a href="#myth">
+        Kya South Facing House Sach Mein Bura Hai?
+      </a>
+    </li>
 
-    <p>
+    <li>
+      <a href="#fear">
+        Log South Facing Ghar Se Kyun Darte Hain?
+      </a>
+    </li>
 
-      This question has influenced countless property decisions.
-      Many buyers immediately reject a home simply because of its
-      direction without evaluating the property's planning,
-      ventilation, natural light or overall functionality.
+    <li>
+      <a href="#framework">
+        EcoVastu Observation Framework
+      </a>
+    </li>
 
-    </p>
+    <li>
+      <a href="#plot-flat">
+        Plot vs Flat vs Existing Home
+      </a>
+    </li>
 
-    <p>
+    <li>
+      <a href="#science">
+        Building Science & Vastu
+      </a>
+    </li>
 
-      But is the direction alone enough to decide whether a house
-      is suitable for your family?
+    <li>
+      <a href="#checklist">
+        Practical Checklist
+      </a>
+    </li>
 
-    </p>
+    <li>
+      <a href="#conclusion">
+        Final Thoughts
+      </a>
+    </li>
 
-  </section>
+  </ul>
 
-  <section id="myth">
+</div>
 
-    <h3>
+<section id="intro">
 
-      Is a South Facing House Really Bad?
+  <p className="lead">
 
-    </h3>
+    Property kharidne se pehle sabse common sawaalon mein se ek hota hai:
 
-    <p>
+  </p>
 
-      The short answer is <strong>No.</strong>
+  <blockquote>
 
-    </p>
+    "Ghar South Facing hai.
+    Kya humein ise reject kar dena chahiye?"
 
-    <p>
-
-      A south-facing house is neither automatically good nor
-      automatically bad.
-
-    </p>
-
-    <p>
-
-      The actual living experience depends on multiple factors,
-      including planning,
-      room arrangement,
-      natural light,
-      ventilation,
-      shading,
-      surrounding environment
-      and how the space is used.
-
-    </p>
-
-    <div className="highlight-box">
-
-      Direction is only one observation.
-      It should never become the final verdict.
-
-    </div>
-
-  </section>
-
-  <section id="fear">
-
-    <h3>
-
-      Why Do People Fear South Facing Homes?
-
-    </h3>
-
-    <p>
-
-      Buying a home is one of the biggest financial decisions
-      most families ever make.
-
-    </p>
-
-    <p>
-
-      Because of that,
-      people naturally look for certainty.
-
-    </p>
-
-    <p>
-
-      When someone says,
-
-    </p>
-
-    <blockquote>
-
-      "Never buy a south-facing house."
-
-    </blockquote>
-
-    <p>
-
-      it sounds like a simple rule.
-
-      Unfortunately,
-      property planning is rarely that simple.
-
-    </p>
-
-    <p>
-
-      Good homes are created by thoughtful planning,
-      not by a single compass reading.
-
-    </p>
-
-  </section>
-
-  <section id="framework">
-
-    <h2>
-
-      The EcoVastu Observation Framework
-
-    </h2>
-
-    <p>
-
-      Instead of judging a property by direction alone,
-      we recommend evaluating every property through four
-      important observations.
-
-    </p>
-
-    <div className="framework-grid">
-
-      <div className="framework-card">
-
-        <h4>Orientation</h4>
-
-        <p>
-
-          Understand the exact direction,
-          surrounding context and sunlight exposure.
-
-        </p>
-
-      </div>
-
-      <div className="framework-card">
-
-        <h4>Layout</h4>
-
-        <p>
-
-          Study room arrangement,
-          circulation,
-          usability
-          and planning efficiency.
-
-        </p>
-
-      </div>
-
-      <div className="framework-card">
-
-        <h4>Environment</h4>
-
-        <p>
-
-          Observe ventilation,
-          heat behaviour,
-          natural light
-          and shading.
-
-        </p>
-
-      </div>
-
-      <div className="framework-card">
-
-        <h4>Lifestyle</h4>
-
-        <p>
-
-          Every family has different priorities.
-
-          A home should support the people
-          who live in it.
-
-        </p>
-
-      </div>
-
-    </div>
-
-  </section>
-  <section id="plot-flat">
-
-  <h2>
-
-    Every Property Requires a Different Assessment
-
-  </h2>
+  </blockquote>
 
   <p>
 
-    One of the biggest misconceptions about Vastu
-    is assuming that every south-facing property
-    should be evaluated in exactly the same way.
+    Ye ek aisa sawaal hai jisne hazaaron property decisions ko influence
+    kiya hai. Bahut se log sirf direction dekhkar hi ghar ko reject kar
+    dete hain, bina uski planning, ventilation, natural light ya overall
+    functionality ko evaluate kiye.
 
   </p>
 
   <p>
 
-    In reality, the assessment changes depending
-    on whether you are buying an empty plot,
-    an apartment,
-    or already living in an existing house.
+    Lekin kya sirf direction hi decide kar sakti hai ki koi ghar aapke
+    parivaar ke liye sahi hai ya nahi?
+
+  </p>
+
+</section>
+
+<section id="myth">
+
+  <h3>
+
+    Kya South Facing House Sach Mein Bura Hota Hai?
+
+  </h3>
+
+  <p>
+
+    Iska seedha jawab hai
+    <strong> Nahi.</strong>
+
+  </p>
+
+  <p>
+
+    South Facing House na to automatically accha hota hai aur na hi
+    automatically bura.
+
+  </p>
+
+  <p>
+
+    Ghar mein rehne ka actual experience kai factors par depend karta hai,
+    jaise planning, room arrangement, natural light, ventilation,
+    shading, surrounding environment aur available space ka practical use.
+
+  </p>
+
+  <div className="highlight-box">
+
+    Direction sirf ek observation hai.
+
+    Isi ke basis par final decision kabhi nahi lena chahiye.
+
+  </div>
+
+</section>
+
+<section id="fear">
+
+  <h3>
+
+    Log South Facing Ghar Se Kyun Darte Hain?
+
+  </h3>
+
+  <p>
+
+    Ghar kharidna zindagi ke sabse bade financial decisions mein se ek
+    hota hai.
+
+  </p>
+
+  <p>
+
+    Isi wajah se har family naturally certainty aur confidence chahti hai.
+
+  </p>
+
+  <p>
+
+    Jab koi kehta hai,
+
+  </p>
+
+  <blockquote>
+
+    "Kabhi bhi South Facing House mat kharidna."
+
+  </blockquote>
+
+  <p>
+
+    To ye ek simple aur easy rule lagta hai.
+
+    Lekin reality mein property planning itni simple nahi hoti.
+
+  </p>
+
+  <p>
+
+    Achhe ghar sirf compass ki direction se nahi bante.
+
+    Unki quality thoughtful planning, proper ventilation,
+    natural light aur practical design par depend karti hai.
+
+  </p>
+
+</section>
+
+  <section id="framework">
+
+  <h2>
+
+    EcoVastu Observation Framework
+
+  </h2>
+
+  <p>
+
+    Sirf direction dekhkar kisi property ka decision lena sahi approach
+    nahi hai.
+
+    EcoVastu Spaces mein hum har property ko chaar important observations
+    ke basis par evaluate karte hain.
+
+  </p>
+
+  <div className="framework-grid">
+
+    <div className="framework-card">
+
+      <h4>
+
+        Orientation
+
+      </h4>
+
+      <p>
+
+        Property ki exact direction, surrounding environment aur sunlight
+        exposure ko dhyan se observe kiya jata hai.
+
+      </p>
+
+    </div>
+
+    <div className="framework-card">
+
+      <h4>
+
+        Layout
+
+      </h4>
+
+      <p>
+
+        Room planning, circulation, usability aur space efficiency ko
+        analyse kiya jata hai taaki ghar practical aur comfortable ban
+        sake.
+
+      </p>
+
+    </div>
+
+    <div className="framework-card">
+
+      <h4>
+
+        Environment
+
+      </h4>
+
+      <p>
+
+        Natural ventilation, heat behaviour, daylight aur external
+        shading ko evaluate kiya jata hai.
+
+      </p>
+
+    </div>
+
+    <div className="framework-card">
+
+      <h4>
+
+        Lifestyle
+
+      </h4>
+
+      <p>
+
+        Har family ki lifestyle aur priorities alag hoti hain.
+
+        Ghar ka design un logon ke hisaab se hona chahiye jo usmein
+        rahenge.
+
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="plot-flat">
+
+  <h2>
+
+    Har Property Ka Assessment Alag Hota Hai
+
+  </h2>
+
+  <p>
+
+    Vastu se judi sabse badi misconceptions mein se ek ye hai ki har
+    South Facing property ko ek hi rule se evaluate kiya ja sakta hai.
+
+  </p>
+
+  <p>
+
+    Reality mein assessment is baat par depend karta hai ki aap ek khaali
+    plot kharid rahe hain, apartment dekh rahe hain ya pehle se bane hue
+    ghar mein reh rahe hain.
 
   </p>
 
@@ -904,21 +869,17 @@ export default function BlogPage() {
 
       <p>
 
-        An empty plot offers maximum flexibility.
+        Khaali plot sabse zyada flexibility deta hai.
 
-        Room placement,
-        windows,
-        ventilation,
-        shading
-        and circulation
-        can all be planned from the beginning.
+        Room placement, windows, ventilation, shading aur circulation ko
+        shuruaat se hi sahi tarah plan kiya ja sakta hai.
 
       </p>
 
       <p>
 
-        This makes early planning the most
-        valuable stage of the entire project.
+        Isi wajah se planning stage poore project ka sabse valuable phase
+        hota hai.
 
       </p>
 
@@ -934,22 +895,16 @@ export default function BlogPage() {
 
       <p>
 
-        In an apartment,
-        the structure,
-        orientation
-        and external walls are already fixed.
+        Apartment mein structure, orientation aur external walls pehle se
+        fixed hote hain.
 
       </p>
 
       <p>
 
-        Instead of changing the building,
-        the focus shifts toward
-        room planning,
-        daylight,
-        airflow,
-        furniture layout
-        and daily usability.
+        Isliye building badalne ke bajay focus room planning, furniture
+        layout, natural light, airflow aur daily usability par hona
+        chahiye.
 
       </p>
 
@@ -965,19 +920,16 @@ export default function BlogPage() {
 
       <p>
 
-        A completed house should not automatically
-        be considered impossible to improve.
+        Agar ghar pehle se bana hua hai to iska matlab ye nahi ki usmein
+        improvement nahi ho sakti.
 
       </p>
 
       <p>
 
-        Better ventilation,
-        external shading,
-        functional space planning
-        and practical interior modifications
-        can significantly improve
-        everyday comfort.
+        Better ventilation, external shading, smart interior planning aur
+        practical modifications se ghar ka comfort kaafi improve kiya ja
+        sakta hai.
 
       </p>
 
@@ -987,49 +939,42 @@ export default function BlogPage() {
 
 </section>
 
-{/* ===========================================
-    TWO SOUTH FACING HOUSES
-=========================================== */}
-
 <section>
 
   <h2>
 
-    Two South-Facing Houses.
+    Do South Facing Ghar.
     Same Direction.
-    Completely Different Experience.
+    Lekin Bilkul Alag Experience.
 
   </h2>
 
   <p>
 
-    Imagine two houses standing
-    on the same street.
+    Sochiye ek hi street par do ghar bane hue hain.
 
   </p>
 
   <p>
 
-    Both are south facing.
+    Dono South Facing hain.
 
-    Both have almost identical budgets.
+    Dono ka budget lagbhag same hai.
 
-    Both belong to families
-    with similar lifestyles.
+    Dono mein similar lifestyle wali families rehti hain.
 
   </p>
 
   <p>
 
-    If direction alone determined everything,
-    both homes should provide
-    exactly the same living experience.
+    Agar sirf direction hi sab kuch decide karti, to dono gharon ka
+    living experience bhi bilkul same hona chahiye tha.
 
   </p>
 
   <blockquote>
 
-    But that rarely happens.
+    Lekin asal zindagi mein aisa bahut kam hota hai.
 
   </blockquote>
 
@@ -1048,31 +993,41 @@ export default function BlogPage() {
     <ul>
 
       <li>
+
         Proper shading
+
       </li>
 
       <li>
-        Balanced daylight
+
+        Balanced natural daylight
+
       </li>
 
       <li>
+
         Cross ventilation
+
       </li>
 
       <li>
+
         Comfortable bedrooms
+
       </li>
 
       <li>
-        Reduced afternoon heat
+
+        Afternoon heat ka kam effect
+
       </li>
 
     </ul>
 
     <p>
 
-      The family simply experiences
-      a comfortable home.
+      Is ghar mein family ek comfortable aur healthy environment enjoy
+      karti hai.
 
     </p>
 
@@ -1089,34 +1044,42 @@ export default function BlogPage() {
     <ul>
 
       <li>
-        Large exposed glass windows
+
+        Bade exposed glass windows
+
       </li>
 
       <li>
-        No external shading
+
+        External shading nahi hai
+
       </li>
 
       <li>
+
         Poor airflow
+
       </li>
 
       <li>
+
         Excessive afternoon heat
+
       </li>
 
       <li>
-        Heavy dependence on air-conditioning
+
+        Air conditioner par zyada dependence
+
       </li>
 
     </ul>
 
     <p>
 
-      Eventually people blame
-      the direction,
+      Aakhir mein log direction ko blame kar dete hain,
 
-      while the real issue
-      is poor planning.
+      jabki asli problem planning aur design ki hoti hai.
 
     </p>
 
@@ -1126,74 +1089,55 @@ export default function BlogPage() {
 
 <div className="highlight-box">
 
-  Direction was the same.
+  Direction dono gharon ki same thi.
 
-  Design created the difference.
+  Difference achhi planning aur design ne create kiya.
 
 </div>
-
-{/* ===========================================
-    BUILDING SCIENCE
-=========================================== */}
 
 <section id="science">
 
   <h2>
 
-    What Does Building Science Say?
+    Building Science Kya Kehti Hai?
 
   </h2>
 
   <p>
 
-    Architects never evaluate a property
-    by direction alone.
+    Professional architects kabhi bhi kisi property ko sirf direction ke
+    basis par evaluate nahi karte.
 
   </p>
 
   <p>
 
-    They also study
+    Woh in important factors ko bhi analyse karte hain:
 
   </p>
 
   <ul className="blog-list-items">
 
-    <li>
-      Sun movement
-    </li>
+    <li>Sun movement</li>
 
-    <li>
-      Heat gain
-    </li>
+    <li>Heat gain</li>
 
-    <li>
-      Natural ventilation
-    </li>
+    <li>Natural ventilation</li>
 
-    <li>
-      Daylight
-    </li>
+    <li>Daylight</li>
 
-    <li>
-      Window placement
-    </li>
+    <li>Window placement</li>
 
-    <li>
-      Balcony design
-    </li>
+    <li>Balcony design</li>
 
-    <li>
-      External shading
-    </li>
+    <li>External shading</li>
 
   </ul>
 
   <p>
 
-    Comfortable homes are created
-    when planning works together
-    with the surrounding environment.
+    Comfortable aur energy-efficient homes tab bante hain jab planning
+    surrounding environment ke saath balance mein ho.
 
   </p>
 
@@ -1203,41 +1147,33 @@ export default function BlogPage() {
 
   <h2>
 
-    Traditional Vastu and Modern Architecture
+    Traditional Vastu Aur Modern Architecture
 
   </h2>
 
   <p>
 
-    Traditional Indian homes
-    often included courtyards,
-    verandahs,
-    thick walls,
-    jaalis
-    and deep overhangs.
+    Purane Indian homes mein courtyard, verandah, moti deewarein,
+    jaaliyan aur deep overhangs commonly use kiye jaate the.
 
   </p>
 
   <p>
 
-    These weren't merely aesthetic choices.
+    Ye sirf decoration ke liye nahi hote the.
 
-    They were intelligent responses
-    to climate,
-    airflow
-    and sunlight.
+    Inka purpose climate, airflow aur sunlight ko intelligently manage
+    karna hota tha.
 
   </p>
 
   <blockquote>
 
-    Modern architecture
-    and traditional Vastu
-    often agree on one important principle—
+    Modern Architecture aur Traditional Vastu dono ek important baat par
+    agree karte hain—
 
-    comfortable living begins
-    with understanding
-    the environment.
+    Comfortable living ki shuruaat apne environment ko samajhne se hoti
+    hai.
 
   </blockquote>
 
@@ -1247,15 +1183,14 @@ export default function BlogPage() {
 
   <h2>
 
-    Practical Checklist Before Buying a South-Facing Property
+    South Facing Property Kharidne Se Pehle Practical Checklist
 
   </h2>
 
   <p>
 
-    Instead of making a decision based solely on
-    direction, use this practical checklist during
-    every property visit.
+    Sirf direction dekhkar decision lene ke bajay, jab bhi koi property
+    visit karein to is practical checklist ko zaroor follow karein.
 
   </p>
 
@@ -1267,8 +1202,8 @@ export default function BlogPage() {
 
       <p>
 
-        Verify the property's exact orientation instead
-        of relying on assumptions.
+        Assumption par bharosa karne ke bajay property ki exact direction
+        verify karein.
 
       </p>
 
@@ -1280,7 +1215,7 @@ export default function BlogPage() {
 
       <p>
 
-        Observe natural light throughout the day.
+        Din bhar natural light kis tarah aati hai, isse observe karein.
 
       </p>
 
@@ -1292,7 +1227,8 @@ export default function BlogPage() {
 
       <p>
 
-        Check whether cross ventilation is available.
+        Check karein ki ghar mein proper cross ventilation available hai
+        ya nahi.
 
       </p>
 
@@ -1304,8 +1240,8 @@ export default function BlogPage() {
 
       <p>
 
-        Examine balconies, projections and external
-        shading.
+        Balcony, projections aur external shading ko dhyan se evaluate
+        karein.
 
       </p>
 
@@ -1317,7 +1253,8 @@ export default function BlogPage() {
 
       <p>
 
-        Understand how each room will actually be used.
+        Har room ka actual use kya hoga, iske baare mein pehle se planning
+        karein.
 
       </p>
 
@@ -1329,8 +1266,8 @@ export default function BlogPage() {
 
       <p>
 
-        Consider your family's lifestyle before making
-        the final decision.
+        Final decision lene se pehle apni family ki lifestyle aur future
+        requirements ko bhi consider karein.
 
       </p>
 
@@ -1348,7 +1285,7 @@ export default function BlogPage() {
 
   <h2>
 
-    Common Mistakes Buyers Make
+    Buyers Ki Common Mistakes
 
   </h2>
 
@@ -1362,8 +1299,8 @@ export default function BlogPage() {
 
     <p>
 
-      Judging the entire property solely by its
-      direction while ignoring planning and design.
+      Sirf direction dekhkar poori property ko judge kar lena aur planning,
+      ventilation aur design ko ignore kar dena.
 
     </p>
 
@@ -1379,8 +1316,8 @@ export default function BlogPage() {
 
     <p>
 
-      Trusting generic internet advice without
-      considering the property's actual conditions.
+      Internet ya social media par mili generic advice par blindly bharosa
+      kar lena bina property ki actual condition samjhe.
 
     </p>
 
@@ -1396,8 +1333,8 @@ export default function BlogPage() {
 
     <p>
 
-      Looking only at the compass instead of
-      observing ventilation, sunlight and usability.
+      Sirf compass ki direction dekhna aur natural light, airflow aur
+      usability ko ignore kar dena.
 
     </p>
 
@@ -1413,8 +1350,8 @@ export default function BlogPage() {
 
     <p>
 
-      Assuming that one rule applies equally to
-      every family and every property.
+      Ye maan lena ki ek hi Vastu rule har family aur har property par
+      equally apply hota hai.
 
     </p>
 
@@ -1436,34 +1373,34 @@ export default function BlogPage() {
 
   <p>
 
-    A south-facing house should never be accepted
-    blindly, nor rejected blindly.
+    South Facing House ko na bina soche accept karna chahiye aur na hi
+    bina samjhe reject karna chahiye.
 
   </p>
 
   <p>
 
-    Good decisions come from understanding how a
-    property behaves rather than focusing on a single
-    observation.
+    Sahi decision tabhi liya ja sakta hai jab hum sirf direction par focus
+    karne ke bajay poori property ki planning, design aur performance ko
+    samjhein.
 
   </p>
 
   <blockquote>
 
-    Direction is an observation.
+    Direction sirf ek observation hai.
 
-    Planning creates experience.
+    Achha living experience thoughtful planning se banta hai.
 
   </blockquote>
 
   <p>
 
-    Every property has its own strengths,
-    limitations and opportunities.
+    Har property ki apni strengths, limitations aur opportunities hoti
+    hain.
 
-    The goal is to evaluate them carefully before
-    making one of life's biggest investments.
+    Isliye life ke sabse bade investment se pehle har aspect ko dhyan se
+    evaluate karna bahut zaroori hai.
 
   </p>
 
@@ -1477,17 +1414,15 @@ export default function BlogPage() {
 
   <h2>
 
-    Need Professional Guidance?
+    Professional Guidance Chahiye?
 
   </h2>
 
   <p>
 
-    Whether you're buying a plot,
-    evaluating an apartment,
-    or planning your dream home,
-    a systematic assessment can help you make
-    informed decisions with confidence.
+    Chahe aap plot kharid rahe ho, apartment evaluate kar rahe ho ya apne
+    dream home ki planning kar rahe ho, ek systematic assessment aapko
+    confidence ke saath sahi decision lene mein madad karta hai.
 
   </p>
 
@@ -1499,7 +1434,7 @@ export default function BlogPage() {
       className="blog-button"
     >
 
-      WhatsApp Consultation
+      WhatsApp Par Consultation Karein
 
     </Link>
 
