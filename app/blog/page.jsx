@@ -360,8 +360,8 @@ export default function BlogPage() {
 
     </blockquote>
 
-  </section>
 
+  </section>
   <section id="point1">
 
     <h3>
@@ -1503,14 +1503,14 @@ export default function BlogPage() {
 
     </Link>
 
-    <Link
+    {/* <Link
       href="/appointment"
       className="blog-button secondary-button"
     >
 
       Book Appointment
 
-    </Link>
+    </Link> */}
 
   </div>
 

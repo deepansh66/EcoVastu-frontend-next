@@ -16,11 +16,11 @@ export default function Hero() {
           and success into your life.
         </p>
 
-        <Link href="/appointment">
+        {/* <Link href="/appointment">
           <button className="hero-btn">
             Book Consultation
           </button>
-        </Link>
+        </Link> */}
       </div>
     </section>
   );

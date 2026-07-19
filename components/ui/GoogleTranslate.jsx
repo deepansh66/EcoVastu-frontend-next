@@ -11,10 +11,10 @@ export default function GoogleTranslate() {
         new window.google.translate.TranslateElement(
           {
             pageLanguage: "en",
-            includedLanguages:
-              "en,hi,pa,fr,de,es,it,ru,ar,zh-CN,ja",
+            includedLanguages: "en,hi", // Only English and Hindi
             layout:
               window.google.translate.TranslateElement.InlineLayout.SIMPLE,
+            autoDisplay: false,
           },
           "google_translate_element"
         );

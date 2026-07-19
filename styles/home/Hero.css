@@ -1,17 +1,17 @@
 .hero{
     width:100%;
     min-height:100vh;
-
+    opacity:1;
     display:flex;
     justify-content:center;
     align-items:center;
 
     background-image:
     linear-gradient(
-        rgba(0,0,0,.45),
-        rgba(0,0,0,.45)
+        rgba(71,61,61,.74),
+        rgba(71,61,61,.74)
     ),
-    url("/images/hero/compass.jpg");
+    url("/images/hero/compass.webp");
 
     background-size:cover;
     background-position:center;
@@ -43,9 +43,8 @@
 .overlay p{
 
     font-size:22px;
-
+    color:white;
     line-height:1.8;
-
     margin-bottom:45px;
 }
 

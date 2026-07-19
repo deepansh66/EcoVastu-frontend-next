@@ -453,12 +453,12 @@ export default function AboutPage() {
 
           <div className="cta-row">
 
-            <Link
+            {/* <Link
               href="/contact"
               className="btn-primary"
             >
               Schedule Consultation
-            </Link>
+            </Link> */}
 
             <Link
               href="https://wa.me/917710788800"
