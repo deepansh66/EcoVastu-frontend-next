@@ -1,21 +1,13 @@
-import Hero from "@/components/home/Hero";
-import AboutPreview from "@/components/home/AboutPreview";
-import ServicesSection from "@/components/home/ServicesSection";
-import WhyChooseUs from "@/components/home/WhyChooseUs";
-import Testimonials from "@/components/home/Testimonials";
-import LatestBlogs from "@/components/home/LatestBlogs";
-import HomeFAQ from "@/components/home/HomeFAQ"; // ← Add this line
+import { pageMeta, homeJsonLd } from "@/lib/seo";
+import { homeHtml } from "@/lib/previewHtml";
 
-export default function Home() {
+export const metadata = pageMeta({ title: "Vastu Consultant in Punjab | EcoVastu Spaces — Consultation, House Maps & Interiors", description: "Vastu consultant in Punjab — EcoVastu Spaces offers Vastu consultation for homes, offices & factories, Vastu house maps, interior design and online Vastu plans across North India. Practical remedies, no unnecessary demolition. Call +91 77107 88800.", path: "/" });
+
+export default function Page() {
   return (
     <>
-      <Hero />
-      <AboutPreview />
-      <ServicesSection />
-      <WhyChooseUs />
-      <Testimonials />
-      <LatestBlogs />
-      <HomeFAQ /> 
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
+      <div dangerouslySetInnerHTML={{ __html: homeHtml }} />
     </>
   );
 }

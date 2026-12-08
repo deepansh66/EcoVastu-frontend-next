@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Decoded preview images (decoded at build time from .b64 sources; do not commit)
+/public/images/logo.png
+/public/images/hero.webp
+/public/images/consultation.webp
+/public/images/house-maps.webp
+/public/images/interiors.webp
+/public/images/design-build.webp
