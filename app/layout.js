@@ -1,17 +1,28 @@
 import "./preview.css";
-import { Playfair_Display, Newsreader, Jost, Manrope } from "next/font/google";
+// Self-hosted fonts via Fontsource (npm) — the woff2 files ship with the
+// packages, so the build needs no Google Fonts network access. The @font-face
+// family names match the CSS font-family names ("Playfair Display",
+// "Newsreader", "Jost", "Manrope"), so no Google Fonts <link> tags needed.
+import "@fontsource/playfair-display/500.css";
+import "@fontsource/playfair-display/600.css";
+import "@fontsource/playfair-display/700.css";
+import "@fontsource/playfair-display/500-italic.css";
+import "@fontsource/playfair-display/600-italic.css";
+import "@fontsource/newsreader/400-italic.css";
+import "@fontsource/newsreader/500-italic.css";
+import "@fontsource/jost/400.css";
+import "@fontsource/jost/500.css";
+import "@fontsource/jost/600.css";
+import "@fontsource/jost/700.css";
+import "@fontsource/manrope/400.css";
+import "@fontsource/manrope/500.css";
+import "@fontsource/manrope/600.css";
+import "@fontsource/manrope/700.css";
+import "@fontsource/manrope/800.css";
 import SiteHeader from "@/components/site/SiteHeader";
 import SiteFooter from "@/components/site/SiteFooter";
 import SiteEffects from "@/components/site/SiteEffects";
 import { SITE_URL, HOME_TITLE, HOME_DESC, HERO_IMAGE } from "@/lib/seo";
-
-// Self-hosted fonts (next/font/google) for the families the preview CSS uses.
-// The @font-face family names match the CSS font-family names, so no Google
-// Fonts <link> tags are needed.
-const playfair = Playfair_Display({ subsets: ["latin"], weight: ["500", "600", "700"], style: ["normal", "italic"], display: "swap" });
-const newsreader = Newsreader({ subsets: ["latin"], weight: ["400", "500"], style: ["italic"], display: "swap" });
-const jost = Jost({ subsets: ["latin"], weight: ["400", "500", "600", "700"], display: "swap" });
-const manrope = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], display: "swap" });
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -48,7 +59,7 @@ export const viewport = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${playfair.className} ${newsreader.className} ${jost.className} ${manrope.className}`}>
+      <body>
         <SiteEffects />
         <SiteHeader />
         <main id="main-content">{children}</main>
