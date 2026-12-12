@@ -1,0 +1,40 @@
+import { pageMeta } from "@/lib/seo";
+import Compass from "./Compass";
+
+export const metadata = pageMeta({
+  title: "Online Compass — Check Your Home Direction in Degrees | EcoVastu Spaces",
+  description: "Free online compass by EcoVastu Spaces — open on your phone, hold it flat and see your exact direction in degrees (0–360) for a quick Vastu direction check of your home, plot or office.",
+  path: "/compass",
+});
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.ecovastuspaces.com/compass#webpage",
+      url: "https://www.ecovastuspaces.com/compass",
+      name: "Online Compass — Check Your Home Direction in Degrees",
+      description: "Free online compass showing live heading in degrees for a quick Vastu direction check.",
+      isPartOf: { "@id": "https://www.ecovastuspaces.com/#website" },
+      about: { "@id": "https://www.ecovastuspaces.com/#business" },
+      publisher: { "@id": "https://www.ecovastuspaces.com/#business" },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ecovastuspaces.com/" },
+        { "@type": "ListItem", position: 2, name: "Online Compass", item: "https://www.ecovastuspaces.com/compass" },
+      ],
+    },
+  ],
+};
+
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <Compass />
+    </>
+  );
+}

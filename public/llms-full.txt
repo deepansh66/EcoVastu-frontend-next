@@ -140,6 +140,7 @@ not guessed.
 - [Barnala Built-Home Vastu Check — Client Story](https://www.ecovastuspaces.com/stories/barnala-bane-ghar-vastu-check): Built home in Barnala checked without demolition; client Vipan Goyal.
 - [Client Reviews](https://www.ecovastuspaces.com/reviews): Reviews from clients.
 - [FAQ](https://www.ecovastuspaces.com/faq): Common questions answered.
+- [Online Compass](https://www.ecovastuspaces.com/compass): Free compass tool — live direction in degrees (0–360) for a quick Vastu direction check on your phone.
 - [About](https://www.ecovastuspaces.com/about): About EcoVastu Spaces and Rajiv Garg.
 - [Contact](https://www.ecovastuspaces.com/contact): Phone, WhatsApp and enquiry details.
 
