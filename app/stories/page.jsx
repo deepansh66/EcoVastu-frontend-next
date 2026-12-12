@@ -7,6 +7,7 @@ export default function Page() {
   return (
     <>
       <div dangerouslySetInnerHTML={{ __html: storiesListHtml }} />
+      <section><div className="wrap"><div className="note-box"><p data-en="Latest client story:" data-hi="Sabse nayi client story:">Sabse nayi client story:</p><p><a href="/stories/barnala-bane-ghar-vastu-check" data-en="Vastu check of a built home in Barnala — without demolition (Vipan Goyal, Barnala)" data-hi="Barnala ke bane ghar ka Vastu check — bina tod-phod (Vipan Goyal, Barnala)">Barnala ke bane ghar ka Vastu check — bina tod-phod (Vipan Goyal, Barnala)</a></p></div></div></section>
     </>
   );
 }
