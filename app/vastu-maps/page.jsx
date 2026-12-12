@@ -102,9 +102,9 @@ export default function Page() {
               <PlanFigure
                 titleEn="Ground Floor"
                 titleHi="Ground Floor"
-                src="/images/map-18x60-ground-floor.webp"
-                src600="/images/map-18x60-ground-floor-600.webp"
-                pdf="/maps/map-18x60-ground-floor.pdf"
+                src="/images/map-20x62-ground-v3.webp"
+                src600="/images/map-20x62-ground-v3-600.webp"
+                pdf="/maps/map-20x62-ground-v3.pdf"
                 alt="20 by 62 north facing ground floor Vastu concept plan with full directions N S E W NE NW SE SW, stairs and lift marked"
                 width={1000}
                 height={2461}
@@ -112,9 +112,9 @@ export default function Page() {
               <PlanFigure
                 titleEn="First Floor"
                 titleHi="First Floor"
-                src="/images/map-18x60-first-floor.webp"
-                src600="/images/map-18x60-first-floor-600.webp"
-                pdf="/maps/map-18x60-first-floor.pdf"
+                src="/images/map-20x62-first-v3.webp"
+                src600="/images/map-20x62-first-v3-600.webp"
+                pdf="/maps/map-20x62-first-v3.pdf"
                 alt="20 by 62 north facing first floor Vastu concept plan with bedroom kitchen toilet living dining stairs labels and full directions"
                 width={1000}
                 height={2705}
