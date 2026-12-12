@@ -140,42 +140,38 @@ export default function Compass() {
   });
 
   return (
-    <section style={{ minHeight: "calc(100dvh - 64px)", background: "radial-gradient(90% 60% at 50% 38%, rgba(201,162,75,.20) 0%, rgba(201,162,75,0) 55%), radial-gradient(130% 100% at 50% 0%, #1a5740 0%, #123c2d 52%, #071f16 100%)", color: "#f3ead8", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "28px 16px 36px", textAlign: "center" }}>
-      <h1 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(28px,5vw,40px)", margin: "0 0 6px", fontWeight: 600, letterSpacing: ".02em", textShadow: "0 2px 18px rgba(0,0,0,.35)" }}>Online Compass</h1>
+    <section style={{ minHeight: "calc(100dvh - 64px)", background: "radial-gradient(90% 60% at 50% 38%, rgba(201,162,75,.14) 0%, rgba(201,162,75,0) 55%), radial-gradient(130% 100% at 50% 0%, #ffffff 0%, #fdfbf6 55%, #f7f2e7 100%)", color: "#14231c", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "28px 16px 36px", textAlign: "center" }}>
+      <h1 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(28px,5vw,40px)", margin: "0 0 6px", fontWeight: 600, letterSpacing: ".02em", color: "#123c2d" }}>Online Compass</h1>
       <div aria-hidden style={{ width: 64, height: 2, background: "linear-gradient(90deg,transparent,#c9a24b,transparent)", margin: "0 0 10px" }} />
       <p data-en="Check your home's direction" data-hi="Apne ghar ki disha check karein" style={{ margin: "0 0 18px", opacity: .85, fontSize: 15 }}>Check your home&apos;s direction</p>
 
       <div style={{ position: "relative", width: "min(88vw,430px)", aspectRatio: "1", transform: "translateY(-8px)" }}>
         {/* soft ground shadow so the compass floats above the page, not stuck flat */}
-        <div aria-hidden style={{ position: "absolute", left: "9%", right: "9%", bottom: "-7%", height: "9%", borderRadius: "50%", background: "radial-gradient(50% 50% at 50% 50%, rgba(0,0,0,.55) 0%, rgba(0,0,0,.28) 55%, rgba(0,0,0,0) 100%)", filter: "blur(10px)", zIndex: 0 }} />
+        <div aria-hidden style={{ position: "absolute", left: "9%", right: "9%", bottom: "-7%", height: "9%", borderRadius: "50%", background: "radial-gradient(50% 50% at 50% 50%, rgba(70,55,20,.38) 0%, rgba(70,55,20,.18) 55%, rgba(70,55,20,0) 100%)", filter: "blur(10px)", zIndex: 0 }} />
         {/* fixed lubber line */}
         <div aria-hidden style={{ position: "absolute", top: -6, left: "50%", transform: "translateX(-50%)", width: 0, height: 0, borderLeft: "11px solid transparent", borderRight: "11px solid transparent", borderTop: "18px solid #e4572e", zIndex: 3 }} />
         <svg viewBox="0 0 400 400" role="img" aria-label={`Compass heading ${deg} degrees ${dir[0]}`}
-          style={{ width: "100%", height: "100%", display: "block", position: "relative", zIndex: 1, filter: "drop-shadow(0 34px 34px rgba(0,0,0,.50)) drop-shadow(0 10px 14px rgba(0,0,0,.35))" }}>
+          style={{ width: "100%", height: "100%", display: "block", position: "relative", zIndex: 1, filter: "drop-shadow(0 30px 30px rgba(90,70,25,.28)) drop-shadow(0 8px 12px rgba(90,70,25,.18))" }}>
           <defs>
             <linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stopColor="#e8cf8f" /><stop offset="38%" stopColor="#b98f3e" />
               <stop offset="72%" stopColor="#7d5f24" /><stop offset="100%" stopColor="#d9bc72" />
             </linearGradient>
-            <radialGradient id="face" cx="42%" cy="36%" r="78%">
-              <stop offset="0%" stopColor="#ffffff" /><stop offset="62%" stopColor="#faf6ec" />
-              <stop offset="88%" stopColor="#efe7d5" /><stop offset="100%" stopColor="#ddd0b4" />
-            </radialGradient>
             <radialGradient id="innerShade" cx="50%" cy="50%" r="50%">
-              <stop offset="78%" stopColor="rgba(0,0,0,0)" /><stop offset="94%" stopColor="rgba(60,45,15,.10)" />
-              <stop offset="100%" stopColor="rgba(60,45,15,.28)" />
+              <stop offset="80%" stopColor="rgba(0,0,0,0)" /><stop offset="95%" stopColor="rgba(90,70,25,.05)" />
+              <stop offset="100%" stopColor="rgba(90,70,25,.14)" />
             </radialGradient>
             <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
               <stop offset="0%" stopColor="rgba(255,255,255,.34)" /><stop offset="42%" stopColor="rgba(255,255,255,.06)" />
               <stop offset="62%" stopColor="rgba(255,255,255,0)" />
             </linearGradient>
           </defs>
-          {/* raised metallic bezel / case */}
-          <circle cx="200" cy="200" r="197" fill="url(#bezel)" />
+          {/* raised metallic bezel / case — ring only, dial stays transparent */}
+          <circle cx="200" cy="200" r="192" fill="none" stroke="url(#bezel)" strokeWidth="10" />
           <circle cx="200" cy="200" r="197" fill="none" stroke="rgba(70,50,10,.55)" strokeWidth="1.5" />
           <circle cx="200" cy="200" r="188" fill="none" stroke="rgba(255,246,214,.75)" strokeWidth="2" />
-          {/* white ivory face */}
-          <circle cx="200" cy="200" r="184" fill="url(#face)" />
+          {/* transparent dial face — page whiteness shows through as it rotates */}
+          <circle cx="200" cy="200" r="184" fill="transparent" />
           <circle cx="200" cy="200" r="184" fill="url(#innerShade)" />
           <circle cx="200" cy="200" r="156" fill="none" stroke="rgba(138,109,47,.35)" strokeWidth="1.2" />
           <circle cx="200" cy="200" r="70" fill="none" stroke="rgba(138,109,47,.22)" strokeWidth="1" />
@@ -197,7 +193,7 @@ export default function Compass() {
         {state === "live" || state === "relative" ? (
           <>
             <div style={{ fontSize: "clamp(44px,10vw,64px)", fontWeight: 800, lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>{degShown}°</div>
-            <div style={{ fontSize: 19, color: "#c9a24b", fontWeight: 700, marginTop: 6 }}>{dir[0]} — {dir[1]}</div>
+            <div style={{ fontSize: 19, color: "#8a6d2f", fontWeight: 700, marginTop: 6 }}>{dir[0]} — {dir[1]}</div>
             {state === "relative" && (
               <p style={{ maxWidth: 440, margin: "12px auto 0", opacity: .92, fontSize: 14 }}>
                 <span data-en="For true North, open this page in Chrome and move the phone in a figure-8 to calibrate." data-hi="Sahi North ke liye ye page Chrome mein kholein, aur phone ko 8 ke shape mein ghumakar calibrate karein.">For true North, open this page in Chrome and move the phone in a figure-8 to calibrate.</span>
@@ -206,7 +202,7 @@ export default function Compass() {
           </>
         ) : (
           <>
-            <button onClick={start} style={{ background: "#c9a24b", color: "#123c2d", border: 0, borderRadius: 999, padding: "15px 34px", fontSize: 18, fontWeight: 800, cursor: "pointer", boxShadow: "0 10px 28px rgba(0,0,0,.35)" }}>
+            <button onClick={start} style={{ background: "#c9a24b", color: "#123c2d", border: 0, borderRadius: 999, padding: "15px 34px", fontSize: 18, fontWeight: 800, cursor: "pointer", boxShadow: "0 10px 28px rgba(90,70,25,.30)" }}>
               <span data-en="Start Compass" data-hi="Compass चालू करें">Start Compass</span>
             </button>
             {state === "unsupported" && (
@@ -227,7 +223,7 @@ export default function Compass() {
         <span data-en="Hold the phone flat, away from metal and magnets." data-hi="Phone ko flat rakhein, metal aur magnet se door.">Hold the phone flat, away from metal and magnets.</span>
       </p>
       <a href="https://wa.me/917710788800?text=Namaste%2C%20mujhe%20Vastu%20consultation%20chahiye" target="_blank" rel="noopener"
-        style={{ marginTop: 22, color: "#c9a24b", fontWeight: 700, textDecoration: "none", fontSize: 15 }}>
+        style={{ marginTop: 22, color: "#8a6d2f", fontWeight: 700, textDecoration: "none", fontSize: 15 }}>
         EcoVastu Spaces · WhatsApp +91 77107 88800
       </a>
     </section>
