@@ -1,6 +1,6 @@
 import { pageMeta, storyJsonLd } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "Barnala ke bane ghar ka Vastu check — bina tod-phod | EcoVastu Spaces — Client Story", description: "Barnala ke bane ghar ka Vastu check bina tod-phod: exact direction measurement, practical remedies, client Vipan Goyal ke shabdon mein. EcoVastu Spaces, 30+ years. WhatsApp +91 77107 88800.", path: "/stories/barnala-bane-ghar-vastu-check" });
+export const metadata = pageMeta({ title: "Barnala ke bane ghar ka Vastu check — bina tod-phod | EcoVastu Spaces — Client Story", description: "Barnala ke bane ghar ka Vastu check bina tod-phod: exact direction measurement, practical remedies, client ke shabdon mein. EcoVastu Spaces, 30+ years. WhatsApp +91 77107 88800.", path: "/stories/barnala-bane-ghar-vastu-check" });
 
 export default function Page() {
   return (
@@ -23,7 +23,7 @@ export default function Page() {
         <div className="area-card">
           <h2 data-en="In the client's words" data-hi="Client ke shabdon mein">Client ke shabdon mein</h2>
           <p><i data-en="&quot;Honestly, we first thought a Vastu audit would mean rituals.&quot;" data-hi="&quot;Honestly, humne pehle socha tha ki Vastu audit ka matlab pooja-path ya rituals honge.&quot;">&quot;Honestly, humne pehle socha tha ki Vastu audit ka matlab pooja-path ya rituals honge.&quot;</i></p>
-          <p><strong>Vipan Goyal, Barnala</strong></p>
+          <p>Vipan Goyal, Barnala</p>
         </div>
         <div className="area-card">
           <h2 data-en="Want your home checked?" data-hi="Apne ghar ka check karwana hai?">Apne ghar ka check karwana hai?</h2>
