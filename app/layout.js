@@ -44,6 +44,7 @@ export const metadata = {
     images: [HERO_IMAGE],
   },
   icons: { icon: "/images/logo.png", apple: "/images/logo.png" },
+  verification: { google: "0uLzKhAJqloD7zUmqbRQGmHva1fEP-tMPKqGRLFwDnc" },
 };
 
 export const viewport = {
