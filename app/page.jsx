@@ -6,6 +6,7 @@ export const metadata = pageMeta({ title: "Vastu Consultant in Punjab | EcoVastu
 export default function Page() {
   return (
     <>
+      <link rel="preload" as="image" href="/images/hero-800.webp" imageSrcSet="/images/hero-480.webp 480w, /images/hero-800.webp 800w, /images/hero.webp 1200w" imageSizes="(max-width: 860px) 92vw, 470px" fetchPriority="high" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
       <div dangerouslySetInnerHTML={{ __html: homeHtml }} />
     </>
