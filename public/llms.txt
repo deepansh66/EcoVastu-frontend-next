@@ -27,6 +27,7 @@ Languages: Hindi, Punjabi and English. Instagram: @ecovastuspaces | Facebook: ec
 - [Client Reviews](https://www.ecovastuspaces.com/reviews): Reviews from clients.
 - [FAQ](https://www.ecovastuspaces.com/faq): Common questions answered.
 - [Online Compass](https://www.ecovastuspaces.com/compass): Free compass tool — live direction in degrees (0–360) for a quick Vastu direction check on your phone.
+- [Vastu Maps](https://www.ecovastuspaces.com/vastu-maps): Concept house plans with plot size, facing, full directions (N/S/E/W and corners) and room labels. First plan: 18 x 60 ft, North facing, ground + first floor, with PDF download. Concept plans only.
 - [About](https://www.ecovastuspaces.com/about): About EcoVastu Spaces.
 - [Contact](https://www.ecovastuspaces.com/contact): Phone, WhatsApp and enquiry details.
 
