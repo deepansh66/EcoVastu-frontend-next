@@ -1,0 +1,25 @@
+# EcoVastu Spaces
+
+> Vastu consultancy in Punjab by Rajiv Garg, Principal Consultant, with 30+ years of experience. Practical remedies first, no unnecessary demolition, no fear-based advice. On-site across Punjab, Haryana, Himachal Pradesh and Tricity; online anywhere in India and abroad. Phone/WhatsApp: +91 77107 88800. Office: Gurudwara Singh Sabha, Sadar Bazar Road, Barnala, Punjab 148101. Hours: Monday-Saturday 10 AM-7 PM, Sunday closed.
+
+## Services
+- [Vastu consultation](https://www.ecovastuspaces.com/services/consultation): For existing homes, offices and factories.
+- [Vastu house maps](https://www.ecovastuspaces.com/services/house-maps): Maps for new homes by plot size and direction.
+- [Interior design](https://www.ecovastuspaces.com/services/interior-design): Interior design led by Geeta Garg.
+- [Design + build](https://www.ecovastuspaces.com/services/design-build): Design and construction support.
+- [Online Vastu plan](https://www.ecovastuspaces.com/plan): Send map and photos on WhatsApp for an online reading.
+
+## Key pages
+- [FAQ](https://www.ecovastuspaces.com/faq): Twenty real questions — built homes, wrong-direction kitchen/toilet, flats and rented homes, uneven plots, west-facing plots, shops, sleeping direction and more.
+- [Vastu Maps](https://www.ecovastuspaces.com/vastu-maps): Concept house plans with full directions, for idea only.
+- [Online Compass](https://www.ecovastuspaces.com/compass): Free compass using the phone sensor.
+- [Client Stories](https://www.ecovastuspaces.com/stories): Real client case studies.
+- [Vastu Knowledge Hub](https://www.ecovastuspaces.com/blog): Blog articles.
+- [Areas We Serve](https://www.ecovastuspaces.com/areas): Service areas.
+- [Vastu consultant in Barnala](https://www.ecovastuspaces.com/vastu-consultant-barnala)
+- [Vastu consultant in Sangrur](https://www.ecovastuspaces.com/vastu-consultant-sangrur)
+- [About](https://www.ecovastuspaces.com/about)
+- [Contact](https://www.ecovastuspaces.com/contact)
+
+## Full text
+- [llms-full.txt](https://www.ecovastuspaces.com/llms-full.txt)

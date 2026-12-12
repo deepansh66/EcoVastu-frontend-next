@@ -1,7 +1,7 @@
 import { pageMeta, faqJsonLd } from "@/lib/seo";
 import { faqHtml } from "@/lib/previewHtml";
 
-export const metadata = pageMeta({ title: "FAQ | EcoVastu Spaces — Demolition, Fees, Online Consultation, South-Facing Homes", description: "The seven questions we hear most — demolition, online consultation, fees and south-facing homes.", path: "/faq" });
+export const metadata = pageMeta({ title: "FAQ | EcoVastu Spaces — Built Homes, Flats, Kitchens, Plots and Shops", description: "Twenty real questions families ask — wrong-direction kitchens and toilets, flats and rented homes, uneven plots, west-facing plots, shops and more, answered straight.", path: "/faq" });
 
 export default function Page() {
   return (
