@@ -88,8 +88,8 @@ export default function Page() {
             Concept house plans to give you an idea — plot size, facing and where the kitchen, bedroom, toilet and stairs sit, with full directions marked. New plans will keep being added here.
           </p>
 
-          <section style={S.card} aria-label="18 by 60 North facing concept plan">
-            <h2 style={S.cardTitle} data-en="18' x 60' Concept Plan" data-hi="18' x 60' Concept Plan">18&apos; x 60&apos; Concept Plan</h2>
+          <section style={S.card} aria-label="20 by 62 North facing concept plan">
+            <h2 style={S.cardTitle} data-en="20' x 62' Concept Plan" data-hi="20' x 62' Concept Plan">20&apos; x 62&apos; Concept Plan</h2>
             <p style={S.facing} data-en="North Facing" data-hi="North Facing (uttar disha)">North Facing</p>
             <p
               style={S.dirs}
@@ -105,7 +105,7 @@ export default function Page() {
                 src="/images/map-18x60-ground-floor.webp"
                 src600="/images/map-18x60-ground-floor-600.webp"
                 pdf="/maps/map-18x60-ground-floor.pdf"
-                alt="18 by 60 north facing ground floor Vastu concept plan with full directions N S E W NE NW SE SW, stairs and lift marked"
+                alt="20 by 62 north facing ground floor Vastu concept plan with full directions N S E W NE NW SE SW, stairs and lift marked"
                 width={1000}
                 height={2461}
               />
@@ -115,17 +115,17 @@ export default function Page() {
                 src="/images/map-18x60-first-floor.webp"
                 src600="/images/map-18x60-first-floor-600.webp"
                 pdf="/maps/map-18x60-first-floor.pdf"
-                alt="18 by 60 north facing first floor Vastu concept plan with bedroom kitchen toilet living dining stairs labels and full directions"
+                alt="20 by 62 north facing first floor Vastu concept plan with bedroom kitchen toilet living dining stairs labels and full directions"
                 width={1000}
                 height={2705}
               />
             </div>
             <p
               style={S.note}
-              data-en="Concept plan only — for your own plot, get it checked first. Rajiv Garg, Principal Consultant, 30+ years."
-              data-hi="Concept plan only — apne asli plot ke liye pehle check karwayein. Rajiv Garg, Principal Consultant, 30+ years."
+              data-en="Disclaimer: This plan is only for your idea. For a perfect plan made for your own plot, take our professional service."
+              data-hi="Disclaimer: Ye plan sirf aapke idea ke liye hai. Apne plot ke liye perfect plan banwana hai to hamari professional service lein."
             >
-              Concept plan only — for your own plot, get it checked first. Rajiv Garg, Principal Consultant, 30+ years.
+              Disclaimer: This plan is only for your idea. For a perfect plan made for your own plot, take our professional service.
             </p>
             <a
               href="https://wa.me/917710788800?text=Namaste%2C%20mujhe%20apne%20plot%20ke%20liye%20Vastu%20map%20chahiye"
