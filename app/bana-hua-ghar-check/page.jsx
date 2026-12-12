@@ -1,0 +1,135 @@
+import { pageMeta } from "@/lib/seo";
+
+export const metadata = pageMeta({
+  title: "Bana Hua Ghar Vastu Check \u2014 Bina Tod-Phod | EcoVastu Spaces",
+  description: "Built home Vastu check by EcoVastu Spaces \u2014 kitchen, toilet, bedroom and main door checked first without demolition. Rajiv Garg, Principal Consultant, 30+ years. WhatsApp +91 77107 88800.",
+  path: "/bana-hua-ghar-check",
+});
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.ecovastuspaces.com/bana-hua-ghar-check#webpage",
+      "url": "https://www.ecovastuspaces.com/bana-hua-ghar-check",
+      "name": "Bana Hua Ghar Vastu Check \u2014 Bina Tod-Phod | EcoVastu Spaces",
+      "description": "Built home Vastu check by EcoVastu Spaces \u2014 kitchen, toilet, bedroom and main door checked first without demolition. Rajiv Garg, Principal Consultant, 30+ years. WhatsApp +91 77107 88800.",
+      "isPartOf": {
+        "@id": "https://www.ecovastuspaces.com/#website"
+      },
+      "about": {
+        "@id": "https://www.ecovastuspaces.com/#business"
+      },
+      "publisher": {
+        "@id": "https://www.ecovastuspaces.com/#business"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Built Home Vastu Check",
+      "provider": {
+        "@id": "https://www.ecovastuspaces.com/#business"
+      },
+      "areaServed": [
+        "Punjab",
+        "Haryana",
+        "Himachal Pradesh",
+        "Tricity"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ecovastuspaces.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Built Home Vastu Check",
+          "item": "https://www.ecovastuspaces.com/bana-hua-ghar-check"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "My kitchen is in the wrong direction. Must I break it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. Gas position, the direction you face while cooking, sink position and colours are tried first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "It is a flat or a rented home. Can anything change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes \u2014 bed position, sleeping direction, pooja place, study table and colours can all change without touching walls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I send to start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send the house plan photo on WhatsApp with the road side marked. We will tell you the next step."
+          }
+        }
+      ]
+    }
+  ]
+};
+
+const S = {
+  page: { background: "linear-gradient(180deg,#ffffff 0%,#faf8f3 100%)", color: "#1d2b24", padding: "56px 20px 72px" },
+  wrap: { maxWidth: 860, margin: "0 auto" },
+  eyebrow: { color: "#b08a3c", letterSpacing: 3, fontSize: 13, fontWeight: 700, textTransform: "uppercase", textAlign: "center" },
+  h1: { textAlign: "center", color: "#123c2d", fontSize: "clamp(30px,6vw,48px)", margin: "10px 0 8px", lineHeight: 1.15 },
+  rule: { width: 72, height: 3, background: "#c8a96f", margin: "14px auto 20px", borderRadius: 2 },
+  intro: { textAlign: "center", maxWidth: 680, margin: "0 auto 36px", fontSize: 17, lineHeight: 1.65, color: "#43534a" },
+  grid: { display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", gap: 18, marginBottom: 36 },
+  card: { background: "#fff", border: "1px solid #e9e7e2", borderRadius: 16, padding: "22px 20px", boxShadow: "0 12px 28px -18px rgba(18,60,45,.35)" },
+  h2: { textAlign: "center", color: "#123c2d", fontSize: "clamp(24px,4.5vw,32px)", margin: "0 0 20px" },
+  h3: { color: "#123c2d", margin: "0 0 8px", fontSize: 18, lineHeight: 1.35 },
+  p: { margin: 0, lineHeight: 1.65, color: "#43534a", fontSize: 16 },
+  cta: { display: "block", width: "fit-content", margin: "8px auto 0", padding: "14px 30px", borderRadius: 999, background: "#123c2d", color: "#f5ecd7", fontWeight: 800, textDecoration: "none", fontSize: 17, boxShadow: "0 12px 28px rgba(18,60,45,.28)" },
+  note: { textAlign: "center", margin: "26px auto 0", maxWidth: 640, lineHeight: 1.65, color: "#43534a", fontSize: 16 },
+  link: { color: "#123c2d", fontWeight: 700 },
+};
+
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <main style={S.page}>
+        <div style={S.wrap}>
+          <p style={S.eyebrow}>EcoVastu Spaces</p>
+          <h1 style={S.h1} data-en="Built Home Vastu Check" data-hi="Bana Hua Ghar — Vastu Check">Built Home Vastu Check</h1>
+          <div style={S.rule} />
+          <p style={S.intro} data-en="Short answer: most built homes can be improved first without breaking anything. We check the main door, kitchen, toilets, bedrooms and the centre of the house, then suggest only what can actually be changed in your home." data-hi="Seedha jawab: zyadatar bane gharon mein pehle bina tode hi sudhaar ho sakta hai. Hum main door, kitchen, toilet, bedroom aur ghar ke beech ka hissa dekhte hain, phir wahi salaah dete hain jo aapke ghar mein sach mein ho sakti hai.">Short answer: most built homes can be improved first without breaking anything. We check the main door, kitchen, toilets, bedrooms and the centre of the house, then suggest only what can actually be changed in your home.</p>
+          <div style={S.grid}>
+          <div style={S.card}><h3 style={S.h3} data-en="Send your plan on WhatsApp" data-hi="Apna naksha WhatsApp par bhejein">Send your plan on WhatsApp</h3><p style={S.p} data-en="A photo of the house plan, or a simple sketch with directions, is enough to start." data-hi="Ghar ke nakshe ki photo, ya disha ke saath saada sketch, shuruaat ke liye kaafi hai.">A photo of the house plan, or a simple sketch with directions, is enough to start.</p></div>
+          <div style={S.card}><h3 style={S.h3} data-en="Direction and rooms are checked" data-hi="Disha aur kamre check hote hain">Direction and rooms are checked</h3><p style={S.p} data-en="Main door position, kitchen and toilet direction, sleeping direction and heavy items — checked in order of importance." data-hi="Main door ki jagah, kitchen-toilet ki disha, sone ki disha aur bhaari saamaan — ahmiyat ke hisaab se check hota hai.">Main door position, kitchen and toilet direction, sleeping direction and heavy items — checked in order of importance.</p></div>
+          <div style={S.card}><h3 style={S.h3} data-en="Practical changes first" data-hi="Pehle aasan badlaav">Practical changes first</h3><p style={S.p} data-en="Bed and gas position, pooja place, colours and storage side — demolition is the last option, not the first." data-hi="Bed aur gas ki jagah, pooja ki jagah, rang aur saamaan kis taraf rakha hai — tod-phod aakhri raasta hai, pehla nahi.">Bed and gas position, pooja place, colours and storage side — demolition is the last option, not the first.</p></div>
+          </div>
+          <h2 style={S.h2} data-en="Common questions" data-hi="Aam sawaal">Common questions</h2>
+          <div style={S.grid}>
+          <div style={S.card}><h3 style={S.h3} data-en="My kitchen is in the wrong direction. Must I break it?" data-hi="Meri kitchen galat disha mein hai. Kya todna padega?">My kitchen is in the wrong direction. Must I break it?</h3><p style={S.p} data-en="Usually not. Gas position, the direction you face while cooking, sink position and colours are tried first." data-hi="Aam taur par nahi. Pehle gas ki jagah, khana banate samay munh ki disha, sink ki jagah aur rang badle jaate hain.">Usually not. Gas position, the direction you face while cooking, sink position and colours are tried first.</p></div>
+          <div style={S.card}><h3 style={S.h3} data-en="It is a flat or a rented home. Can anything change?" data-hi="Flat hai ya kiraye ka ghar hai. Kuch badal sakta hai kya?">It is a flat or a rented home. Can anything change?</h3><p style={S.p} data-en="Yes — bed position, sleeping direction, pooja place, study table and colours can all change without touching walls." data-hi="Haan — bed ki jagah, sone ki disha, pooja ki jagah, padhne ki table aur rang, sab bina deewaar chhuye badal sakte hain.">Yes — bed position, sleeping direction, pooja place, study table and colours can all change without touching walls.</p></div>
+          <div style={S.card}><h3 style={S.h3} data-en="What should I send to start?" data-hi="Shuruaat ke liye kya bhejun?">What should I send to start?</h3><p style={S.p} data-en="Send the house plan photo on WhatsApp with the road side marked. We will tell you the next step." data-hi="WhatsApp par ghar ke nakshe ki photo bhejein, sadak wali taraf mark karke. Hum agla kadam bata denge.">Send the house plan photo on WhatsApp with the road side marked. We will tell you the next step.</p></div>
+          </div>
+          <a href="https://wa.me/917710788800?text=Namaste%2C%20mera%20bana%20hua%20ghar%20hai.%20Mujhe%20bina%20tod-phod%20ke%20Vastu%20check%20karwana%20hai." style={S.cta} data-en="Ask on WhatsApp" data-hi="WhatsApp par poochhein">Ask on WhatsApp</a>
+          <p style={S.note} data-en="Rajiv Garg, Principal Consultant, 30+ years. On-site across Punjab, Haryana, Himachal Pradesh and Tricity; online anywhere in India and abroad." data-hi="Rajiv Garg, Principal Consultant, 30+ years. Punjab, Haryana, Himachal Pradesh aur Tricity mein site par; online Bharat aur videsh mein kahin bhi.">Rajiv Garg, Principal Consultant, 30+ years. On-site across Punjab, Haryana, Himachal Pradesh and Tricity; online anywhere in India and abroad.</p>
+          <p style={S.note}><a href="/stories" style={S.link} data-en="Client stories" data-hi="Client stories">Client stories</a> &middot; <a href="/faq" style={S.link} data-en="Common questions" data-hi="Aam sawaal">Common questions</a> &middot; <a href="/compass" style={S.link} data-en="Online compass" data-hi="Online compass">Online compass</a></p>
+        </div>
+      </main>
+    </>
+  );
+}

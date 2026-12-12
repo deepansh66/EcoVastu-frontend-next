@@ -1,0 +1,135 @@
+import { pageMeta } from "@/lib/seo";
+
+export const metadata = pageMeta({
+  title: "Dukaan Aur Factory Vastu \u2014 Business Ke Liye Salaah | EcoVastu Spaces",
+  description: "Vastu guidance for shops, offices and factories by EcoVastu Spaces \u2014 entrance, cash counter, sitting direction, store and machinery placement. Rajiv Garg, Principal Consultant, 30+ years.",
+  path: "/dukaan-factory-vastu",
+});
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.ecovastuspaces.com/dukaan-factory-vastu#webpage",
+      "url": "https://www.ecovastuspaces.com/dukaan-factory-vastu",
+      "name": "Dukaan Aur Factory Vastu \u2014 Business Ke Liye Salaah | EcoVastu Spaces",
+      "description": "Vastu guidance for shops, offices and factories by EcoVastu Spaces \u2014 entrance, cash counter, sitting direction, store and machinery placement. Rajiv Garg, Principal Consultant, 30+ years.",
+      "isPartOf": {
+        "@id": "https://www.ecovastuspaces.com/#website"
+      },
+      "about": {
+        "@id": "https://www.ecovastuspaces.com/#business"
+      },
+      "publisher": {
+        "@id": "https://www.ecovastuspaces.com/#business"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Shop and Factory Vastu",
+      "provider": {
+        "@id": "https://www.ecovastuspaces.com/#business"
+      },
+      "areaServed": [
+        "Punjab",
+        "Haryana",
+        "Himachal Pradesh",
+        "Tricity"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ecovastuspaces.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Shop and Factory Vastu",
+          "item": "https://www.ecovastuspaces.com/dukaan-factory-vastu"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where should the cash counter be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the entrance and the shape of the shop. The counter, sitting direction and entrance are seen together before advising."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "We cannot shift machinery. Is a check still useful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Entrance use, office sitting, store side and movement paths can often improve without moving heavy machinery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you visit outside Barnala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On-site across Punjab, Haryana, Himachal Pradesh and Tricity; online anywhere in India and abroad."
+          }
+        }
+      ]
+    }
+  ]
+};
+
+const S = {
+  page: { background: "linear-gradient(180deg,#ffffff 0%,#faf8f3 100%)", color: "#1d2b24", padding: "56px 20px 72px" },
+  wrap: { maxWidth: 860, margin: "0 auto" },
+  eyebrow: { color: "#b08a3c", letterSpacing: 3, fontSize: 13, fontWeight: 700, textTransform: "uppercase", textAlign: "center" },
+  h1: { textAlign: "center", color: "#123c2d", fontSize: "clamp(30px,6vw,48px)", margin: "10px 0 8px", lineHeight: 1.15 },
+  rule: { width: 72, height: 3, background: "#c8a96f", margin: "14px auto 20px", borderRadius: 2 },
+  intro: { textAlign: "center", maxWidth: 680, margin: "0 auto 36px", fontSize: 17, lineHeight: 1.65, color: "#43534a" },
+  grid: { display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", gap: 18, marginBottom: 36 },
+  card: { background: "#fff", border: "1px solid #e9e7e2", borderRadius: 16, padding: "22px 20px", boxShadow: "0 12px 28px -18px rgba(18,60,45,.35)" },
+  h2: { textAlign: "center", color: "#123c2d", fontSize: "clamp(24px,4.5vw,32px)", margin: "0 0 20px" },
+  h3: { color: "#123c2d", margin: "0 0 8px", fontSize: 18, lineHeight: 1.35 },
+  p: { margin: 0, lineHeight: 1.65, color: "#43534a", fontSize: 16 },
+  cta: { display: "block", width: "fit-content", margin: "8px auto 0", padding: "14px 30px", borderRadius: 999, background: "#123c2d", color: "#f5ecd7", fontWeight: 800, textDecoration: "none", fontSize: 17, boxShadow: "0 12px 28px rgba(18,60,45,.28)" },
+  note: { textAlign: "center", margin: "26px auto 0", maxWidth: 640, lineHeight: 1.65, color: "#43534a", fontSize: 16 },
+  link: { color: "#123c2d", fontWeight: 700 },
+};
+
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <main style={S.page}>
+        <div style={S.wrap}>
+          <p style={S.eyebrow}>EcoVastu Spaces</p>
+          <h1 style={S.h1} data-en="Shop and Factory Vastu" data-hi="Dukaan Aur Factory — Vastu Salaah">Shop and Factory Vastu</h1>
+          <div style={S.rule} />
+          <p style={S.intro} data-en="Short answer: for a shop or factory, the entrance, cash counter, owner's sitting direction, store and heavy machinery placement matter most. Most corrections start with layout and placement, not demolition." data-hi="Seedha jawab: dukaan ya factory ke liye entrance, cash counter, malik ke baithne ki disha, store aur bhaari machine ki jagah sabse zyada mayne rakhti hai. Zyadatar sudhaar layout aur jagah badalne se shuru hote hain, tod-phod se nahi.">Short answer: for a shop or factory, the entrance, cash counter, owner's sitting direction, store and heavy machinery placement matter most. Most corrections start with layout and placement, not demolition.</p>
+          <div style={S.grid}>
+          <div style={S.card}><h3 style={S.h3} data-en="Send shop or factory plan" data-hi="Dukaan ya factory ka naksha bhejein">Send shop or factory plan</h3><p style={S.p} data-en="A plan photo with the road side and main entrance marked is enough to start." data-hi="Sadak wali taraf aur main entrance mark karke nakshe ki photo shuruaat ke liye kaafi hai.">A plan photo with the road side and main entrance marked is enough to start.</p></div>
+          <div style={S.card}><h3 style={S.h3} data-en="Entrance and counter are checked" data-hi="Entrance aur counter check hota hai">Entrance and counter are checked</h3><p style={S.p} data-en="Customer entry, cash counter position, sitting direction and where stock is kept." data-hi="Customer ka aana, cash counter ki jagah, baithne ki disha aur stock kahan rakha hai.">Customer entry, cash counter position, sitting direction and where stock is kept.</p></div>
+          <div style={S.card}><h3 style={S.h3} data-en="Practical layout changes first" data-hi="Pehle aasan layout badlaav">Practical layout changes first</h3><p style={S.p} data-en="Counter, seating, store and display placement are adjusted before any structural change is suggested." data-hi="Counter, baithne ki jagah, store aur display ki jagah pehle badli jaati hai, koi bada badlaav baad mein socha jaata hai.">Counter, seating, store and display placement are adjusted before any structural change is suggested.</p></div>
+          </div>
+          <h2 style={S.h2} data-en="Common questions" data-hi="Aam sawaal">Common questions</h2>
+          <div style={S.grid}>
+          <div style={S.card}><h3 style={S.h3} data-en="Where should the cash counter be?" data-hi="Cash counter kahan hona chahiye?">Where should the cash counter be?</h3><p style={S.p} data-en="It depends on the entrance and the shape of the shop. The counter, sitting direction and entrance are seen together before advising." data-hi="Ye entrance aur dukaan ke aakaar par nirbhar hai. Counter, baithne ki disha aur entrance teeno saath dekh kar salaah di jaati hai.">It depends on the entrance and the shape of the shop. The counter, sitting direction and entrance are seen together before advising.</p></div>
+          <div style={S.card}><h3 style={S.h3} data-en="We cannot shift machinery. Is a check still useful?" data-hi="Machine nahi hila sakte. Check ka fayda hai kya?">We cannot shift machinery. Is a check still useful?</h3><p style={S.p} data-en="Yes. Entrance use, office sitting, store side and movement paths can often improve without moving heavy machinery." data-hi="Haan. Entrance ka istemal, office mein baithna, store ki taraf aur aane-jaane ke raaste aksar bina bhaari machine hilaye behtar ho sakte hain.">Yes. Entrance use, office sitting, store side and movement paths can often improve without moving heavy machinery.</p></div>
+          <div style={S.card}><h3 style={S.h3} data-en="Do you visit outside Barnala?" data-hi="Kya aap Barnala se bahar aate hain?">Do you visit outside Barnala?</h3><p style={S.p} data-en="On-site across Punjab, Haryana, Himachal Pradesh and Tricity; online anywhere in India and abroad." data-hi="Punjab, Haryana, Himachal Pradesh aur Tricity mein site par; online Bharat aur videsh mein kahin bhi.">On-site across Punjab, Haryana, Himachal Pradesh and Tricity; online anywhere in India and abroad.</p></div>
+          </div>
+          <a href="https://wa.me/917710788800?text=Namaste%2C%20meri%20dukaan/factory%20hai.%20Mujhe%20karobaar%20ke%20liye%20Vastu%20salaah%20chahiye." style={S.cta} data-en="Ask on WhatsApp" data-hi="WhatsApp par poochhein">Ask on WhatsApp</a>
+          <p style={S.note} data-en="Rajiv Garg, Principal Consultant, 30+ years. On-site across Punjab, Haryana, Himachal Pradesh and Tricity; online anywhere in India and abroad." data-hi="Rajiv Garg, Principal Consultant, 30+ years. Punjab, Haryana, Himachal Pradesh aur Tricity mein site par; online Bharat aur videsh mein kahin bhi.">Rajiv Garg, Principal Consultant, 30+ years. On-site across Punjab, Haryana, Himachal Pradesh and Tricity; online anywhere in India and abroad.</p>
+          <p style={S.note}><a href="/services/consultation" style={S.link} data-en="Vastu consultation" data-hi="Vastu consultation">Vastu consultation</a> &middot; <a href="/stories" style={S.link} data-en="Client stories" data-hi="Client stories">Client stories</a> &middot; <a href="/faq" style={S.link} data-en="Common questions" data-hi="Aam sawaal">Common questions</a></p>
+        </div>
+      </main>
+    </>
+  );
+}
