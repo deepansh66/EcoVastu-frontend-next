@@ -9,26 +9,72 @@ const DIRS = [
 
 export default function Compass() {
   const [heading, setHeading] = useState(null);
-  const [state, setState] = useState("idle"); // idle | live | denied | unsupported
+  const [state, setState] = useState("idle"); // idle | waiting | live | relative | denied | unsupported
   const smooth = useRef(null);
   const raf = useRef(null);
+  const mode = useRef(null); // "absolute" (true north) | "relative" (fallback only)
+  const lastRelative = useRef(null);
+  const fallbackTimer = useRef(null);
 
-  function onOrientation(e) {
-    let h = null;
-    if (typeof e.webkitCompassHeading === "number") h = e.webkitCompassHeading;
-    else if (e.absolute && typeof e.alpha === "number") h = (360 - e.alpha) % 360;
-    else if (typeof e.alpha === "number") h = (360 - e.alpha) % 360;
-    if (h === null || Number.isNaN(h)) return;
-    // shortest-path smoothing so the dial glides instead of jumping
+  function applyHeading(h) {
+    // shortest-path low-pass smoothing; deadband so the dial settles
+    // instead of drifting/jittering when the phone is held still
     if (smooth.current === null) smooth.current = h;
-    let diff = ((h - smooth.current + 540) % 360) - 180;
-    smooth.current = (smooth.current + diff * 0.18 + 360) % 360;
+    const diff = ((h - smooth.current + 540) % 360) - 180;
+    if (Math.abs(diff) > 0.25) {
+      const k = Math.abs(diff) > 25 ? 0.4 : 0.15;
+      smooth.current = (smooth.current + diff * k + 360) % 360;
+    }
     if (!raf.current) {
       raf.current = requestAnimationFrame(() => {
         raf.current = null;
-        setHeading(Math.round(smooth.current));
-        setState("live");
+        setHeading((prev) => {
+          const next = smooth.current;
+          if (prev !== null && Math.abs(((next - prev + 540) % 360) - 180) < 0.4) return prev;
+          return next;
+        });
+        setState(mode.current === "relative" ? "relative" : "live");
       });
+    }
+  }
+
+  function screenAngle() {
+    const a = window.screen?.orientation?.angle;
+    return typeof a === "number" ? a : (window.orientation || 0);
+  }
+
+  // True-north source: deviceorientationabsolute (Android/Chrome) or an
+  // event flagged absolute. heading = 360 - alpha (+ screen rotation).
+  function onAbsolute(e) {
+    if (typeof e.alpha !== "number" || Number.isNaN(e.alpha)) return;
+    mode.current = "absolute";
+    if (fallbackTimer.current) { clearTimeout(fallbackTimer.current); fallbackTimer.current = null; }
+    applyHeading((360 - e.alpha + screenAngle() + 360) % 360);
+  }
+
+  function onOrientation(e) {
+    // iOS Safari: webkitCompassHeading is already true-north heading
+    if (typeof e.webkitCompassHeading === "number" && !Number.isNaN(e.webkitCompassHeading)) {
+      mode.current = "absolute";
+      applyHeading((e.webkitCompassHeading + 360) % 360);
+      return;
+    }
+    if (e.absolute && typeof e.alpha === "number") { onAbsolute(e); return; }
+    // Relative alpha has an arbitrary zero point — it must NEVER be mixed
+    // with absolute readings (that made the dial rotate with the phone and
+    // never settle). Keep it only as a fallback if no absolute event arrives.
+    if (typeof e.alpha !== "number" || Number.isNaN(e.alpha)) return;
+    lastRelative.current = (360 - e.alpha + screenAngle() + 360) % 360;
+    if (mode.current === "relative") { applyHeading(lastRelative.current); return; }
+    if (mode.current === null && !fallbackTimer.current) {
+      fallbackTimer.current = setTimeout(() => {
+        fallbackTimer.current = null;
+        if (mode.current === null && lastRelative.current !== null) {
+          mode.current = "relative";
+          smooth.current = null;
+          applyHeading(lastRelative.current);
+        }
+      }, 1200);
     }
   }
 
@@ -40,7 +86,8 @@ export default function Compass() {
         if (res !== "granted") { setState("denied"); return; }
       }
       if (typeof DeviceOrientationEvent === "undefined") { setState("unsupported"); return; }
-      window.addEventListener("deviceorientationabsolute", onOrientation, true);
+      mode.current = null; smooth.current = null; lastRelative.current = null;
+      window.addEventListener("deviceorientationabsolute", onAbsolute, true);
       window.addEventListener("deviceorientation", onOrientation, true);
       setState("waiting");
       setTimeout(() => setState((s) => (s === "waiting" ? "unsupported" : s)), 3500);
@@ -48,11 +95,13 @@ export default function Compass() {
   }
 
   useEffect(() => () => {
-    window.removeEventListener("deviceorientationabsolute", onOrientation, true);
+    window.removeEventListener("deviceorientationabsolute", onAbsolute, true);
     window.removeEventListener("deviceorientation", onOrientation, true);
+    if (fallbackTimer.current) clearTimeout(fallbackTimer.current);
   }, []);
 
   const deg = heading ?? 0;
+  const degShown = Math.round(deg) % 360;
   const dir = DIRS[Math.round(deg / 45) % 8];
   const ticks = [];
   for (let d = 0; d < 360; d += 2) {
@@ -102,7 +151,7 @@ export default function Compass() {
           style={{ width: "100%", height: "100%", display: "block", filter: "drop-shadow(0 24px 48px rgba(0,0,0,.45))" }}>
           <circle cx="200" cy="200" r="196" fill="#0e3326" stroke="#c9a24b" strokeWidth="3" />
           <circle cx="200" cy="200" r="182" fill="none" stroke="rgba(201,162,75,.35)" strokeWidth="1.5" />
-          <g style={{ transform: `rotate(${-deg}deg)`, transformOrigin: "200px 200px", transition: "transform .18s linear" }}>
+          <g style={{ transform: `rotate(${-deg}deg)`, transformOrigin: "200px 200px" }}>
             {ticks}{numbers}{letters}
             {/* needle */}
             <polygon points="200,58 214,200 200,182 186,200" fill="#e4572e" />
@@ -114,10 +163,15 @@ export default function Compass() {
       </div>
 
       <div aria-live="polite" style={{ marginTop: 20, minHeight: 92 }}>
-        {state === "live" ? (
+        {state === "live" || state === "relative" ? (
           <>
-            <div style={{ fontSize: "clamp(44px,10vw,64px)", fontWeight: 800, lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>{deg}°</div>
+            <div style={{ fontSize: "clamp(44px,10vw,64px)", fontWeight: 800, lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>{degShown}°</div>
             <div style={{ fontSize: 19, color: "#c9a24b", fontWeight: 700, marginTop: 6 }}>{dir[0]} — {dir[1]}</div>
+            {state === "relative" && (
+              <p style={{ maxWidth: 440, margin: "12px auto 0", opacity: .92, fontSize: 14 }}>
+                <span data-en="For true North, open this page in Chrome and move the phone in a figure-8 to calibrate." data-hi="Sahi North ke liye ye page Chrome mein kholein, aur phone ko 8 ke shape mein ghumakar calibrate karein.">For true North, open this page in Chrome and move the phone in a figure-8 to calibrate.</span>
+              </p>
+            )}
           </>
         ) : (
           <>
