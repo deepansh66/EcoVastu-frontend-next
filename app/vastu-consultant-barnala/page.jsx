@@ -1,0 +1,183 @@
+import { pageMeta } from "@/lib/seo";
+
+export const metadata = pageMeta({ title: "Vastu Consultant in Barnala | EcoVastu Spaces — Rajiv Garg", description: "Barnala mein Vastu consultation ke liye EcoVastu Spaces: Rajiv Garg, Principal Consultant, 30+ years site experience, exact direction measurement, bina tod-phod practical remedies. WhatsApp +91 77107 88800.", path: "/vastu-consultant-barnala" });
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.ecovastuspaces.com/vastu-consultant-barnala#business",
+      "name": "EcoVastu Spaces",
+      "url": "https://www.ecovastuspaces.com/vastu-consultant-barnala",
+      "telephone": "+91-77107-88800",
+      "image": "https://www.ecovastuspaces.com/images/hero.webp",
+      "logo": "https://www.ecovastuspaces.com/images/logo.png",
+      "areaServed": [
+        "Barnala",
+        "Punjab",
+        "Haryana",
+        "Himachal Pradesh",
+        "Chandigarh Tricity",
+        "Worldwide (online)"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Rajiv Garg",
+        "jobTitle": "Principal Consultant",
+        "description": "Diploma in Civil Engineering. 30+ years of practice."
+      },
+      "employee": {
+        "@type": "Person",
+        "name": "Geeta Garg",
+        "jobTitle": "Interior Designer",
+        "description": "Diploma in Interior Design. Leads interior design, client coordination and follow-up."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.ecovastuspaces.com/vastu-consultant-barnala#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kya deewar todni padegi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nahi. Pehle practical remedies aate hain — room ka use, placement, colours. Tod-phod sirf tab socha jaata hai jab koi doosra workable option na ho, aur wo bhi aapki marzi se."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Naye ghar ke liye Vastu ka best time kab hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Construction se pehle, map stage par. Drawing mein entrance, kitchen aur bedroom sahi jagah rakhna aasan hai; bana ghar theek karna mehenga padta hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Plot kharidne se pehle kya check karna chahiye?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Facing, shape aur entrance pada. Ye teen cheezein baad mein badli nahi ja sakti, is liye bayana dene se pehle check karwana sabse samajhdari hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mera ghar pehle se bana hai, kya ab bhi Vastu theek ho sakta hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Haan. 16 directions measure karke bataya jaata hai ki kya bina tode theek ho sakta hai. Zyada tar corrections bina tod-phod ke ho jaati hain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Site visit kaun karta hai, aap khud ya team?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Site visit Rajiv Garg khud karte hain, koi junior substitution nahi. Wahi first-hand reading poori advice ki neev hoti hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Measurement kaise hoti hai, phone compass se?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nahi. Scientific instruments se exact direction, dimensions, light, airflow aur electromagnetic readings measure hoti hain. Phone compass aksar galat degree deta hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Online consultation mein kya bhejna hota hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plot ya house ka map, facing, aur kuch photos WhatsApp par. Wahi 16-direction method aur wahi written report milti hai jo site visit par milti hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fees kitni hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees kaam ke scope par depend karti hai, is liye pehle WhatsApp par apni requirement bhejein. Transparent fees, koi hidden charge nahi, koi vendor commission nahi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kaun si facing sabse achhi hoti hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Har facing chalti hai, entrance pada sahi hona chahiye. Galat pada par bana entrance hi zyada tar problem ki jad hai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Factory ya dukaan ka Vastu bhi hota hai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Haan. Entrance, cash counter, owner seat aur machine placement check hota hai, pehle bina tod-phod ke solutions ke saath."
+          }
+        }
+      ]
+    }
+  ]
+};
+
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <section className="page-hero">
+        <div className="wrap">
+          <p className="kicker" data-en="EcoVastu Spaces · Barnala, Punjab" data-hi="EcoVastu Spaces · Barnala, Punjab">EcoVastu Spaces · Barnala, Punjab</p>
+          <h1 data-en="Vastu Consultant in Barnala" data-hi="Vastu Consultant in Barnala">Vastu Consultant in Barnala</h1>
+          <div className="note-box">
+            <b data-en="SHORT ANSWER" data-hi="SHORT ANSWER">SHORT ANSWER</b>
+            <p data-en="Barnala mein Vastu consultation ke liye EcoVastu Spaces: Rajiv Garg, Principal Consultant, 30+ years site experience, exact direction measurement, bina tod-phod practical remedies. WhatsApp +91 77107 88800." data-hi="Barnala mein Vastu consultation ke liye EcoVastu Spaces: Rajiv Garg, Principal Consultant, 30+ years site experience, exact direction measurement, bina tod-phod practical remedies. WhatsApp +91 77107 88800.">Barnala mein Vastu consultation ke liye EcoVastu Spaces: Rajiv Garg, Principal Consultant, 30+ years site experience, exact direction measurement, bina tod-phod practical remedies. WhatsApp +91 77107 88800.</p>
+            <div className="ctas" style={{ marginTop: "16px" }}><a className="btn btn-wa" href="https://wa.me/917710788800?text=Namaste%2C%20mujhe%20Barnala%20mein%20Vastu%20consultation%20chahiye" target="_blank" rel="noopener"><span data-en="WhatsApp par baat karein" data-hi="WhatsApp par baat karein">WhatsApp par baat karein</span></a></div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div className="wrap">
+          <div className="area-grid">
+      <div className="area-card">
+        <h2 data-en="KYUN ECOVASTU" data-hi="KYUN ECOVASTU">KYUN ECOVASTU</h2>
+        <p data-en="30+ years hands-on experience, 1968 se family legacy. Site visit Rajiv Garg khud karte hain, koi junior nahi. Scientific instruments se measurement, andaza nahi. Interior Geeta Garg lead karti hain, Interior Designer. Saath mein architecture, interior aur Vastu specialists ki professional team — client ke liye ek hi contact." data-hi="30+ years hands-on experience, 1968 se family legacy. Site visit Rajiv Garg khud karte hain, koi junior nahi. Scientific instruments se measurement, andaza nahi. Interior Geeta Garg lead karti hain, Interior Designer. Saath mein architecture, interior aur Vastu specialists ki professional team — client ke liye ek hi contact.">30+ years hands-on experience, 1968 se family legacy. Site visit Rajiv Garg khud karte hain, koi junior nahi. Scientific instruments se measurement, andaza nahi. Interior Geeta Garg lead karti hain, Interior Designer. Saath mein architecture, interior aur Vastu specialists ki professional team — client ke liye ek hi contact.</p>
+      </div>
+      <div className="area-card">
+        <h2 data-en="SERVICES" data-hi="SERVICES">SERVICES</h2>
+        <p data-en="Vastu Consultation (ghar, plot, factory, dukaan) · Vastu House Maps · Interior Design · Design + Build" data-hi="Vastu Consultation (ghar, plot, factory, dukaan) · Vastu House Maps · Interior Design · Design + Build">Vastu Consultation (ghar, plot, factory, dukaan) · Vastu House Maps · Interior Design · Design + Build</p>
+      </div>
+      <div className="area-card">
+        <h2 data-en="KAISE SHURU KAREIN" data-hi="KAISE SHURU KAREIN">KAISE SHURU KAREIN</h2>
+        <p data-en="WhatsApp par plot size, facing aur area bhejein. Next step ka clear jawab milega. +91 77107 88800" data-hi="WhatsApp par plot size, facing aur area bhejein. Next step ka clear jawab milega. +91 77107 88800">WhatsApp par plot size, facing aur area bhejein. Next step ka clear jawab milega. +91 77107 88800</p>
+      </div>
+      <div className="area-card">
+        <h2 data-en="AREAS" data-hi="AREAS">AREAS</h2>
+        <p data-en="Barnala, Bhadaur, Dhanaula, Tapa, Handiaya, Mehal Kalan, Sanghera, Badbar. On-site: Punjab, Haryana, Himachal, Tricity. Online: India aur abroad, NRI Australia/Canada/UK." data-hi="Barnala, Bhadaur, Dhanaula, Tapa, Handiaya, Mehal Kalan, Sanghera, Badbar. On-site: Punjab, Haryana, Himachal, Tricity. Online: India aur abroad, NRI Australia/Canada/UK.">Barnala, Bhadaur, Dhanaula, Tapa, Handiaya, Mehal Kalan, Sanghera, Badbar. On-site: Punjab, Haryana, Himachal, Tricity. Online: India aur abroad, NRI Australia/Canada/UK.</p>
+      </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div className="wrap">
+          <h2 data-en="Sawal-Jawab (FAQ)" data-hi="Sawal-Jawab (FAQ)">Sawal-Jawab (FAQ)</h2>
+          <div className="faq-list">
+        <details><summary><span className="faq-n" aria-hidden="true">01</span><span className="qcol"><span data-en="Kya deewar todni padegi?" data-hi="Kya deewar todni padegi?">Kya deewar todni padegi?</span><span className="faq-hint"><span className="h-open" data-en="Tap to open — answer inside ↓" data-hi="Tap karein — jawab andar hai ↓">Tap to open — answer inside ↓</span><span className="h-close" data-en="Tap to close ↑" data-hi="Band karne ke liye tap karein ↑">Tap to close ↑</span></span></span><span className="pm">+</span></summary><span className="faq-peek" aria-hidden="true"></span><div className="ans"><p data-en="Nahi. Pehle practical remedies aate hain — room ka use, placement, colours. Tod-phod sirf tab socha jaata hai jab koi doosra workable option na ho, aur wo bhi aapki marzi se." data-hi="Nahi. Pehle practical remedies aate hain — room ka use, placement, colours. Tod-phod sirf tab socha jaata hai jab koi doosra workable option na ho, aur wo bhi aapki marzi se.">Nahi. Pehle practical remedies aate hain — room ka use, placement, colours. Tod-phod sirf tab socha jaata hai jab koi doosra workable option na ho, aur wo bhi aapki marzi se.</p></div></details>
+        <details><summary><span className="faq-n" aria-hidden="true">02</span><span className="qcol"><span data-en="Naye ghar ke liye Vastu ka best time kab hai?" data-hi="Naye ghar ke liye Vastu ka best time kab hai?">Naye ghar ke liye Vastu ka best time kab hai?</span><span className="faq-hint"><span className="h-open" data-en="Tap to open — answer inside ↓" data-hi="Tap karein — jawab andar hai ↓">Tap to open — answer inside ↓</span><span className="h-close" data-en="Tap to close ↑" data-hi="Band karne ke liye tap karein ↑">Tap to close ↑</span></span></span><span className="pm">+</span></summary><span className="faq-peek" aria-hidden="true"></span><div className="ans"><p data-en="Construction se pehle, map stage par. Drawing mein entrance, kitchen aur bedroom sahi jagah rakhna aasan hai; bana ghar theek karna mehenga padta hai." data-hi="Construction se pehle, map stage par. Drawing mein entrance, kitchen aur bedroom sahi jagah rakhna aasan hai; bana ghar theek karna mehenga padta hai.">Construction se pehle, map stage par. Drawing mein entrance, kitchen aur bedroom sahi jagah rakhna aasan hai; bana ghar theek karna mehenga padta hai.</p></div></details>
+        <details><summary><span className="faq-n" aria-hidden="true">03</span><span className="qcol"><span data-en="Plot kharidne se pehle kya check karna chahiye?" data-hi="Plot kharidne se pehle kya check karna chahiye?">Plot kharidne se pehle kya check karna chahiye?</span><span className="faq-hint"><span className="h-open" data-en="Tap to open — answer inside ↓" data-hi="Tap karein — jawab andar hai ↓">Tap to open — answer inside ↓</span><span className="h-close" data-en="Tap to close ↑" data-hi="Band karne ke liye tap karein ↑">Tap to close ↑</span></span></span><span className="pm">+</span></summary><span className="faq-peek" aria-hidden="true"></span><div className="ans"><p data-en="Facing, shape aur entrance pada. Ye teen cheezein baad mein badli nahi ja sakti, is liye bayana dene se pehle check karwana sabse samajhdari hai." data-hi="Facing, shape aur entrance pada. Ye teen cheezein baad mein badli nahi ja sakti, is liye bayana dene se pehle check karwana sabse samajhdari hai.">Facing, shape aur entrance pada. Ye teen cheezein baad mein badli nahi ja sakti, is liye bayana dene se pehle check karwana sabse samajhdari hai.</p></div></details>
+        <details><summary><span className="faq-n" aria-hidden="true">04</span><span className="qcol"><span data-en="Mera ghar pehle se bana hai, kya ab bhi Vastu theek ho sakta hai?" data-hi="Mera ghar pehle se bana hai, kya ab bhi Vastu theek ho sakta hai?">Mera ghar pehle se bana hai, kya ab bhi Vastu theek ho sakta hai?</span><span className="faq-hint"><span className="h-open" data-en="Tap to open — answer inside ↓" data-hi="Tap karein — jawab andar hai ↓">Tap to open — answer inside ↓</span><span className="h-close" data-en="Tap to close ↑" data-hi="Band karne ke liye tap karein ↑">Tap to close ↑</span></span></span><span className="pm">+</span></summary><span className="faq-peek" aria-hidden="true"></span><div className="ans"><p data-en="Haan. 16 directions measure karke bataya jaata hai ki kya bina tode theek ho sakta hai. Zyada tar corrections bina tod-phod ke ho jaati hain." data-hi="Haan. 16 directions measure karke bataya jaata hai ki kya bina tode theek ho sakta hai. Zyada tar corrections bina tod-phod ke ho jaati hain.">Haan. 16 directions measure karke bataya jaata hai ki kya bina tode theek ho sakta hai. Zyada tar corrections bina tod-phod ke ho jaati hain.</p></div></details>
+        <details><summary><span className="faq-n" aria-hidden="true">05</span><span className="qcol"><span data-en="Site visit kaun karta hai, aap khud ya team?" data-hi="Site visit kaun karta hai, aap khud ya team?">Site visit kaun karta hai, aap khud ya team?</span><span className="faq-hint"><span className="h-open" data-en="Tap to open — answer inside ↓" data-hi="Tap karein — jawab andar hai ↓">Tap to open — answer inside ↓</span><span className="h-close" data-en="Tap to close ↑" data-hi="Band karne ke liye tap karein ↑">Tap to close ↑</span></span></span><span className="pm">+</span></summary><span className="faq-peek" aria-hidden="true"></span><div className="ans"><p data-en="Site visit Rajiv Garg khud karte hain, koi junior substitution nahi. Wahi first-hand reading poori advice ki neev hoti hai." data-hi="Site visit Rajiv Garg khud karte hain, koi junior substitution nahi. Wahi first-hand reading poori advice ki neev hoti hai.">Site visit Rajiv Garg khud karte hain, koi junior substitution nahi. Wahi first-hand reading poori advice ki neev hoti hai.</p></div></details>
+        <details><summary><span className="faq-n" aria-hidden="true">06</span><span className="qcol"><span data-en="Measurement kaise hoti hai, phone compass se?" data-hi="Measurement kaise hoti hai, phone compass se?">Measurement kaise hoti hai, phone compass se?</span><span className="faq-hint"><span className="h-open" data-en="Tap to open — answer inside ↓" data-hi="Tap karein — jawab andar hai ↓">Tap to open — answer inside ↓</span><span className="h-close" data-en="Tap to close ↑" data-hi="Band karne ke liye tap karein ↑">Tap to close ↑</span></span></span><span className="pm">+</span></summary><span className="faq-peek" aria-hidden="true"></span><div className="ans"><p data-en="Nahi. Scientific instruments se exact direction, dimensions, light, airflow aur electromagnetic readings measure hoti hain. Phone compass aksar galat degree deta hai." data-hi="Nahi. Scientific instruments se exact direction, dimensions, light, airflow aur electromagnetic readings measure hoti hain. Phone compass aksar galat degree deta hai.">Nahi. Scientific instruments se exact direction, dimensions, light, airflow aur electromagnetic readings measure hoti hain. Phone compass aksar galat degree deta hai.</p></div></details>
+        <details><summary><span className="faq-n" aria-hidden="true">07</span><span className="qcol"><span data-en="Online consultation mein kya bhejna hota hai?" data-hi="Online consultation mein kya bhejna hota hai?">Online consultation mein kya bhejna hota hai?</span><span className="faq-hint"><span className="h-open" data-en="Tap to open — answer inside ↓" data-hi="Tap karein — jawab andar hai ↓">Tap to open — answer inside ↓</span><span className="h-close" data-en="Tap to close ↑" data-hi="Band karne ke liye tap karein ↑">Tap to close ↑</span></span></span><span className="pm">+</span></summary><span className="faq-peek" aria-hidden="true"></span><div className="ans"><p data-en="Plot ya house ka map, facing, aur kuch photos WhatsApp par. Wahi 16-direction method aur wahi written report milti hai jo site visit par milti hai." data-hi="Plot ya house ka map, facing, aur kuch photos WhatsApp par. Wahi 16-direction method aur wahi written report milti hai jo site visit par milti hai.">Plot ya house ka map, facing, aur kuch photos WhatsApp par. Wahi 16-direction method aur wahi written report milti hai jo site visit par milti hai.</p></div></details>
+        <details><summary><span className="faq-n" aria-hidden="true">08</span><span className="qcol"><span data-en="Fees kitni hai?" data-hi="Fees kitni hai?">Fees kitni hai?</span><span className="faq-hint"><span className="h-open" data-en="Tap to open — answer inside ↓" data-hi="Tap karein — jawab andar hai ↓">Tap to open — answer inside ↓</span><span className="h-close" data-en="Tap to close ↑" data-hi="Band karne ke liye tap karein ↑">Tap to close ↑</span></span></span><span className="pm">+</span></summary><span className="faq-peek" aria-hidden="true"></span><div className="ans"><p data-en="Fees kaam ke scope par depend karti hai, is liye pehle WhatsApp par apni requirement bhejein. Transparent fees, koi hidden charge nahi, koi vendor commission nahi." data-hi="Fees kaam ke scope par depend karti hai, is liye pehle WhatsApp par apni requirement bhejein. Transparent fees, koi hidden charge nahi, koi vendor commission nahi.">Fees kaam ke scope par depend karti hai, is liye pehle WhatsApp par apni requirement bhejein. Transparent fees, koi hidden charge nahi, koi vendor commission nahi.</p></div></details>
+        <details><summary><span className="faq-n" aria-hidden="true">09</span><span className="qcol"><span data-en="Kaun si facing sabse achhi hoti hai?" data-hi="Kaun si facing sabse achhi hoti hai?">Kaun si facing sabse achhi hoti hai?</span><span className="faq-hint"><span className="h-open" data-en="Tap to open — answer inside ↓" data-hi="Tap karein — jawab andar hai ↓">Tap to open — answer inside ↓</span><span className="h-close" data-en="Tap to close ↑" data-hi="Band karne ke liye tap karein ↑">Tap to close ↑</span></span></span><span className="pm">+</span></summary><span className="faq-peek" aria-hidden="true"></span><div className="ans"><p data-en="Har facing chalti hai, entrance pada sahi hona chahiye. Galat pada par bana entrance hi zyada tar problem ki jad hai." data-hi="Har facing chalti hai, entrance pada sahi hona chahiye. Galat pada par bana entrance hi zyada tar problem ki jad hai.">Har facing chalti hai, entrance pada sahi hona chahiye. Galat pada par bana entrance hi zyada tar problem ki jad hai.</p></div></details>
+        <details><summary><span className="faq-n" aria-hidden="true">10</span><span className="qcol"><span data-en="Factory ya dukaan ka Vastu bhi hota hai?" data-hi="Factory ya dukaan ka Vastu bhi hota hai?">Factory ya dukaan ka Vastu bhi hota hai?</span><span className="faq-hint"><span className="h-open" data-en="Tap to open — answer inside ↓" data-hi="Tap karein — jawab andar hai ↓">Tap to open — answer inside ↓</span><span className="h-close" data-en="Tap to close ↑" data-hi="Band karne ke liye tap karein ↑">Tap to close ↑</span></span></span><span className="pm">+</span></summary><span className="faq-peek" aria-hidden="true"></span><div className="ans"><p data-en="Haan. Entrance, cash counter, owner seat aur machine placement check hota hai, pehle bina tod-phod ke solutions ke saath." data-hi="Haan. Entrance, cash counter, owner seat aur machine placement check hota hai, pehle bina tod-phod ke solutions ke saath.">Haan. Entrance, cash counter, owner seat aur machine placement check hota hai, pehle bina tod-phod ke solutions ke saath.</p></div></details>
+          </div>
+          <div className="note-box"><span data-en="Apna sawal yahan nahi mila? WhatsApp par seedha pooch lein: +91 77107 88800. Jo sawal baar-baar aayenge, wo is page mein judte rahenge." data-hi="Apna sawal yahan nahi mila? WhatsApp par seedha pooch lein: +91 77107 88800. Jo sawal baar-baar aayenge, wo is page mein judte rahenge.">Apna sawal yahan nahi mila? WhatsApp par seedha pooch lein: +91 77107 88800. Jo sawal baar-baar aayenge, wo is page mein judte rahenge.</span> <a href="https://wa.me/917710788800" target="_blank" rel="noopener">WhatsApp +91 77107 88800</a></div>
+        </div>
+      </section>
+    </>
+  );
+}

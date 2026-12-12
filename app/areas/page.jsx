@@ -7,6 +7,21 @@ export default function Page() {
   return (
     <>
       <div dangerouslySetInnerHTML={{ __html: areasHtml }} />
+      <section>
+        <div className="wrap">
+          <h2 data-en="City pages" data-hi="Shehar ke pages">City pages</h2>
+          <div className="area-grid">
+            <div className="area-card">
+              <h3><a href="/vastu-consultant-barnala">Vastu Consultant in Barnala</a></h3>
+              <p data-en="Barnala, Bhadaur, Dhanaula, Tapa, Handiaya, Mehal Kalan, Sanghera, Badbar — ghar, plot, factory, dukaan." data-hi="Barnala, Bhadaur, Dhanaula, Tapa, Handiaya, Mehal Kalan, Sanghera, Badbar — ghar, plot, factory, dukaan.">Barnala, Bhadaur, Dhanaula, Tapa, Handiaya, Mehal Kalan, Sanghera, Badbar — ghar, plot, factory, dukaan.</p>
+            </div>
+            <div className="area-card">
+              <h3><a href="/vastu-consultant-sangrur">Vastu Consultant in Sangrur</a></h3>
+              <p data-en="Sangrur, Sunam, Dhuri, Lehragaga, Longowal — plot check aur map stage se shuruaat." data-hi="Sangrur, Sunam, Dhuri, Lehragaga, Longowal — plot check aur map stage se shuruaat.">Sangrur, Sunam, Dhuri, Lehragaga, Longowal — plot check aur map stage se shuruaat.</p>
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
