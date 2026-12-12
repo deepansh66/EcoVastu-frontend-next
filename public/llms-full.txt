@@ -111,7 +111,7 @@ Page: https://www.ecovastuspaces.com/plan
 ## Instrument-Based Site Verification
 
 Site visits are verified with scientific instruments — exact
-direction, dimensions, light, airflow and electromagnetic readings are measured,
+direction, dimensions, light, airflow and energy readings are measured,
 not guessed.
 
 ## How It Works
