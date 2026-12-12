@@ -65,6 +65,13 @@ export default function RootLayout({ children }) {
         <SiteHeader />
         <main id="main-content">{children}</main>
         <SiteFooter />
+        {/* Google Analytics 4 (async, does not block rendering) */}
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-WX2EC85EB7"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-WX2EC85EB7');`,
+          }}
+        />
       </body>
     </html>
   );
