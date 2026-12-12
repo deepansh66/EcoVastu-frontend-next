@@ -6,33 +6,64 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
-      "@id": "https://www.ecovastuspaces.com/vastu-consultant-sangrur#business",
-      "name": "EcoVastu Spaces",
+      "@type": "WebPage",
+      "@id": "https://www.ecovastuspaces.com/vastu-consultant-sangrur#webpage",
       "url": "https://www.ecovastuspaces.com/vastu-consultant-sangrur",
-      "telephone": "+91-77107-88800",
-      "image": "https://www.ecovastuspaces.com/images/hero.webp",
-      "logo": "https://www.ecovastuspaces.com/images/logo.png",
+      "name": "Vastu Consultant in Sangrur | EcoVastu Spaces — Rajiv Garg",
+      "isPartOf": {
+        "@id": "https://www.ecovastuspaces.com/#website"
+      },
+      "about": {
+        "@id": "https://www.ecovastuspaces.com/#business"
+      },
+      "breadcrumb": {
+        "@id": "https://www.ecovastuspaces.com/vastu-consultant-sangrur#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.ecovastuspaces.com/vastu-consultant-sangrur#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ecovastuspaces.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Areas We Serve",
+          "item": "https://www.ecovastuspaces.com/areas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vastu Consultant in Sangrur",
+          "item": "https://www.ecovastuspaces.com/vastu-consultant-sangrur"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.ecovastuspaces.com/vastu-consultant-sangrur#service",
+      "name": "Vastu Consultation in Sangrur",
+      "description": "Vastu consultation, Vastu house maps, interior design and design + build in Sangrur, Punjab — exact direction measurement, practical remedies without unnecessary demolition.",
+      "provider": {
+        "@id": "https://www.ecovastuspaces.com/#business"
+      },
       "areaServed": [
         "Sangrur",
-        "Punjab",
-        "Haryana",
-        "Himachal Pradesh",
-        "Chandigarh Tricity",
-        "Worldwide (online)"
-      ],
-      "founder": {
-        "@type": "Person",
-        "name": "Rajiv Garg",
-        "jobTitle": "Principal Consultant",
-        "description": "Diploma in Civil Engineering. 30+ years of practice."
-      },
-      "employee": {
-        "@type": "Person",
-        "name": "Geeta Garg",
-        "jobTitle": "Interior Designer",
-        "description": "Diploma in Interior Design. Leads interior design, client coordination and follow-up."
-      }
+        "Sunam",
+        "Dhuri",
+        "Lehragaga",
+        "Longowal",
+        "Bhawanigarh",
+        "Dirba",
+        "Moonak",
+        "Khanauri",
+        "Cheema"
+      ]
     },
     {
       "@type": "FAQPage",

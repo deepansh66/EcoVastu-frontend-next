@@ -1,10 +1,11 @@
-import { pageMeta } from "@/lib/seo";
+import { pageMeta, storyJsonLd } from "@/lib/seo";
 
 export const metadata = pageMeta({ title: "Barnala ke bane ghar ka Vastu check — bina tod-phod | EcoVastu Spaces — Client Story", description: "Barnala ke bane ghar ka Vastu check bina tod-phod: exact direction measurement, practical remedies, client Vipan Goyal ke shabdon mein. EcoVastu Spaces, 30+ years. WhatsApp +91 77107 88800.", path: "/stories/barnala-bane-ghar-vastu-check" });
 
 export default function Page() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(storyJsonLd["barnala-bane-ghar-vastu-check"]) }} />
       <section className="page-hero"><div className="wrap">
         <p className="kicker" data-en="Client Story · Barnala, Punjab" data-hi="Client Story · Barnala, Punjab">Client Story · Barnala, Punjab</p>
         <h1 data-en="Vastu check of a built home in Barnala — without demolition" data-hi="Barnala ke bane ghar ka Vastu check — bina tod-phod">Barnala ke bane ghar ka Vastu check — bina tod-phod</h1>
