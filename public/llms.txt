@@ -1,51 +1,31 @@
 # EcoVastu Spaces
 
-EcoVastu Spaces is a Vastu consultancy in Punjab, India. Vastu consultation
-for existing homes, offices and factories, Vastu house maps for new homes,
-interior design, design + build, and online Vastu plan concepts for plots
-across India and abroad. Practical remedies first — no unnecessary demolition,
-no fear-based advice.
+> EcoVastu Spaces is a Vastu consultancy based in Barnala, Punjab, India. It offers Vastu consultation for homes, offices and factories, Vastu house maps, interior design, design + build and online Vastu plans. On-site service across Punjab, Haryana, Himachal Pradesh and the Tricity; online consultation across the rest of India and abroad. Practical remedies first, no unnecessary demolition. Backed by a family legacy in design and construction since 1968.
 
-Principal Consultant: Rajiv Garg
-Phone: +91 77107 88800
-WhatsApp: https://wa.me/917710788800
-Website: https://www.ecovastuspaces.com/
+Principal Consultant Rajiv Garg (Diploma in Civil Engineering, 30+ years of practice) and Interior Designer Geeta Garg (Diploma in Interior Design) lead a team-based practice, working with a professional team of experienced specialists from architecture, interior design, Vastu and related fields. Clients deal with EcoVastu Spaces as their single point of contact. For fees and appointments, message WhatsApp +91 77107 88800.
+
+Languages: Hindi, Punjabi and English. Instagram: @ecovastuspaces | Facebook: ecovastuspaces | YouTube: @DailyVastuTips
 
 ## Services
 
-- Vastu Consultation: complete on-site / online Vastu check of an existing
-  home, office or factory — all 16 directions analysed with an exact degree
-  reading, room-by-room advice and a clear written report.
-- Vastu House Maps: house map made before construction — Vastu grid based on
-  the plot's direction and size, entrance on the correct pada, kitchen,
-  bedroom, pooja and toilet in their right zones.
-- Interior Design: interior design for living rooms, kitchens, bedrooms or
-  the whole home — balancing Vastu, premium looks and everyday comfort.
-- Design + Build: one team from design to construction — map, interiors and
-  execution together, so what is designed is exactly what gets built.
-- Online Vastu Plan: share your plot size, facing and rooms needed from
-  anywhere in India or abroad and get a human-reviewed Vastu floor plan
-  concept with climate notes. Concept only — not a construction or approval
-  drawing.
+- [Vastu Consultation](https://www.ecovastuspaces.com/services/consultation): On-site and online Vastu check of homes, offices and factories.
+- [Vastu House Maps](https://www.ecovastuspaces.com/services/house-maps): Vastu-based house maps before construction.
+- [Interior Design](https://www.ecovastuspaces.com/services/interior-design): Vastu-balanced interior design led by Geeta Garg.
+- [Design + Build](https://www.ecovastuspaces.com/services/design-build): Design and construction with one team.
+- [Online Vastu Plan](https://www.ecovastuspaces.com/plan): Online Vastu plan concept for any plot.
 
-## Key pages
+## Key Pages
 
-- Home: https://www.ecovastuspaces.com/
-- Services: https://www.ecovastuspaces.com/services
-- Vastu Consultation: https://www.ecovastuspaces.com/services/consultation
-- Vastu House Maps: https://www.ecovastuspaces.com/services/house-maps
-- Interior Design: https://www.ecovastuspaces.com/services/interior-design
-- Design + Build: https://www.ecovastuspaces.com/services/design-build
-- Areas We Serve: https://www.ecovastuspaces.com/areas
-- Online Vastu Plan: https://www.ecovastuspaces.com/plan
-- Vastu Knowledge Hub: https://www.ecovastuspaces.com/blog
-- Client Stories: https://www.ecovastuspaces.com/stories
-- Client Reviews: https://www.ecovastuspaces.com/reviews
-- FAQ: https://www.ecovastuspaces.com/faq
-- About: https://www.ecovastuspaces.com/about
-- Contact: https://www.ecovastuspaces.com/contact
+- [Home](https://www.ecovastuspaces.com/): Overview of EcoVastu Spaces.
+- [Services](https://www.ecovastuspaces.com/services): All services in one place.
+- [Areas We Serve](https://www.ecovastuspaces.com/areas): On-site and online coverage.
+- [Vastu Knowledge Hub](https://www.ecovastuspaces.com/blog): Articles and guidance on Vastu.
+- [Client Stories](https://www.ecovastuspaces.com/stories): Experiences shared by clients.
+- [Client Reviews](https://www.ecovastuspaces.com/reviews): Reviews from clients.
+- [FAQ](https://www.ecovastuspaces.com/faq): Common questions answered.
+- [About](https://www.ecovastuspaces.com/about): About EcoVastu Spaces.
+- [Contact](https://www.ecovastuspaces.com/contact): Phone, WhatsApp and enquiry details.
 
-## Areas served
+## Optional
 
-On-site consultation across Punjab; online consultation anywhere in India
-and abroad. Also serves Haryana, Himachal Pradesh and North India.
+- [Full details for AI assistants](https://www.ecovastuspaces.com/llms-full.txt): Complete information about services, areas and FAQ.
