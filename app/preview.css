@@ -38,13 +38,30 @@
   .lang-toggle{ display:inline-flex; background:transparent; border:1px solid var(--deep-line); border-radius:999px; padding:2px; gap:2px; }
   .lang-btn{ border:none; background:transparent; color:var(--deep-ink2); font:inherit; font-weight:600; font-size:.78rem; padding:6px 10px; border-radius:999px; cursor:pointer; min-height:32px; }
   .lang-btn.on{ background:var(--deep-ink); color:var(--deep); }
-  .menu-btn{ display:none; width:40px; height:40px; min-height:40px; flex:none; border:1px solid var(--deep-line); background:transparent; border-radius:8px; cursor:pointer; padding:0; align-items:center; justify-content:center; flex-direction:column; gap:5px; }
-  .menu-btn span{ display:block; width:18px; height:1.5px; background:var(--deep-ink); border-radius:2px; }
+  .menu-btn{ display:none; width:44px; height:44px; min-width:44px; min-height:44px; flex:none; border:1.5px solid rgba(244,241,234,.55); background:rgba(244,241,234,.1); border-radius:10px; cursor:pointer; padding:0; align-items:center; justify-content:center; flex-direction:column; gap:5px; }
+  .menu-btn span{ display:block; width:20px; height:2.5px; background:#f4f1ea; border-radius:2px; flex:none; }
   @media (max-width:900px){
+    /* Brand may shrink (name ellipsises) so the language toggle + menu
+       button can never be pushed off the right edge on narrow phones. */
+    .nav-in{ gap:10px; }
+    .brand{ flex:1 1 auto; min-width:0; }
+    .brand span{ white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .nav-cta{ margin-left:auto; }
     .menu-btn{ display:inline-flex; }
     nav.links{ display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; align-items:stretch; background:var(--deep); padding:10px clamp(26px,6vw,48px) 14px; border-bottom:1px solid rgba(200,169,111,.45); box-shadow:0 18px 30px -18px rgba(18,60,45,.55); }
     nav.links.open{ display:flex; }
     nav.links a{ padding:12px 10px; font-size:.95rem; min-height:44px; }
+  }
+  @media (max-width:560px){
+    header.nav .wrap{ padding-inline:16px; }
+    header.nav .brand{ font-size:.98rem; gap:8px; }
+    .brand .logo-img{ height:32px; }
+    .nav-cta{ gap:6px; }
+    .lang-btn{ padding:6px 8px; font-size:.74rem; }
+  }
+  @media (max-width:380px){
+    header.nav .brand{ font-size:.9rem; }
+    .lang-btn{ padding:5px 7px; }
   }
 
   .btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; text-decoration:none; font-weight:600; font-size:.92rem; border-radius:999px; padding:11px 20px; border:1px solid transparent; cursor:pointer; min-height:44px; }
