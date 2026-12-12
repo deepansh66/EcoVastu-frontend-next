@@ -102,9 +102,9 @@ export default function Page() {
               <PlanFigure
                 titleEn="Ground Floor"
                 titleHi="Ground Floor"
-                src="/images/map-20x62-ground-v12.webp"
-                src600="/images/map-20x62-ground-v12-600.webp"
-                pdf="/maps/map-20x62-ground-v12.pdf"
+                src="/images/map-20x62-ground-v15.webp"
+                src600="/images/map-20x62-ground-v15-600.webp"
+                pdf="/maps/map-20x62-ground-v15.pdf"
                 alt="20 by 62 north facing ground floor Vastu concept plan with full directions N S E W NE NW SE SW, stairs and lift marked"
                 width={1000}
                 height={2686}
@@ -112,9 +112,9 @@ export default function Page() {
               <PlanFigure
                 titleEn="First Floor"
                 titleHi="First Floor"
-                src="/images/map-20x62-first-v12.webp"
-                src600="/images/map-20x62-first-v12-600.webp"
-                pdf="/maps/map-20x62-first-v12.pdf"
+                src="/images/map-20x62-first-v15.webp"
+                src600="/images/map-20x62-first-v15-600.webp"
+                pdf="/maps/map-20x62-first-v15.pdf"
                 alt="20 by 62 north facing first floor Vastu concept plan with bedroom kitchen toilet living dining stairs labels and full directions"
                 width={1000}
                 height={2686}
@@ -122,10 +122,10 @@ export default function Page() {
             </div>
             <p
               style={S.note}
-              data-en="Disclaimer: This plan is only for your idea. For a perfect plan made for your own plot, take our professional service."
-              data-hi="Disclaimer: Ye plan sirf aapke idea ke liye hai. Apne plot ke liye perfect plan banwana hai to hamari professional service lein."
+              data-en="Note: This concept plan is only for an idea, not for working. If you would like a perfect plan for your own plot, our professional service is available — you are welcome to take it."
+              data-hi="Note: Ye concept plan sirf idea ke liye hai, working ke liye nahi. Apne plot ke liye perfect plan chahiye to hamari professional service available hai — aap chahein to le sakte hain."
             >
-              Disclaimer: This plan is only for your idea. For a perfect plan made for your own plot, take our professional service.
+              Note: This concept plan is only for an idea, not for working. If you would like a perfect plan for your own plot, our professional service is available — you are welcome to take it.
             </p>
             <a
               href="https://wa.me/917710788800?text=Namaste%2C%20mujhe%20apne%20plot%20ke%20liye%20Vastu%20map%20chahiye"
