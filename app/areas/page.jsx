@@ -19,6 +19,10 @@ export default function Page() {
               <h3><a href="/vastu-consultant-sangrur">Vastu Consultant in Sangrur</a></h3>
               <p data-en="Sangrur, Sunam, Dhuri, Lehragaga, Longowal — starting with plot checks and the map stage." data-hi="Sangrur, Sunam, Dhuri, Lehragaga, Longowal — plot check aur map stage se shuruaat.">Sangrur, Sunam, Dhuri, Lehragaga, Longowal — plot check aur map stage se shuruaat.</p>
             </div>
+            <div className="area-card">
+              <h3><a href="/vastu-consultant-ludhiana">Vastu Consultant in Ludhiana</a></h3>
+              <p data-en="Model Town, Sarabha Nagar, BRS Nagar, Dugri, Jamalpur, Haibowal, Civil Lines — factory, dukaan, ghar, flat." data-hi="Model Town, Sarabha Nagar, BRS Nagar, Dugri, Jamalpur, Haibowal, Civil Lines — factory, dukaan, ghar, flat.">Model Town, Sarabha Nagar, BRS Nagar, Dugri, Jamalpur, Haibowal, Civil Lines — factory, dukaan, ghar, flat.</p>
+            </div>
           </div>
         </div>
       </section>
