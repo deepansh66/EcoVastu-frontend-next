@@ -1,7 +1,7 @@
 import { pageMeta, blogJsonLd } from "@/lib/seo";
 import { blogConsultantHtml } from "@/lib/previewHtml";
 
-export const metadata = pageMeta({ title: "How to Choose a Vastu Consultant in Punjab? | EcoVastu Spaces", description: "Site visit, written report & senior expert — the full checklist", path: "/blog/choose-vastu-consultant-punjab", type: "article" });
+export const metadata = pageMeta({ title: "How to Choose a Vastu Consultant in Punjab? | EcoVastu Spaces", description: "How to choose a Vastu consultant in Punjab: site visit, exact degree reading, written report, practical remedies and senior expert personally handling your case.", path: "/blog/choose-vastu-consultant-punjab", type: "article", image: "https://www.ecovastuspaces.com/images/blog-consultant-luxury-v3.webp", imageAlt: "Illustrative Vastu consultation desk with house plans and brass compass" });
 
 export default function Page() {
   return (

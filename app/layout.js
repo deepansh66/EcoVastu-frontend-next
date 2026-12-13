@@ -35,7 +35,7 @@ export const metadata = {
     url: SITE_URL + "/",
     siteName: "EcoVastu Spaces",
     type: "website",
-    images: [{ url: HERO_IMAGE, width: 1200, height: 800, alt: "Neoclassical front elevation of a new home — a house map made with Vastu by EcoVastu Spaces" }],
+    images: [{ url: HERO_IMAGE, width: 1200, height: 800, alt: "Illustrative neoclassical premium home exterior design concept in warm evening light" }],
   },
   twitter: {
     card: "summary_large_image",

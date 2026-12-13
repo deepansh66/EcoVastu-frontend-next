@@ -3,7 +3,7 @@ import Compass from "./Compass";
 
 export const metadata = pageMeta({
   title: "Online Compass — Check Your Home Direction in Degrees | EcoVastu Spaces",
-  description: "Free online compass by EcoVastu Spaces — open on your phone, hold it flat and see your exact direction in degrees (0–360) for a quick Vastu direction check of your home, plot or office.",
+  description: "Free online compass by EcoVastu Spaces — open on your phone, hold it flat and see your live heading in degrees (0–360) for a quick Vastu direction check of your home, plot or office.",
   path: "/compass",
 });
 
@@ -15,7 +15,7 @@ const jsonLd = {
       "@id": "https://www.ecovastuspaces.com/compass#webpage",
       url: "https://www.ecovastuspaces.com/compass",
       name: "Online Compass — Check Your Home Direction in Degrees",
-      description: "Free online compass showing live heading in degrees for a quick Vastu direction check.",
+      description: "Free online compass showing a live heading in degrees for a quick direction check — confirm on the map before a final decision.",
       isPartOf: { "@id": "https://www.ecovastuspaces.com/#website" },
       about: { "@id": "https://www.ecovastuspaces.com/#business" },
       publisher: { "@id": "https://www.ecovastuspaces.com/#business" },

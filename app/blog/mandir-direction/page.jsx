@@ -1,7 +1,7 @@
 import { pageMeta, blogJsonLd } from "@/lib/seo";
 import { blogMandirHtml } from "@/lib/previewHtml";
 
-export const metadata = pageMeta({ title: "In Which Direction Should the Mandir Be in Your Home? | EcoVastu Spaces", description: "Plan, centre & the space around the mandir — not a name alone", path: "/blog/mandir-direction", type: "article" });
+export const metadata = pageMeta({ title: "In Which Direction Should the Mandir Be in Your Home? | EcoVastu Spaces", description: "Where should the home mandir be? Check the full plan, centre and space around it — not one direction name alone. Practical guidance without demolition.", path: "/blog/mandir-direction", type: "article", image: "https://www.ecovastuspaces.com/images/blog-mandir-luxury-v3.webp", imageAlt: "Illustrative luxury marble home mandir corner design concept" });
 
 export default function Page() {
   return (
