@@ -1,7 +1,7 @@
 import { pageMeta, blogJsonLd } from "@/lib/seo";
 import { blogChandigarhHtml } from "@/lib/previewHtml";
 
-export const metadata = pageMeta({ title: "Chandigarh / Tricity Ready Home Vastu Check — Without Unnecessary Demolition | EcoVastu Spaces", description: "Searching for a Vastu consultant near you in Chandigarh, Mohali or Panchkula? How a ready home or flat is checked first without demolition — main door, kitchen, toilet, bedroom and centre. Rajiv Garg, Principal Consultant, 30+ years. WhatsApp +91 77107 88800.", path: "/blog/chandigarh-ready-home-vastu-check", type: "article", image: "https://www.ecovastuspaces.com/images/interiors.webp", imageAlt: "Ready home living room in Chandigarh checked for Vastu without demolition", imageWidth: 1024, imageHeight: 1024 });
+export const metadata = pageMeta({ title: "Chandigarh / Tricity Ready Home Vastu Check — Without Unnecessary Demolition | EcoVastu Spaces", description: "Searching for a Vastu consultant near you in Chandigarh, Mohali or Panchkula? How a ready home or flat is checked first without demolition — main door, kitchen, toilet, bedroom and centre. Rajiv Garg, Principal Consultant, 30+ years. WhatsApp +91 77107 88800.", path: "/blog/chandigarh-ready-home-vastu-check", type: "article", image: "https://www.ecovastuspaces.com/images/interiors.webp", imageAlt: "Modern kitchen interior in a ready home in Chandigarh checked for Vastu without demolition", imageWidth: 1024, imageHeight: 1024 });
 
 export default function Page() {
   return (
