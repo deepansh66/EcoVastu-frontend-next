@@ -2,6 +2,7 @@ import RegisterForm from "@/components/auth/RegisterForm";
 import "@/styles/auth/Register.css";
 
 export const metadata = {
+  robots: { index: false, follow: false },
   title: "Register | EcoVastu Spaces",
   description:
     "Create your EcoVastu Spaces account to book appointments, manage consultations and receive personalized Vastu guidance.",

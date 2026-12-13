@@ -2,6 +2,7 @@ import LoginForm from "@/components/auth/LoginForm";
 import "@/styles/auth/Login.css";
 
 export const metadata = {
+  robots: { index: false, follow: false },
   title: "Login | EcoVastu Spaces",
   description:
     "Login to access your EcoVastu Spaces account, appointments and consultation history.",
