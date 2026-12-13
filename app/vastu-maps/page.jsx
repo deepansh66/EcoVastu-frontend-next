@@ -83,18 +83,18 @@ export default function Page() {
           <p
             style={S.intro}
             data-en="Concept house plans to give you an idea — plot size, facing and where the kitchen, bedroom, toilet and stairs sit, with full directions marked. New plans will keep being added here."
-            data-hi="Idea ke liye concept house plans — plot ka size, facing aur kitchen, bedroom, toilet, seedhiyan kahan rakhi hain, poori direction ke saath. Naye maps yahan judte rahenge."
+            data-hi="Idea ke liye concept house plans — plot ka size, facing aur kitchen, bedroom, toilet, stairs kahan rakhi hain, poori direction ke saath. Naye maps yahan judte rahenge."
           >
             Concept house plans to give you an idea — plot size, facing and where the kitchen, bedroom, toilet and stairs sit, with full directions marked. New plans will keep being added here.
           </p>
 
           <section style={S.card} aria-label="20 by 62 North facing concept plan">
             <h2 style={S.cardTitle} data-en="20' x 62' Concept Plan" data-hi="20' x 62' Concept Plan">20&apos; x 62&apos; Concept Plan</h2>
-            <p style={S.facing} data-en="North Facing" data-hi="North Facing (uttar disha)">North Facing</p>
+            <p style={S.facing} data-en="North Facing" data-hi="North Facing (uttar direction)">North Facing</p>
             <p
               style={S.dirs}
               data-en="Directions: N — North (main road side), S — South, E — East, W — West, with NE, NW, SE and SW corners marked on both maps."
-              data-hi="Direction: N — North (main road ki taraf), S — South, E — East, W — West, aur NE, NW, SE, SW kone dono maps par mark hain."
+              data-hi="Direction: N — North (main road ki taraf), S — South, E — East, W — West, aur NE, NW, SE, SW corner dono maps par mark hain."
             >
               Directions: N — North (main road side), S — South, E — East, W — West, with NE, NW, SE and SW corners marked on both maps.
             </p>

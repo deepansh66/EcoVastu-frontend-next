@@ -143,7 +143,7 @@ export default function Compass() {
     <section style={{ minHeight: "calc(100dvh - 64px)", background: "radial-gradient(90% 60% at 50% 38%, rgba(201,162,75,.14) 0%, rgba(201,162,75,0) 55%), radial-gradient(130% 100% at 50% 0%, #ffffff 0%, #fdfbf6 55%, #f7f2e7 100%)", color: "#14231c", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "28px 16px 36px", textAlign: "center" }}>
       <h1 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(28px,5vw,40px)", margin: "0 0 6px", fontWeight: 600, letterSpacing: ".02em", color: "#123c2d" }}>Online Compass</h1>
       <div aria-hidden style={{ width: 64, height: 2, background: "linear-gradient(90deg,transparent,#c9a24b,transparent)", margin: "0 0 10px" }} />
-      <p data-en="Check your home's direction" data-hi="Apne ghar ki disha check karein" style={{ margin: "0 0 18px", opacity: .85, fontSize: 15 }}>Check your home&apos;s direction</p>
+      <p data-en="Check your home's direction" data-hi="Apne ghar ki direction check karein" style={{ margin: "0 0 18px", opacity: .85, fontSize: 15 }}>Check your home&apos;s direction</p>
 
       <div style={{ position: "relative", width: "min(88vw,430px)", aspectRatio: "1", transform: "translateY(-8px)" }}>
         {/* soft ground shadow so the compass floats above the page, not stuck flat */}
