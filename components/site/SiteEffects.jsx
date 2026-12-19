@@ -22,6 +22,10 @@ function setLang(lang) {
     const v = n.getAttribute(lang === "hi" ? "data-hi" : "data-en");
     if (v !== null) n.innerHTML = v;
   });
+  document.querySelectorAll("img[data-alt-en]").forEach((n) => {
+    const v = n.getAttribute(lang === "hi" ? "data-alt-hi" : "data-alt-en");
+    if (v !== null) n.alt = v;
+  });
   document.documentElement.lang = lang === "hi" ? "hi" : "en";
   document.querySelectorAll(".lang-btn").forEach((b) => {
     const on = b.getAttribute("data-lang") === lang;
