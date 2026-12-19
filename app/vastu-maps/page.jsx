@@ -94,7 +94,7 @@ export default function Page() {
             <p
               style={S.dirs}
               data-en="Directions: N — North (main road side), S — South, E — East, W — West, with NE, NW, SE and SW corners marked on both maps."
-              data-hi="Direction: N — North (main road ki taraf), S — South, E — East, W — West, aur NE, NW, SE, SW corner dono maps par mark hain."
+              data-hi="Direction: N — North (main road ki side), S — South, E — East, W — West, aur NE, NW, SE, SW corner dono maps par mark hain."
             >
               Directions: N — North (main road side), S — South, E — East, W — West, with NE, NW, SE and SW corners marked on both maps.
             </p>

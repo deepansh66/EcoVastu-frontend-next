@@ -196,7 +196,7 @@ export default function Compass() {
             <div style={{ fontSize: 19, color: "#8a6d2f", fontWeight: 700, marginTop: 6 }}>{dir[0]} — {dir[1]}</div>
             {state === "relative" && (
               <p style={{ maxWidth: 440, margin: "12px auto 0", opacity: .92, fontSize: 14 }}>
-                <span data-en="For true North, open this page in Chrome and move the phone in a figure-8 to calibrate." data-hi="Sahi North ke liye ye page Chrome mein kholein, aur phone ko 8 ke shape mein ghumakar calibrate karein.">For true North, open this page in Chrome and move the phone in a figure-8 to calibrate.</span>
+                <span data-en="For true North, open this page in Chrome and move the phone in a figure-8 to calibrate." data-hi="Correct North ke liye ye page Chrome mein kholein, aur phone ko 8 ke shape mein ghumakar calibrate karein.">For true North, open this page in Chrome and move the phone in a figure-8 to calibrate.</span>
               </p>
             )}
           </>
