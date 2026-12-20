@@ -108,7 +108,7 @@ export default function Compass() {
     const major = d % 30 === 0, mid = d % 10 === 0;
     ticks.push(
       <line key={d} x1="200" y1={major ? 18 : mid ? 26 : 32} x2="200" y2="44"
-        stroke={major ? "#8a6d2f" : "rgba(28,43,36,.45)"}
+        stroke={major ? "#6b5218" : "rgba(28,43,36,.75)"}
         strokeWidth={major ? 3 : mid ? 2 : 1}
         transform={`rotate(${d} 200 200)`} />
     );
@@ -130,7 +130,7 @@ export default function Compass() {
     const cardinal = i % 2 === 0;
     return (
       <text key={L} x={200 + r * Math.sin(a)} y={200 - r * Math.cos(a)}
-        fill={L === "N" ? "#d63c1e" : cardinal ? "#14231c" : "#8a6d2f"}
+        fill={L === "N" ? "#d63c1e" : cardinal ? "#14231c" : "#6b5218"}
         fontSize={cardinal ? 40 : 26} fontWeight="800"
         textAnchor="middle" dominantBaseline="middle"
         transform={`rotate(${d} ${200 + r * Math.sin(a)} ${200 - r * Math.cos(a)})`}>
@@ -143,7 +143,7 @@ export default function Compass() {
     <section style={{ minHeight: "calc(100dvh - 64px)", background: "radial-gradient(90% 60% at 50% 38%, rgba(201,162,75,.14) 0%, rgba(201,162,75,0) 55%), radial-gradient(130% 100% at 50% 0%, #ffffff 0%, #fdfbf6 55%, #f7f2e7 100%)", color: "#14231c", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "28px 16px 36px", textAlign: "center" }}>
       <h1 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(28px,5vw,40px)", margin: "0 0 6px", fontWeight: 600, letterSpacing: ".02em", color: "#123c2d" }}>Online Compass</h1>
       <div aria-hidden style={{ width: 64, height: 2, background: "linear-gradient(90deg,transparent,#c9a24b,transparent)", margin: "0 0 10px" }} />
-      <p data-en="Check your home's direction" data-hi="Apne ghar ki direction check karein" style={{ margin: "0 0 18px", opacity: .85, fontSize: 15 }}>Check your home&apos;s direction</p>
+      <p data-en="Check your home's direction" data-hi="Apne ghar ki direction check karein" style={{ margin: "0 0 18px", opacity: .95, fontSize: 15 }}>Check your home&apos;s direction</p>
 
       <div style={{ position: "relative", width: "min(88vw,430px)", aspectRatio: "1", transform: "translateY(-8px)" }}>
         {/* soft ground shadow so the compass floats above the page, not stuck flat */}
@@ -193,7 +193,7 @@ export default function Compass() {
         {state === "live" || state === "relative" ? (
           <>
             <div style={{ fontSize: "clamp(44px,10vw,64px)", fontWeight: 800, lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>{degShown}°</div>
-            <div style={{ fontSize: 19, color: "#8a6d2f", fontWeight: 700, marginTop: 6 }}>{dir[0]} — {dir[1]}</div>
+            <div style={{ fontSize: 19, color: "#6b5218", fontWeight: 700, marginTop: 6 }}>{dir[0]} — {dir[1]}</div>
             {state === "relative" && (
               <p style={{ maxWidth: 440, margin: "12px auto 0", opacity: .92, fontSize: 14 }}>
                 <span data-en="For true North, open this page in Chrome and move the phone in a figure-8 to calibrate." data-hi="Correct North ke liye ye page Chrome mein kholein, aur phone ko 8 ke shape mein ghumakar calibrate karein.">For true North, open this page in Chrome and move the phone in a figure-8 to calibrate.</span>
@@ -219,11 +219,11 @@ export default function Compass() {
         )}
       </div>
 
-      <p style={{ margin: "10px 0 0", opacity: .8, fontSize: 14, maxWidth: 440 }}>
+      <p style={{ margin: "10px 0 0", opacity: .95, fontSize: 14, maxWidth: 440 }}>
         <span data-en="Hold the phone flat, away from metal and magnets." data-hi="Phone ko flat rakhein, metal aur magnet se door.">Hold the phone flat, away from metal and magnets.</span>
       </p>
       <a href="https://wa.me/917710788800?text=Namaste%2C%20mujhe%20Vastu%20consultation%20chahiye" target="_blank" rel="noopener"
-        style={{ marginTop: 22, color: "#8a6d2f", fontWeight: 700, textDecoration: "none", fontSize: 15 }}>
+        style={{ marginTop: 22, color: "#6b5218", fontWeight: 700, textDecoration: "none", fontSize: 15 }}>
         EcoVastu Spaces · WhatsApp +91 77107 88800
       </a>
     </section>

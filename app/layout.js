@@ -71,11 +71,10 @@ export default function RootLayout({ children }) {
             __html: `(function(){function setLang(lang){document.querySelectorAll("[data-en],[data-hi]").forEach(function(n){var v=n.getAttribute(lang==="hi"?"data-hi":"data-en");if(v!==null)n.innerHTML=v;});document.querySelectorAll("img[data-alt-en]").forEach(function(n){var v=n.getAttribute(lang==="hi"?"data-alt-hi":"data-alt-en");if(v!==null)n.alt=v;});document.documentElement.lang=lang==="hi"?"hi":"en";document.querySelectorAll(".lang-btn").forEach(function(b){var on=b.getAttribute("data-lang")===lang;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on?"true":"false");});try{localStorage.setItem("ecovastu-lang",lang);}catch(e){}}document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".lang-btn");if(b)setLang(b.getAttribute("data-lang"));});function apply(){try{setLang(localStorage.getItem("ecovastu-lang")||"en");}catch(e){}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",apply);else apply();})();`,
           }}
         />
-        {/* Google Analytics 4 (async, does not block rendering) */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-WX2EC85EB7"></script>
+        {/* Google Analytics 4 — loaded after page load so it never delays LCP */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-WX2EC85EB7');`,
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WX2EC85EB7');(function(){function loadGA(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-WX2EC85EB7';document.head.appendChild(s);}if(document.readyState==='complete')setTimeout(loadGA,1500);else window.addEventListener('load',function(){setTimeout(loadGA,1500);});})();`,
           }}
         />
       </body>
