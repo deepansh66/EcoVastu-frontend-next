@@ -48,7 +48,7 @@ const jsonLd = {
       "@type": "Service",
       "@id": "https://www.ecovastuspaces.com/vastu-consultant-sangrur#service",
       "name": "Vastu Consultation in Sangrur",
-      "description": "Vastu consultation, Vastu house maps, interior design and design + build in Sangrur, Punjab — exact direction measurement, practical remedies without unnecessary demolition.",
+      "description": "Vastu consultation, Vastu house maps, interior design in Sangrur, Punjab — exact direction measurement, practical remedies without unnecessary demolition.",
       "provider": {
         "@id": "https://www.ecovastuspaces.com/#business"
       },
@@ -181,7 +181,7 @@ export default function Page() {
       </div>
       <div className="area-card">
         <h2 data-en="Services for Sangrur" data-hi="Sangrur ke liye services">Sangrur ke liye services</h2>
-        <p data-en="Services for Sangrur: Plot Vastu Check · Vastu House Maps · Consultation for Built Homes, Factories and Shops · Interior Design · Design + Build" data-hi="Sangrur ke liye services: Plot Vastu Check · Vastu House Maps · Ready home, Factory aur Shop ki Consultation · Interior Design · Design + Build">Sangrur ke liye services: Plot Vastu Check · Vastu House Maps · Ready home, Factory aur Shop ki Consultation · Interior Design · Design + Build</p>
+        <p data-en="Services for Sangrur: Plot Vastu Check · Vastu House Maps · Consultation for Built Homes, Factories and Shops · Interior Design" data-hi="Sangrur ke liye services: Plot Vastu Check · Vastu House Maps · Ready home, Factory aur Shop ki Consultation · Interior Design">Sangrur ke liye services: Plot Vastu Check · Vastu House Maps · Ready home, Factory aur Shop ki Consultation · Interior Design</p>
       </div>
       <div className="area-card">
         <h2 data-en="How to begin" data-hi="Start aise karein">Start aise karein</h2>

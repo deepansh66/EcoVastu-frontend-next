@@ -48,7 +48,7 @@ const jsonLd = {
       "@type": "Service",
       "@id": "https://www.ecovastuspaces.com/vastu-consultant-ludhiana#service",
       "name": "Vastu Consultation in Ludhiana",
-      "description": "Vastu consultation for homes, flats, plots, shops, offices and factories in Ludhiana, Punjab, plus Vastu house maps, interior design and design + build — exact direction measurement, practical remedies without unnecessary demolition.",
+      "description": "Vastu consultation for homes, flats, plots, shops, offices and factories in Ludhiana, Punjab, plus Vastu house maps, interior design — exact direction measurement, practical remedies without unnecessary demolition.",
       "provider": {
         "@id": "https://www.ecovastuspaces.com/#business"
       },
@@ -191,7 +191,7 @@ export default function Page() {
       </div>
       <div className="area-card">
         <h2 data-en="SERVICES" data-hi="SERVICES">SERVICES</h2>
-        <p data-en="Vastu Consultation (home, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Design + Build · Online Vastu Plan" data-hi="Vastu Consultation (ghar, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Design + Build · Online Vastu Plan">Vastu Consultation (ghar, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Design + Build · Online Vastu Plan</p>
+        <p data-en="Vastu Consultation (home, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Online Vastu Plan" data-hi="Vastu Consultation (ghar, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Online Vastu Plan">Vastu Consultation (ghar, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Online Vastu Plan</p>
       </div>
       <div className="area-card">
         <h2 data-en="STARTING FROM LUDHIANA" data-hi="LUDHIANA SE Start">LUDHIANA SE Start</h2>

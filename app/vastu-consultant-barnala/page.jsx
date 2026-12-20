@@ -48,7 +48,7 @@ const jsonLd = {
       "@type": "Service",
       "@id": "https://www.ecovastuspaces.com/vastu-consultant-barnala#service",
       "name": "Vastu Consultation in Barnala",
-      "description": "Vastu consultation, Vastu house maps, interior design and design + build in Barnala, Punjab — exact direction measurement, practical remedies without unnecessary demolition.",
+      "description": "Vastu consultation, Vastu house maps, interior design in Barnala, Punjab — exact direction measurement, practical remedies without unnecessary demolition.",
       "provider": {
         "@id": "https://www.ecovastuspaces.com/#business"
       },
@@ -185,7 +185,7 @@ export default function Page() {
       </div>
       <div className="area-card">
         <h2 data-en="SERVICES" data-hi="SERVICES">SERVICES</h2>
-        <p data-en="Vastu Consultation (home, plot, factory, shop) · Vastu House Maps · Interior Design · Design + Build" data-hi="Vastu Consultation (ghar, plot, factory, shop) · Vastu House Maps · Interior Design · Design + Build">Vastu Consultation (ghar, plot, factory, shop) · Vastu House Maps · Interior Design · Design + Build</p>
+        <p data-en="Vastu Consultation (home, plot, factory, shop) · Vastu House Maps · Interior Design" data-hi="Vastu Consultation (ghar, plot, factory, shop) · Vastu House Maps · Interior Design">Vastu Consultation (ghar, plot, factory, shop) · Vastu House Maps · Interior Design</p>
       </div>
       <div className="area-card">
         <h2 data-en="HOW TO BEGIN" data-hi="KAISE Start KAREIN">KAISE Start KAREIN</h2>
