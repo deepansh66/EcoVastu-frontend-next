@@ -200,7 +200,7 @@ export default function Page() {
           </div>
           <figure style={{ margin: "22px 0" }}>
             <img src="/images/vastu-consultant-chandigarh-sector-kothi.webp" alt="Premium sector kothi home in Chandigarh checked for Vastu direction" data-alt-en="Premium sector kothi home in Chandigarh checked for Vastu direction" data-alt-hi="Chandigarh ki premium sector kothi, Vastu direction check ke saath" width="1200" height="800" loading="eager" fetchPriority="high" decoding="async" style={{ width: "100%", height: "auto", borderRadius: "16px" }} />
-            <figcaption style={{ fontSize: "11px", color: "#7d7d7d", opacity: 0.55, textAlign: "center", marginTop: "6px" }} data-en={"Concept Design"} data-hi={"Concept Design"}>Concept Design</figcaption>
+            <figcaption style={{ fontSize: "9px", color: "#666666", opacity: 0.45, textAlign: "center", marginTop: "6px" }} data-en={"Concept Design"} data-hi={"Concept Design"}>Concept Design</figcaption>
           </figure>
         </div>
       </section>

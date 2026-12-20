@@ -11,7 +11,7 @@ export default function Page() {
         <h1 data-en="Vastu check of a built home in Barnala — without demolition" data-hi="Barnala ke ready home ka Vastu check — bina tod-phod">Barnala ke ready home ka Vastu check — bina tod-phod</h1>
         <figure style={{ margin: "24px 0" }}>
           <img src="/images/barnala-story.webp" srcSet="/images/barnala-story-800.webp 800w, /images/barnala-story.webp 1200w" sizes="(max-width: 760px) 92vw, 924px" width={1200} height={800} fetchPriority="high" decoding="async" alt="Barnala ready home ka Vastu check bina tod-phod, EcoVastu Spaces illustration" style={{ width: "100%", height: "auto", borderRadius: "16px" }} />
-          <figcaption style={{ fontSize: "11px", color: "#7d7d7d", opacity: 0.55, textAlign: "center", marginTop: "6px" }}>Concept Design</figcaption>
+          <figcaption style={{ fontSize: "9px", color: "#666666", opacity: 0.45, textAlign: "center", marginTop: "6px" }}>Concept Design</figcaption>
         </figure>
       <div className="note-box" style={{ marginTop: "24px" }}>
         <p data-en="<b>Short answer.</b> A built home in Barnala was checked with exact direction measurement, every room was examined, and the changes were made through room use, placement and colours — without demolishing a single wall." data-hi="<b>Clear answer.</b> Barnala ke ready home mein exact direction measurement ke saath check hua, har room dekha gaya, aur change room ke use, placement aur colours se hue — bina ek bhi wall tode."><b>Clear answer.</b> Barnala ke ready home mein exact direction measurement ke saath check hua, har room dekha gaya, aur change room ke use, placement aur colours se hue — bina ek bhi wall tode.</p>
