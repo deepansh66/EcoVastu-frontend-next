@@ -191,7 +191,7 @@ export default function Page() {
       </div>
       <div className="area-card">
         <h2 data-en="SERVICES" data-hi="SERVICES">SERVICES</h2>
-        <p data-en="Vastu Consultation (home, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Online Vastu Plan" data-hi="Vastu Consultation (ghar, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Online Vastu Plan">Vastu Consultation (ghar, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Online Vastu Plan</p>
+        <p data-en="Vastu Consultation (home, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Get Your Plot Plan" data-hi="Vastu Consultation (ghar, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Apne Plot Ka Map Banwayein">Vastu Consultation (ghar, flat, plot, factory, shop, office) · Vastu House Maps · Interior Design · Get Your Plot Plan</p>
       </div>
       <div className="area-card">
         <h2 data-en="STARTING FROM LUDHIANA" data-hi="LUDHIANA SE Start">LUDHIANA SE Start</h2>

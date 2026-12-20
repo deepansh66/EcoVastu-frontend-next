@@ -5,7 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 // Client behaviours ported from the preview's script (script1.js), minus view
 // switching (views are real routes now): mobile menu, EN/Hinglish toggle
 // (data-en/data-hi, persisted site-wide in localStorage), active nav state,
-// and the Online Vastu Plan WhatsApp-link builder.
+// and the Get Your Plot Plan WhatsApp-link builder.
 const LANG_KEY = "ecovastu-lang";
 const NAV_FOR_PATH = [
   ["/services", "services"], ["/areas", "areas"], ["/plan", "plan"],
@@ -41,7 +41,7 @@ function bindPlanForm() {
   planBtn.dataset.evBound = "1";
   const val = (id) => { const el = document.getElementById(id); return el ? el.value.trim() : ""; };
   const refresh = () => {
-    const lines = ["Namaste, mujhe Online Vastu Plan ke liye enquiry karni hai."];
+    const lines = ["Namaste, mujhe apne plot ka map banwana hai."];
     if (val("planPlotSize")) lines.push("Plot size: " + val("planPlotSize"));
     if (val("planFacing")) lines.push("Facing: " + val("planFacing"));
     if (val("planFloors")) lines.push("Floors: " + val("planFloors"));

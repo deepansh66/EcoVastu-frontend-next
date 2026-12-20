@@ -1,7 +1,7 @@
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Vastu Maps — Concept House Plans | EcoVastu Spaces",
+  title: "Sample Concept Plans | EcoVastu Spaces",
   description:
     "Vastu concept house plans by EcoVastu Spaces — see plot size, facing and room placement (kitchen, bedroom, toilet, stairs) with full directions. Concept plans only; get your own plot checked by Rajiv Garg, Principal Consultant, 30+ years.",
   path: "/vastu-maps",
@@ -14,7 +14,7 @@ const jsonLd = {
       "@type": "CollectionPage",
       "@id": "https://www.ecovastuspaces.com/vastu-maps#webpage",
       url: "https://www.ecovastuspaces.com/vastu-maps",
-      name: "Vastu Maps — Concept House Plans",
+      name: "Sample Concept Plans",
       description:
         "Concept house plans with plot size, facing, full directions and room labels, by EcoVastu Spaces.",
       isPartOf: { "@id": "https://www.ecovastuspaces.com/#website" },
@@ -25,7 +25,7 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ecovastuspaces.com/" },
-        { "@type": "ListItem", position: 2, name: "Vastu Maps", item: "https://www.ecovastuspaces.com/vastu-maps" },
+        { "@type": "ListItem", position: 2, name: "Sample Concept Plans", item: "https://www.ecovastuspaces.com/vastu-maps" },
       ],
     },
   ],
@@ -78,7 +78,7 @@ export default function Page() {
       <main style={S.page}>
         <div style={S.wrap}>
           <p style={S.eyebrow} data-en="EcoVastu Spaces" data-hi="EcoVastu Spaces">EcoVastu Spaces</p>
-          <h1 style={S.h1} data-en="Vastu Maps" data-hi="Vastu Maps">Vastu Maps</h1>
+          <h1 style={S.h1} data-en="Sample Concept Plans" data-hi="Sample Map Dekhein">Sample Concept Plans</h1>
           <div style={S.rule} />
           <p
             style={S.intro}
