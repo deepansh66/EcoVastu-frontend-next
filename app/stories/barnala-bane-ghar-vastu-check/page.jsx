@@ -7,7 +7,6 @@ export default function Page() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(storyJsonLd["barnala-bane-ghar-vastu-check"]) }} />
       <section className="page-hero"><div className="wrap">
-        <p className="kicker" data-en="Client Story · Barnala, Punjab" data-hi="Client Story · Barnala, Punjab">Client Story · Barnala, Punjab</p>
         <h1 data-en="Vastu check of a built home in Barnala — without demolition" data-hi="Barnala ke ready home ka Vastu check — bina tod-phod">Barnala ke ready home ka Vastu check — bina tod-phod</h1>
         <figure style={{ margin: "24px 0" }}>
           <img src="/images/barnala-story.webp" srcSet="/images/barnala-story-800.webp 800w, /images/barnala-story.webp 1200w" sizes="(max-width: 760px) 92vw, 924px" width={1200} height={800} fetchPriority="high" decoding="async" alt="Barnala ready home ka Vastu check bina tod-phod, EcoVastu Spaces illustration" style={{ width: "100%", height: "auto", borderRadius: "16px" }} />
