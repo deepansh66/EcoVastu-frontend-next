@@ -1,6 +1,6 @@
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "Vastu Consultant in Chandigarh | EcoVastu Spaces — Rajiv Garg", description: "Vastu consultation for a flat, house or plot in Chandigarh — EcoVastu Spaces: Rajiv Garg, Principal Consultant, 30+ years of site experience, exact direction measurement and practical solutions without unnecessary demolition. WhatsApp +91 77107 88800.", path: "/vastu-consultant-chandigarh", image: "https://www.ecovastuspaces.com/images/vastu-consultant-chandigarh-sector-kothi.webp", imageAlt: "Premium sector house in Chandigarh checked for Vastu direction", imageWidth: 1200, imageHeight: 800 });
+export const metadata = pageMeta({ title: "Vastu Consultant in Chandigarh | EcoVastu Spaces — Rajiv Garg", description: "Vastu consultation for a flat, house or plot in Chandigarh — EcoVastu Spaces: Rajiv Garg, Principal Consultant, 30+ years of site experience, exact direction measurement and practical solutions without unnecessary demolition. WhatsApp +91 77107 88800.", path: "/vastu-consultant-chandigarh", image: "https://www.ecovastuspaces.com/images/vastu-consultant-chandigarh-sector-kothi-v2.webp", imageAlt: "Premium sector house in Chandigarh checked for Vastu direction", imageWidth: 900, imageHeight: 600 });
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -11,7 +11,7 @@ const jsonLd = {
       "name": "EcoVastu Spaces",
       "url": "https://www.ecovastuspaces.com/",
       "telephone": "+91-77107-88800",
-      "image": "https://www.ecovastuspaces.com/images/vastu-consultant-chandigarh-sector-kothi.webp",
+      "image": "https://www.ecovastuspaces.com/images/vastu-consultant-chandigarh-sector-kothi-v2.webp",
       "areaServed": [
         {
           "@type": "City",
@@ -53,7 +53,7 @@ const jsonLd = {
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://www.ecovastuspaces.com/images/vastu-consultant-chandigarh-sector-kothi.webp",
+        "url": "https://www.ecovastuspaces.com/images/vastu-consultant-chandigarh-sector-kothi-v2.webp",
         "caption": "Premium sector house in Chandigarh checked for Vastu direction"
       }
     },
@@ -199,7 +199,7 @@ export default function Page() {
             <div className="ctas" style={{ marginTop: "16px" }}><a className="btn btn-wa" href="https://wa.me/917710788800?text=Ji%2C%20mera%20ghar%2Fflat%20Chandigarh%20mein%20hai.%20Main%20apna%20map%2C%20city%20aur%20flat%20ki%20detail%20bhej%20raha%20hoon.%20Consultation%20ki%20fees%20aur%20process%20bata%20dijiye." target="_blank" rel="noopener"><span data-en="Send your map to get consultation details" data-hi="Map bhej kar consultation ki detail lein">Send your map to get consultation details</span></a></div>
           </div>
           <figure style={{ margin: "22px 0" }}>
-            <img src="/images/vastu-consultant-chandigarh-sector-kothi.webp" alt="Premium sector house in Chandigarh checked for Vastu direction" data-alt-en="Premium sector house in Chandigarh checked for Vastu direction" data-alt-hi="Chandigarh ki premium sector kothi, Vastu direction check ke saath" width="1200" height="800" loading="eager" fetchPriority="high" decoding="async" style={{ width: "100%", height: "auto", borderRadius: "16px" }} />
+            <img src="/images/vastu-consultant-chandigarh-sector-kothi-v2.webp" alt="Premium sector house in Chandigarh checked for Vastu direction" data-alt-en="Premium sector house in Chandigarh checked for Vastu direction" data-alt-hi="Chandigarh ki premium sector kothi, Vastu direction check ke saath" width="1200" height="800" loading="eager" fetchPriority="high" decoding="async" style={{ width: "100%", height: "auto", borderRadius: "16px" }} />
             <figcaption style={{ fontSize: "9px", color: "#666666", opacity: 0.45, textAlign: "center", marginTop: "6px" }} data-en={"Concept Design"} data-hi={"Concept Design"}>Concept Design</figcaption>
           </figure>
         </div>
