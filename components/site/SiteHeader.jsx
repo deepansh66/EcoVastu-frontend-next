@@ -1,4 +1,3 @@
-"use client";
 import { headerHtml } from "@/lib/previewHtml";
 
 // Header markup copied verbatim from the approved preview (links rewritten to

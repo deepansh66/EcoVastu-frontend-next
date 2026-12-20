@@ -1,4 +1,3 @@
-"use client";
 import { footerHtml } from "@/lib/previewHtml";
 
 // Footer + floating WhatsApp button, copied verbatim from the approved preview

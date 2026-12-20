@@ -1,6 +1,6 @@
 "use client";
 import { useEffect } from "react";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 
 // Client behaviours ported from the preview's script (script1.js), minus view
 // switching (views are real routes now): mobile menu, EN/Hinglish toggle
@@ -62,6 +62,38 @@ function bindPlanForm() {
 
 export default function SiteEffects() {
   const pathname = usePathname();
+  const router = useRouter();
+  // Fast section switching: header/footer/page links are plain <a> tags
+  // (preview markup), which forced a full page reload + JS re-parse on
+  // every tap. Intercept internal links and navigate client-side instead,
+  // and prefetch the main sections while the phone is idle so the next
+  // section is already ready before it is tapped.
+  useEffect(() => {
+    const onClick = (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = e.target.closest && e.target.closest("a[href]");
+      if (!a || a.target === "_blank" || a.hasAttribute("download")) return;
+      const href = a.getAttribute("href");
+      if (!href || !href.startsWith("/") || href.startsWith("//")) return;
+      const url = new URL(href, window.location.origin);
+      if (url.pathname === window.location.pathname) return; // same-page anchor
+      e.preventDefault();
+      router.push(url.pathname + url.search + url.hash);
+    };
+    document.addEventListener("click", onClick);
+    const prefetchMain = () => {
+      ["/", "/services", "/areas", "/blog", "/stories", "/reviews", "/faq", "/about", "/contact", "/plan", "/compass"]
+        .forEach((p) => { try { router.prefetch(p); } catch { /* ignore */ } });
+    };
+    let idleId;
+    if ("requestIdleCallback" in window) idleId = window.requestIdleCallback(prefetchMain, { timeout: 3000 });
+    else idleId = setTimeout(prefetchMain, 1200);
+    return () => {
+      document.removeEventListener("click", onClick);
+      if ("cancelIdleCallback" in window) window.cancelIdleCallback(idleId);
+      else clearTimeout(idleId);
+    };
+  }, [router]);
   useEffect(() => {
     const menuBtn = document.getElementById("menuBtn");
     const nav = document.getElementById("mainNav");
