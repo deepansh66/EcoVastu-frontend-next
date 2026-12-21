@@ -670,3 +670,24 @@ html{scroll-behavior:smooth}
 
 /* Anchor targets clear the sticky header (native TOC taps, no JS needed) */
 [id]{scroll-margin-top:96px}
+
+/* Desktop menu: badi screen par menu kate nahi — 2160px tak saaf hamburger,
+   usse upar chauda header, chhota font/spacing, saare links ek line mein */
+@media(min-width:2161px){
+ .nav-in{max-width:2160px;gap:10px}
+ .brand{font-size:21px;gap:9px}
+ .brand-tag{font-size:12px}
+ .logo-img{height:40px}
+ nav.links{gap:0}
+ nav.links a{font-size:10.5px;letter-spacing:.01em;padding:9px 4px}
+ .nav-cta{gap:8px;padding-left:6px}
+ .lang-btn{padding:7px 10px;font-size:11.5px}
+}
+@media(min-width:681px) and (max-width:2160px){
+ nav.links{display:none;position:absolute;top:74px;left:0;right:0;background:linear-gradient(180deg,#fffdf8,#f6ecd2);flex-direction:column;padding:16px 24px 24px;border-bottom:1px solid var(--gold-soft);box-shadow:var(--shadow);max-height:calc(100dvh - 74px);overflow:auto}
+ nav.links.open{display:flex}
+ nav.links a{font-size:14px;padding:13px 10px;border-bottom:1px solid var(--line);border-radius:0;min-height:50px;display:flex;align-items:center}
+ nav.links a[href="#/blog"]::after,nav.links a[href="#/stories"]::after{margin-left:auto}
+ .menu-btn{display:flex}
+}
+@media(max-width:2160px){nav.links+.nav-cta{margin-left:auto}}
