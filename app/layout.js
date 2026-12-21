@@ -32,16 +32,15 @@ export const metadata = {
   openGraph: {
     title: "EcoVastu Spaces — Vastu Consultant in the Tricity",
     description: "Vastu consultation for homes, offices & factories, Vastu house maps, interior design and online Vastu plans — practical remedies, no unnecessary demolition. Call +91 77107 88800.",
-    url: SITE_URL + "/",
     siteName: "EcoVastu Spaces",
     type: "website",
-    images: [{ url: "https://www.ecovastuspaces.com/images/og-hero-classical-palace-v2.jpg", width: 1200, height: 630, type: "image/jpeg", alt: "Illustrative ultra-premium classical palace villa at dusk with warm golden lighting, arched entrance, palm trees and luxury cars — EcoVastu Spaces, Vastu Consultant in the Tricity" }],
+    images: [{ url: "https://www.ecovastuspaces.com/images/og-hero-classical-palace-v3.jpg", width: 1200, height: 630, type: "image/jpeg", alt: "Illustrative ultra-premium classical palace villa at dusk with warm golden lighting, arched entrance, palm trees and luxury cars — EcoVastu Spaces, Vastu Consultant in the Tricity" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "EcoVastu Spaces — Vastu Consultant in the Tricity",
     description: "Vastu consultation, Vastu house maps, interior design and online Vastu plans across North India. Call +91 77107 88800.",
-    images: ["https://www.ecovastuspaces.com/images/og-hero-classical-palace-v2.jpg"],
+    images: ["https://www.ecovastuspaces.com/images/og-hero-classical-palace-v3.jpg"],
   },
   icons: { icon: "/images/logo.png", apple: "/images/logo.png" },
   verification: { google: "0uLzKhAJqloD7zUmqbRQGmHva1fEP-tMPKqGRLFwDnc" },
