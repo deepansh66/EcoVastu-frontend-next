@@ -1,3 +1,4 @@
+import { vastuMapsHtml } from "@/lib/previewHtml";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
@@ -75,71 +76,7 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <main style={S.page}>
-        <div style={S.wrap}>
-          <p style={S.eyebrow} data-en="EcoVastu Spaces" data-hi="EcoVastu Spaces">EcoVastu Spaces</p>
-          <h1 style={S.h1} data-en="Sample Concept Plans" data-hi="Sample Map Dekhein">Sample Concept Plans</h1>
-          <div style={S.rule} />
-          <p
-            style={S.intro}
-            data-en="Concept house plans to give you an idea — plot size, facing and where the kitchen, bedroom, toilet and stairs sit, with full directions marked. New plans will keep being added here."
-            data-hi="Idea ke liye concept house plans — plot ka size, facing aur kitchen, bedroom, toilet, stairs kahan rakhi hain, poori direction ke saath. Naye maps yahan judte rahenge."
-          >
-            Concept house plans to give you an idea — plot size, facing and where the kitchen, bedroom, toilet and stairs sit, with full directions marked. New plans will keep being added here.
-          </p>
-
-          <section style={S.card} aria-label="20 by 62 North facing concept plan">
-            <h2 style={S.cardTitle} data-en="20' x 62' Concept Plan" data-hi="20' x 62' Concept Plan">20&apos; x 62&apos; Concept Plan</h2>
-            <p style={S.facing} data-en="North Facing" data-hi="North Facing (uttar direction)">North Facing</p>
-            <p
-              style={S.dirs}
-              data-en="Directions: N — North (main road side), S — South, E — East, W — West, with NE, NW, SE and SW corners marked on both maps."
-              data-hi="Direction: N — North (main road ki side), S — South, E — East, W — West, aur NE, NW, SE, SW corner dono maps par mark hain."
-            >
-              Directions: N — North (main road side), S — South, E — East, W — West, with NE, NW, SE and SW corners marked on both maps.
-            </p>
-            <div style={S.grid}>
-              <PlanFigure
-                titleEn="Ground Floor"
-                titleHi="Ground Floor"
-                src="/images/map-20x62-ground-v15.webp"
-                src600="/images/map-20x62-ground-v15-600.webp"
-                pdf="/maps/map-20x62-ground-v15.pdf"
-                alt="20 by 62 north facing ground floor Vastu concept plan with full directions N S E W NE NW SE SW, stairs and lift marked"
-                width={1000}
-                height={2686}
-              />
-              <PlanFigure
-                titleEn="First Floor"
-                titleHi="First Floor"
-                src="/images/map-20x62-first-v15.webp"
-                src600="/images/map-20x62-first-v15-600.webp"
-                pdf="/maps/map-20x62-first-v15.pdf"
-                alt="20 by 62 north facing first floor Vastu concept plan with bedroom kitchen toilet living dining stairs labels and full directions"
-                width={1000}
-                height={2686}
-              />
-            </div>
-            <p
-              style={S.note}
-              data-en="Note: This concept plan is only for an idea, not for working. If you would like a perfect plan for your own plot, our professional service is available — you are welcome to take it."
-              data-hi="Note: Ye concept plan sirf idea ke liye hai, working ke liye nahi. Apne plot ke liye perfect plan chahiye to hamari professional service available hai — aap chahein to le sakte hain."
-            >
-              Note: This concept plan is only for an idea, not for working. If you would like a perfect plan for your own plot, our professional service is available — you are welcome to take it.
-            </p>
-            <a
-              href="https://wa.me/917710788800?text=Namaste%2C%20mujhe%20apne%20plot%20ke%20liye%20Vastu%20map%20chahiye"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={S.cta}
-              data-en="WhatsApp: +91 77107 88800"
-              data-hi="WhatsApp karein: +91 77107 88800"
-            >
-              WhatsApp: +91 77107 88800
-            </a>
-          </section>
-        </div>
-      </main>
+      <div dangerouslySetInnerHTML={{ __html: vastuMapsHtml }} />
     </>
   );
 }

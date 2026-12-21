@@ -1,7 +1,7 @@
-import { pageMeta, aboutJsonLd } from "@/lib/seo";
 import { aboutHtml } from "@/lib/previewHtml";
+import { pageMeta, aboutJsonLd } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "About EcoVastu Spaces | Vastu Consultancy in Punjab — Rajiv Garg", description: "A Vastu consultancy in Punjab: consultation, house maps, interiors — on-site across Punjab, Haryana, Himachal and the Tricity, online across India and abroad.", path: "/about" });
+export const metadata = pageMeta({ title: "About EcoVastu Spaces | Vastu Consultancy in the Tricity \u2014 Rajiv Garg", description: "A Vastu consultancy in the Tricity: consultation, house maps, interiors — on-site across Tricity, Punjab, Haryana and Himachal, online across India and abroad.", path: "/about" });
 
 export default function Page() {
   return (

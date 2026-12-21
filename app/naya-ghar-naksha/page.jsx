@@ -1,3 +1,4 @@
+import { nayaGharNakshaHtml } from "@/lib/previewHtml";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
@@ -108,29 +109,7 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <main style={S.page}>
-        <div style={S.wrap}>
-          <p style={S.eyebrow}>EcoVastu Spaces</p>
-          <h1 style={S.h1} data-en="New Home Vastu Map" data-hi="Naya Ghar — Vastu Map">New Home Vastu Map</h1>
-          <div style={S.rule} />
-          <div style={{margin:"6px auto 34px",maxWidth:760,borderRadius:22,overflow:"hidden",border:"1px solid #c8a96f",boxShadow:"0 30px 56px -24px rgba(90,64,20,.6), inset 0 0 0 4px #fffdf6"}}><img src="/images/house-maps-premium-v2.webp" alt="Illustrative house plan and brass compass on a desk — design concept" loading="eager" style={{display:"block",width:"100%",height:"clamp(210px,42vw,360px)",objectFit:"cover"}} /></div>
-          <p style={S.intro} data-en="Short answer: the right time for Vastu is before construction starts. With the plot size and facing, the main door, kitchen, master bedroom, toilets and stairs are placed correctly in the map itself — so nothing needs fixing later." data-hi="Clear answer: Vastu ka correct time construction start hone se pehle hai. Plot ka size aur facing milte hi main door, kitchen, master bedroom, toilet aur stairs maps mein hi correct place par aa jaati hain — baad mein theek karne ki need nahi padti.">Short answer: the right time for Vastu is before construction starts. With the plot size and facing, the main door, kitchen, master bedroom, toilets and stairs are placed correctly in the map itself — so nothing needs fixing later.</p>
-          <div style={S.grid}>
-          <div style={S.card}><h3 style={S.h3} data-en="Send plot size and facing" data-hi="Plot ka size aur facing bhejein">Send plot size and facing</h3><p style={S.p} data-en="For example 30 x 50, road on the north side. A plot photo or registry sketch helps." data-hi="Jaise 30 x 50, road north ki side. Plot ki photo ya sketch madad karta hai.">For example 30 x 50, road on the north side. A plot photo or registry sketch helps.</p></div>
-          <div style={S.card}><h3 style={S.h3} data-en="Rooms are placed by direction" data-hi="Rooms direction ke according rakhe jaate hain">Rooms are placed by direction</h3><p style={S.p} data-en="Kitchen, master bedroom, pooja, toilets, stairs and open space — balanced with your family's needs." data-hi="Kitchen, master bedroom, pooja, toilet, stairs aur open place — aapke family ki need ke saath mila kar.">Kitchen, master bedroom, pooja, toilets, stairs and open space — balanced with your family's needs.</p></div>
-          <div style={S.card}><h3 style={S.h3} data-en="See concept maps first" data-hi="Pehle concept maps dekhein">See concept maps first</h3><p style={S.p} data-en="Our Sample Concept Plans page shows concept plans with full directions, so you can see how a plan is thought through." data-hi="Hamare Sample Map Dekhein page par poori direction ke saath concept plans hain, taaki aap dekhein map kaise socha jaata hai.">Our Sample Concept Plans page shows concept plans with full directions, so you can see how a plan is thought through.</p></div>
-          </div>
-          <h2 style={S.h2} data-en="Common questions" data-hi="Common question">Common questions</h2>
-          <div style={S.grid}>
-          <div style={S.card}><h3 style={S.h3} data-en="My plot is uneven or cut. Can a house be built?" data-hi="Mera plot tedha ya cut hai. Ghar ban sakta hai kya?">My plot is uneven or cut. Can a house be built?</h3><p style={S.p} data-en="Yes, with more thought in the plan. The main part is kept in a regular shape and the cut part is left for courtyard, parking or plants." data-hi="Haan, maps mein zyada idea ke saath. Mukhya part seedhe aakaar mein rakha jaata hai aur cut part aangan, parking ya plants ke liye chhoda jaata hai.">Yes, with more thought in the plan. The main part is kept in a regular shape and the cut part is left for courtyard, parking or plants.</p></div>
-          <div style={S.card}><h3 style={S.h3} data-en="Is a south-facing plot wrong?" data-hi="Dakshin-mukhi plot wrong hai kya?">Is a south-facing plot wrong?</h3><p style={S.p} data-en="Not by itself. What matters is where the main door sits and where rooms are placed inside." data-hi="Apne aap mein nahi. Actual point hai main door kahan hai aur andar rooms kahan rakhe gaye hain.">Not by itself. What matters is where the main door sits and where rooms are placed inside.</p></div>
-          <div style={S.card}><h3 style={S.h3} data-en="When should I get the map checked?" data-hi="Map kab check karna chahiye?">When should I get the map checked?</h3><p style={S.p} data-en="Before the final map is frozen and before construction starts — changes on paper cost nothing." data-hi="Final map final hone se pehle aur construction start hone se pehle — drawing stage par change ka koi cost nahi.">Before the final map is frozen and before construction starts — changes on paper cost nothing.</p></div>
-          </div>
-          <a href="https://wa.me/917710788800?text=Namaste%2C%20main%20naya%20ghar%20banana%20chahta%20hoon.%20Mujhe%20apne%20plot%20ke%20liye%20Vastu%20naksha%20banwana%20hai." style={S.cta} data-en="Ask on WhatsApp" data-hi="WhatsApp par poochhein">Ask on WhatsApp</a>
-          <p style={S.note} data-en="Rajiv Garg, Principal Consultant, 30+ years. On-site across Punjab, Haryana, Himachal Pradesh and Tricity; online anywhere in India and abroad." data-hi="Rajiv Garg, Principal Consultant, 30+ years. Punjab, Haryana, Himachal Pradesh aur Tricity mein site par; online Bharat aur videsh mein kahin bhi.">Rajiv Garg, Principal Consultant, 30+ years. On-site across Punjab, Haryana, Himachal Pradesh and Tricity; online anywhere in India and abroad.</p>
-          <p style={S.note}><a href="/vastu-maps" style={S.link} data-en="Vastu concept maps" data-hi="Vastu concept maps">Vastu concept maps</a> &middot; <a href="/compass" style={S.link} data-en="Online compass" data-hi="Online compass">Online compass</a> &middot; <a href="/faq" style={S.link} data-en="Common questions" data-hi="Common question">Common questions</a></p>
-        </div>
-      </main>
+      <div dangerouslySetInnerHTML={{ __html: nayaGharNakshaHtml }} />
     </>
   );
 }

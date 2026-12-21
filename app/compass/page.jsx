@@ -1,8 +1,8 @@
+import { compassHtml } from "@/lib/previewHtml";
 import { pageMeta } from "@/lib/seo";
-import Compass from "./Compass";
 
 export const metadata = pageMeta({
-  title: "Online Compass — Check Your Home Direction in Degrees | EcoVastu Spaces",
+  title: "Online Compass \u2014 Check Your Home Direction in Degrees | EcoVastu Spaces",
   description: "Free online compass by EcoVastu Spaces — open on your phone, hold it flat and see your live heading in degrees (0–360) for a quick Vastu direction check of your home, plot or office.",
   path: "/compass",
 });
@@ -34,7 +34,7 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <Compass />
+      <div dangerouslySetInnerHTML={{ __html: compassHtml }} />
     </>
   );
 }

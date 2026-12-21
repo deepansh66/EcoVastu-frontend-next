@@ -1,5 +1,5 @@
-import { pageMeta, servicesJsonLd } from "@/lib/seo";
 import { servicesHtml } from "@/lib/previewHtml";
+import { pageMeta, servicesJsonLd } from "@/lib/seo";
 
 export const metadata = pageMeta({ title: "Vastu Services | EcoVastu Spaces", description: "Vastu consultation, house maps, interior design by EcoVastu Spaces — each with a clear written report. WhatsApp +91 77107 88800.", path: "/services" });
 

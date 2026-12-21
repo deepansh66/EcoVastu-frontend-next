@@ -30,7 +30,7 @@ export const metadata = {
   description: HOME_DESC,
   alternates: { canonical: SITE_URL + "/" },
   openGraph: {
-    title: "EcoVastu Spaces — Vastu Consultant in Punjab",
+    title: "EcoVastu Spaces — Vastu Consultant in the Tricity",
     description: "Vastu consultation for homes, offices & factories, Vastu house maps, interior design and online Vastu plans — practical remedies, no unnecessary demolition. Call +91 77107 88800.",
     url: SITE_URL + "/",
     siteName: "EcoVastu Spaces",
@@ -39,7 +39,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EcoVastu Spaces — Vastu Consultant in Punjab",
+    title: "EcoVastu Spaces — Vastu Consultant in the Tricity",
     description: "Vastu consultation, Vastu house maps, interior design and online Vastu plans across North India. Call +91 77107 88800.",
     images: [HERO_IMAGE],
   },
@@ -60,6 +60,11 @@ export const viewport = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet" />
+      </head>
       <body>
         <SiteEffects />
         <SiteHeader />
