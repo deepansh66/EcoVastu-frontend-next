@@ -493,7 +493,7 @@ article.story-card{padding:36px}
 .photo,.story-card img,.area-card img,.blog-article img{background:#efe6cf;border-radius:20px}
 .story-card img,.area-card img{border-radius:20px}
 img[style*="border-radius:16px"]{border-radius:20px!important;border:1px solid rgba(217,188,114,.55)}
-figcaption[style*="font-size:9px"]{font-size:11px!important;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--gold2)!important;opacity:1!important;margin-top:10px!important}
+figcaption[style*="font-size:8px"],.concept-photo-note{font-size:8px!important;letter-spacing:.04em;text-transform:none;font-weight:400;color:#c9c1ae!important;opacity:.55!important;margin-top:5px!important;text-align:center}
 .btn{text-align:center;white-space:normal}
 .foot-links a{min-height:44px;padding:10px 0}
 /* bottom rhythm: section padding owns the gap, grids do not double it */
@@ -519,7 +519,7 @@ figcaption[style*="font-size:9px"]{font-size:11px!important;letter-spacing:.18em
 #app>main section h2{text-align:left!important;color:var(--green)!important;font-size:clamp(30px,4.4vw,42px)!important}
 #app>main section p[style*="text-align:center"]{text-align:left!important;margin-left:0!important}
 #app>main figure img{border-radius:16px!important;border:1px solid var(--gold-pale)!important;box-shadow:var(--shadow-sm)!important}
-#app>main figcaption{font-family:var(--serif)!important;font-size:23px!important;font-weight:700!important;color:var(--green)!important}
+#app>main figcaption{font-size:8px!important;font-weight:400!important;color:#c9c1ae!important;opacity:.55!important;text-align:center;margin-top:5px!important}
 #app>main a[style*="border-radius:999px"]{display:inline-flex!important;align-items:center;justify-content:center;min-height:52px;padding:14px 30px!important;font-size:15.5px!important;font-weight:700!important;letter-spacing:.02em;text-decoration:none!important;transition:transform .18s,box-shadow .18s}
 #app>main a[href*="wa.me"][style*="border-radius:999px"]{background:linear-gradient(160deg,#22b364,#128c4a)!important;border:1px solid #128c4a!important;color:#fff!important;box-shadow:0 16px 30px -14px rgba(18,120,66,.7)!important}
 #app>main a[download][style*="border-radius:999px"]{background:rgba(255,253,248,.7)!important;border:1px solid var(--gold-soft)!important;color:var(--green)!important;box-shadow:none!important;min-height:48px}
