@@ -667,3 +667,6 @@ figcaption[style*="font-size:9px"]{font-size:11px!important;letter-spacing:.18em
 
 /* live additions */
 html{scroll-behavior:smooth}
+
+/* Anchor targets clear the sticky header (native TOC taps, no JS needed) */
+[id]{scroll-margin-top:96px}

@@ -302,6 +302,21 @@ export default function SiteEffects() {
       const a = e.target.closest && e.target.closest("a[href]");
       if (!a || a.target === "_blank" || a.hasAttribute("download")) return;
       const href = a.getAttribute("href");
+      // In-page table-of-contents / anchor links: smooth-scroll to the
+      // section, clear of the sticky header. Native href="#id" also works
+      // without JS; this only adds the offset + smooth motion.
+      const anchorId = a.getAttribute("data-anchor") ||
+        (href && href.startsWith("#") && href.length > 1 ? href.slice(1) : null);
+      if (anchorId) {
+        const el = document.getElementById(anchorId);
+        if (el) {
+          e.preventDefault();
+          const y = el.getBoundingClientRect().top + window.pageYOffset - 92;
+          window.scrollTo({ top: y, behavior: Math.abs(y - window.pageYOffset) > 1600 ? "instant" : "smooth" });
+          try { history.replaceState(null, "", "#" + anchorId); } catch { /* ignore */ }
+        }
+        return;
+      }
       if (!href || !href.startsWith("/") || href.startsWith("//")) return;
       const url = new URL(href, window.location.origin);
       if (url.pathname === window.location.pathname) return; // same-page anchor
