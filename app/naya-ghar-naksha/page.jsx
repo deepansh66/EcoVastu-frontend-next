@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Naya Ghar Vastu Map \u2014 Plot Ke Liye House Map | EcoVastu Spaces",
-  description: "Vastu house map for a new home by EcoVastu Spaces \u2014 plot size, facing, kitchen, bedroom, toilet and stairs placed by direction before construction. Rajiv Garg, Principal Consultant, 30+ years.",
+  description: "Vastu house map for a new home by EcoVastu Spaces \u2014 plot size, facing, kitchen, bedroom, toilet and stairs placed by direction before construction. Rajiv Garg, Principal Consultant, 30+ years of practice.",
   path: "/naya-ghar-naksha",
 });
 
@@ -15,7 +15,7 @@ const jsonLd = {
       "@id": "https://www.ecovastuspaces.com/naya-ghar-naksha#webpage",
       "url": "https://www.ecovastuspaces.com/naya-ghar-naksha",
       "name": "Naya Ghar Vastu Map \u2014 Plot Ke Liye House Map | EcoVastu Spaces",
-      "description": "Vastu house map for a new home by EcoVastu Spaces \u2014 plot size, facing, kitchen, bedroom, toilet and stairs placed by direction before construction. Rajiv Garg, Principal Consultant, 30+ years.",
+      "description": "Vastu house map for a new home by EcoVastu Spaces \u2014 plot size, facing, kitchen, bedroom, toilet and stairs placed by direction before construction. Rajiv Garg, Principal Consultant, 30+ years of practice.",
       "isPartOf": {
         "@id": "https://www.ecovastuspaces.com/#website"
       },

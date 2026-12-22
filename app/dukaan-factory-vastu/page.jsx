@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Shop Aur Factory Vastu \u2014 Business Ke Liye Guidance | EcoVastu Spaces",
-  description: "Vastu guidance for shops, offices and factories by EcoVastu Spaces \u2014 entrance, cash counter, sitting direction, store and machinery placement. Rajiv Garg, Principal Consultant, 30+ years.",
+  description: "Vastu guidance for shops, offices and factories by EcoVastu Spaces \u2014 entrance, cash counter, sitting direction, store and machinery placement. Rajiv Garg, Principal Consultant, 30+ years of practice.",
   path: "/dukaan-factory-vastu",
 });
 
@@ -15,7 +15,7 @@ const jsonLd = {
       "@id": "https://www.ecovastuspaces.com/dukaan-factory-vastu#webpage",
       "url": "https://www.ecovastuspaces.com/dukaan-factory-vastu",
       "name": "Shop Aur Factory Vastu \u2014 Business Ke Liye Guidance | EcoVastu Spaces",
-      "description": "Vastu guidance for shops, offices and factories by EcoVastu Spaces \u2014 entrance, cash counter, sitting direction, store and machinery placement. Rajiv Garg, Principal Consultant, 30+ years.",
+      "description": "Vastu guidance for shops, offices and factories by EcoVastu Spaces \u2014 entrance, cash counter, sitting direction, store and machinery placement. Rajiv Garg, Principal Consultant, 30+ years of practice.",
       "isPartOf": {
         "@id": "https://www.ecovastuspaces.com/#website"
       },

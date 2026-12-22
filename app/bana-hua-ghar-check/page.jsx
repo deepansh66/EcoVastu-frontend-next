@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Ready home Vastu Check \u2014 Bina Tod-Phod | EcoVastu Spaces",
-  description: "Built home Vastu check by EcoVastu Spaces \u2014 kitchen, toilet, bedroom and main door checked first without demolition. Rajiv Garg, Principal Consultant, 30+ years. WhatsApp +91 77107 88800.",
+  description: "Built home Vastu check by EcoVastu Spaces \u2014 kitchen, toilet, bedroom and main door checked first without demolition. Rajiv Garg, Principal Consultant, 30+ years of practice. WhatsApp +91 77107 88800.",
   path: "/bana-hua-ghar-check",
 });
 
@@ -15,7 +15,7 @@ const jsonLd = {
       "@id": "https://www.ecovastuspaces.com/bana-hua-ghar-check#webpage",
       "url": "https://www.ecovastuspaces.com/bana-hua-ghar-check",
       "name": "Ready home Vastu Check \u2014 Bina Tod-Phod | EcoVastu Spaces",
-      "description": "Built home Vastu check by EcoVastu Spaces \u2014 kitchen, toilet, bedroom and main door checked first without demolition. Rajiv Garg, Principal Consultant, 30+ years. WhatsApp +91 77107 88800.",
+      "description": "Built home Vastu check by EcoVastu Spaces \u2014 kitchen, toilet, bedroom and main door checked first without demolition. Rajiv Garg, Principal Consultant, 30+ years of practice. WhatsApp +91 77107 88800.",
       "isPartOf": {
         "@id": "https://www.ecovastuspaces.com/#website"
       },

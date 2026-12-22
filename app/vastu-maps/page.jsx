@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Sample Concept Plans | EcoVastu Spaces",
   description:
-    "Vastu concept house plans by EcoVastu Spaces — see plot size, facing and room placement (kitchen, bedroom, toilet, stairs) with full directions. Concept plans only; get your own plot checked by Rajiv Garg, Principal Consultant, 30+ years.",
+    "Vastu concept house plans by EcoVastu Spaces — see plot size, facing and room placement (kitchen, bedroom, toilet, stairs) with full directions. Concept plans only; get your own plot checked by Rajiv Garg, Principal Consultant, 30+ years of practice.",
   path: "/vastu-maps",
 });
 
