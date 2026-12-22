@@ -569,7 +569,6 @@ figcaption[style*="font-size:8px"],.concept-photo-note{font-size:8px!important;l
  .ev-summary-after{padding-top:36px;padding-bottom:52px}
 }
 @media(max-width:560px){
- .brand-tag{display:none}
  .brand{font-size:17px}
  .logo-img{height:34px}
  .hero{padding:36px 0 64px}

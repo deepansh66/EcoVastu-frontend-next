@@ -1,7 +1,7 @@
 import { vastuConsultantBarnalaHtml } from "@/lib/previewHtml";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "Vastu Consultant in Barnala | EcoVastu Spaces \u2014 Rajiv Garg", description: "Barnala mein Vastu consultation ke liye EcoVastu Spaces: Rajiv Garg, Principal Consultant, 30+ years site experience, exact direction measurement, bina tod-phod practical remedies. WhatsApp +91 77107 88800.", path: "/vastu-consultant-barnala" });
+export const metadata = pageMeta({ title: "Vastu Consultant in Barnala | EcoVastu Spaces \u2014 Rajiv Garg", description: "Barnala mein Vastu consultation ke liye EcoVastu Spaces: Rajiv Garg, Principal Consultant, 30+ years site experience, exact direction measurement, bina tod-phod practical remedies. WhatsApp +91 77107 88800.", path: "/vastu-consultant-barnala", image: "https://www.ecovastuspaces.com/images/vastu-consultant-barnala-house.webp", imageAlt: "Illustrative concept", imageWidth: 1200, imageHeight: 800 });
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -19,6 +19,11 @@ const jsonLd = {
       },
       "breadcrumb": {
         "@id": "https://www.ecovastuspaces.com/vastu-consultant-barnala#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.ecovastuspaces.com/images/vastu-consultant-barnala-house.webp",
+        "caption": "Illustrative concept"
       }
     },
     {

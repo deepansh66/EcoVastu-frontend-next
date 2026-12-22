@@ -1,7 +1,7 @@
 import { vastuConsultantSangrurHtml } from "@/lib/previewHtml";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "Vastu Consultant in Sangrur | EcoVastu Spaces \u2014 Rajiv Garg", description: "Sangrur mein plot liya hai ya map banana hai? EcoVastu Spaces se construction se pehle Vastu check kar lein — Rajiv Garg, 30+ years site experience, exact degree reading. WhatsApp +91 77107 88800.", path: "/vastu-consultant-sangrur" });
+export const metadata = pageMeta({ title: "Vastu Consultant in Sangrur | EcoVastu Spaces \u2014 Rajiv Garg", description: "Sangrur mein plot liya hai ya map banana hai? EcoVastu Spaces se construction se pehle Vastu check kar lein — Rajiv Garg, 30+ years site experience, exact degree reading. WhatsApp +91 77107 88800.", path: "/vastu-consultant-sangrur", image: "https://www.ecovastuspaces.com/images/vastu-consultant-sangrur-house.webp", imageAlt: "Illustrative concept", imageWidth: 1200, imageHeight: 800 });
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -19,6 +19,11 @@ const jsonLd = {
       },
       "breadcrumb": {
         "@id": "https://www.ecovastuspaces.com/vastu-consultant-sangrur#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.ecovastuspaces.com/images/vastu-consultant-sangrur-house.webp",
+        "caption": "Illustrative concept"
       }
     },
     {
