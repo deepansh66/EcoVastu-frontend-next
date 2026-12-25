@@ -44,6 +44,8 @@ nav.links+.nav-cta{margin-left:8px}
 .btn-ghost{background:rgba(255,253,248,.6);color:var(--green);border-color:var(--gold-soft);box-shadow:none}
 .btn-light{background:linear-gradient(180deg,#fffdf8,#f6ecd2);color:var(--green);border-color:var(--gold-pale)}
 .btn-wa{background:#1faa55;border-color:#1faa55;color:#fff;box-shadow:0 10px 24px rgba(70,58,35,.30)}
+.btn-wa,.page .btn-wa,.page p a.btn-wa,.page li a.btn-wa,.cta-band .btn-wa,.note-box .btn-wa{color:#fff;text-decoration:none}
+.btn-wa span{color:#fff}
 .ctas,.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
 /* hero */
 .hero{background:var(--bg)}
@@ -119,14 +121,15 @@ a.ev-card:hover{transform:translateY(-4px)!important;box-shadow:var(--shadow),in
 .cta-band{position:relative;background:linear-gradient(150deg,var(--bar2),var(--bar));border:1px solid var(--gold);border-radius:24px;padding:38px 30px;text-align:center;box-shadow:0 22px 44px rgba(70,58,35,.20);margin:24px 0}
 .cta-band::before{content:"";position:absolute;inset:13px;border:1px solid rgba(217,188,114,.4);border-radius:25px;pointer-events:none}
 .cta-in{position:relative}
-.cta-band h2{color:#fbf3dc;font-size:clamp(38px,5vw,56px)}
+.cta-band h2{color:#3d3320;font-size:clamp(38px,5vw,56px)}
 .cta-band .serif-i{color:var(--gold-soft)}
-.cta-band p{color:#e6dcc0;font-size:17.5px}
+.cta-band p{color:var(--ink);font-size:17.5px}
+.cta-band .btn-light,.cta-band .btn-ghost{color:var(--green)}
 .cta-band .hero-ctas{justify-content:center}
 /* inner pages */
 .page-hero{padding:76px 0 46px;border-bottom:1px solid var(--gold);background:linear-gradient(160deg,var(--bar2),var(--bar))}
 .detail{padding:60px 0;border-bottom:1px solid var(--line)}
-.detail-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:52px;align-items:center}
+.detail-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:26px;align-items:center}
 .photo{border-radius:22px;box-shadow:var(--shadow);border:1px solid rgba(217,188,114,.7);width:100%;height:clamp(240px,58vw,440px);object-fit:cover;object-position:center}
 ul.inc{list-style:none;padding:0;margin:22px 0;display:grid;gap:13px}
 ul.inc li{display:flex;gap:12px;align-items:flex-start}
@@ -137,7 +140,7 @@ ul.inc svg{flex:none;margin-top:5px;color:var(--gold2)}
 .note-box{background:linear-gradient(150deg,#f8eed6,#f5e9cb);border:1px solid var(--gold-pale);border-radius:20px;padding:22px 26px;margin:26px 0;box-shadow:var(--shadow-sm)}
 .blog-article .note-box{background:linear-gradient(150deg,#f8eed6,#f5e9cb)!important;color:var(--ink)!important;border:1px solid var(--gold-pale)}
 .blog-article .note-box p{color:var(--green)!important}
-.blog-article .note-box a{color:var(--green2)!important}.blog-article nav.note-box[aria-label="Contents"]{background:linear-gradient(150deg,#f8eed6,#f5e9cb)!important;color:var(--green)!important}.blog-article nav.note-box[aria-label="Contents"] p,.blog-article nav.note-box[aria-label="Contents"] b,.blog-article nav.note-box[aria-label="Contents"] li,.blog-article nav.note-box[aria-label="Contents"] a{color:var(--green)!important}
+.blog-article .note-box a:not(.btn-wa){color:var(--green2)!important}.blog-article nav.note-box[aria-label="Contents"]{background:linear-gradient(150deg,#f8eed6,#f5e9cb)!important;color:var(--green)!important}.blog-article nav.note-box[aria-label="Contents"] p,.blog-article nav.note-box[aria-label="Contents"] b,.blog-article nav.note-box[aria-label="Contents"] li,.blog-article nav.note-box[aria-label="Contents"] a{color:var(--green)!important}
 .blog-article{max-width:800px;margin:0 auto;padding:48px 24px 72px;font-size:17.5px;line-height:1.82}
 .read-next-list{list-style:none;counter-reset:rn;padding:0;margin:14px 0 4px;display:grid;gap:10px}.read-next-list li{counter-increment:rn;position:relative;margin:0}.read-next-list li svg{display:none}.read-next-list a{display:flex;align-items:center;background:rgba(255,253,248,.88);border:1px solid var(--gold-pale);border-radius:14px;padding:13px 16px 13px 54px;text-decoration:none;color:var(--green)!important;font-weight:700;line-height:1.45;min-height:54px;box-shadow:0 8px 18px -14px rgba(74,56,18,.5)}.read-next-list a:hover{border-color:var(--gold-soft)}.read-next-list a::before{content:counter(rn);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:27px;height:27px;border-radius:50%;background:linear-gradient(135deg,#eed49a,#c39a45);color:#2c2107;display:grid;place-items:center;font-size:13.5px;font-weight:800}
 .blog-article .faq-qa,.blog-article .faq-q{position:relative;padding-left:24px;margin:0 0 1.15em}.blog-article .faq-q{margin-bottom:3px}.blog-article .faq-a{padding-left:24px}.blog-article .faq-qa::before,.blog-article .faq-q::before{content:"";position:absolute;left:3px;top:.58em;width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#d9bc72,#a97f33);box-shadow:0 0 0 3px rgba(217,188,114,.25)}.blog-article .faq-qa b,.blog-article .faq-q b{display:block;color:var(--green);margin-bottom:3px}.blog-article .faq-qa br{display:none}
@@ -341,8 +344,6 @@ footer .social{padding:20px 0 0}
 footer .social a{background:transparent;border-color:var(--gold);color:#3d3320}
 .powered{margin:34px 0 0;padding:22px 0 6px;border-top:1px solid var(--line);text-align:center;font-size:15px;line-height:1.6;color:var(--bar-soft)}
 .powered strong{color:var(--gold2);font-weight:600;letter-spacing:.04em}
-.wa-float{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:70;width:58px;height:58px;border-radius:50%;background:linear-gradient(160deg,#22b364,#128c4a);border:2px solid rgba(217,188,114,.85);display:grid;place-items:center;box-shadow:0 18px 34px -12px rgba(18,90,50,.65)}
-.wa-float svg{width:29px;height:29px;fill:#fff}
 @media(max-width:1240px){nav.links a{font-size:11.5px;padding:9px 5px}.brand{font-size:21px}}
 @media(max-width:1560px){
  nav.links{display:none;position:absolute;top:74px;left:0;right:0;background:linear-gradient(180deg,#fffdf8,#f6ecd2);flex-direction:column;padding:16px 24px 24px;border-bottom:1px solid var(--gold-soft);box-shadow:var(--shadow);max-height:calc(100dvh - 74px);overflow:auto}
@@ -458,7 +459,8 @@ article.story-card{padding:36px}
 .story-card img,.area-card img{border-radius:20px}
 img[style*="border-radius:16px"]{border-radius:20px!important;border:1px solid rgba(217,188,114,.55)}
 figcaption[style*="font-size:8px"],.concept-photo-note{font-size:8px!important;letter-spacing:.04em;text-transform:none;font-weight:400;color:#c9c1ae!important;opacity:.55!important;margin-top:5px!important;text-align:center}
-.btn{text-align:center;white-space:normal}
+.btn{text-align:center;white-space:normal;max-width:100%}
+h1,.page h1,.page h2,.page h3,.page p,.page li,.brand{overflow-wrap:break-word}
 .foot-links a{min-height:44px;padding:10px 0}
 /* bottom rhythm: section padding owns the gap, grids do not double it */
 .blog-tabs,.blog-list,.stories-grid,.area-grid,.review-grid,.proof-grid,.faq-list{margin:28px 0 4px}
@@ -466,7 +468,6 @@ figcaption[style*="font-size:8px"],.concept-photo-note{font-size:8px!important;l
 .blog-glance{margin-bottom:8px}
 /* service detail: no double wrap padding */
 .detail{padding:34px 0 56px;border-bottom:0}
-.detail .wrap{padding:0;max-width:none}
 /* legacy centred pages (built-home / new-home / shop-factory / sample plans):
    same head, cards, buttons and photo frame as every other page */
 #app>main{background:transparent!important;color:var(--ink)!important;padding:64px 24px 84px!important}
@@ -597,7 +598,6 @@ figcaption[style*="font-size:8px"],.concept-photo-note{font-size:8px!important;l
  .backbar-in{gap:10px}
  .preview-chip{font-size:9.5px;letter-spacing:.14em;padding:4px 10px;white-space:nowrap}
  .foot-links{gap:4px 16px}
- .wa-float{width:54px;height:54px;right:14px}
 }
 @media(max-width:400px){
  .wrap{padding:0 14px}
@@ -685,10 +685,11 @@ html{scroll-behavior:smooth}
 .whatwedo .label{font-size:13px;font-weight:600;letter-spacing:.3em;color:var(--gold2);margin:0 0 14px}
 .whatwedo p{margin:0;font-family:var(--serif);font-size:clamp(21px,3.2vw,28px);font-weight:500;color:#3d3320;line-height:1.4}
 @media(min-width:900px){.cards{grid-template-columns:repeat(3,1fr);gap:12px;padding:12px}.card img{height:200px}.card .txt{padding:16px 18px;align-items:center}}
-@media(max-width:640px){.hero-photo{padding:14px 14px 0}.hero-photo img{border-radius:16px}.hero-inner{padding-top:26px;padding-bottom:36px}.card .txt{padding:10px 14px;gap:8px;align-items:center}.card .num{display:none}.card h3{font-size:19.5px;line-height:1.18}.card .sub{font-size:14px;margin-top:2px}.card .arrow{width:34px;height:34px;font-size:16px}}
-/* ===== Header Call button — visible at every width (v18 hides it on mobile; live keeps it) ===== */
+@media(max-width:640px){.hero-photo{padding:14px 14px 0}.hero-photo img{border-radius:16px}.hero-inner{padding-top:26px;padding-bottom:36px}.card .txt{padding:10px 14px;gap:8px;align-items:center}.card .num{display:none}.card h3{font-size:19.5px;line-height:1.18}.card .sub{font-size:14px;margin-top:2px}.card .arrow{width:34px;height:34px;font-size:16px}.detail-grid{gap:9px}.detail-grid .concept-photo-note{margin:0!important}.detail-grid h2{margin-top:4px}.detail{padding:18px 0}.hero-inner{padding-top:18px}.page figure{margin:14px 0}.page figcaption{margin-top:6px}}
+/* ===== Header Call button — hidden on phone (25 Dec fix: full brand name must show); hero keeps the Call button ===== */
 .nav-cta .call{padding:10px 18px;min-height:42px;font-size:14.5px;flex:none;white-space:nowrap;width:auto}
-@media(max-width:680px){.nav-cta .call .num{display:none}.brand-tag{display:none}.nav-cta .call{padding:8px 12px;min-height:38px;font-size:13.5px;width:auto}}
+@media(max-width:680px){.nav-cta .call .num{display:none}.brand-tag{display:none}.nav-cta .call{display:none}}
+@media(max-width:900px){.nav-cta .call .num{display:none}}
 /* ===== Compass mobile (from preview v18) ===== */
 @media(max-width:640px){.compass-sec{padding:18px 10px 30px!important}.compass-card{border-radius:22px;padding:22px 12px 20px}.compass-stage{margin-top:18px}.el-item{font-size:13.5px;padding:7px 12px}}
 /* ===== Footer stacks on phone (single column below 900px) ===== */

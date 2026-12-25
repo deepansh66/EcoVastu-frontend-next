@@ -36,7 +36,8 @@ const jsonLd = {
         "Punjab",
         "Haryana",
         "Himachal Pradesh",
-        "Tricity"
+        "Tricity",
+        "Delhi NCR"
       ]
     },
     {
