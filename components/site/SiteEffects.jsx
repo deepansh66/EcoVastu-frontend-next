@@ -1,6 +1,7 @@
 "use client";
 import { useEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
+import { contactIntent, trackIntent } from "@/lib/intentAnalytics";
 
 // Client behaviours ported from the preview's script (script1.js), minus view
 // switching (views are real routes now): mobile menu, EN/Hinglish toggle
@@ -40,6 +41,7 @@ function bindPlanForm() {
   if (!planBtn || planBtn.dataset.evBound) return;
   planBtn.dataset.evBound = "1";
   const val = (id) => { const el = document.getElementById(id); return el ? el.value.trim() : ""; };
+  let planHref = "";
   const refresh = () => {
     const lines = ["Namaste, mujhe apne plot ka map banwana hai."];
     if (val("planPlotSize")) lines.push("Plot size: " + val("planPlotSize"));
@@ -50,7 +52,9 @@ function bindPlanForm() {
     if (val("planCity")) lines.push("City: " + val("planCity"));
     if (val("planName")) lines.push("Name: " + val("planName"));
     if (val("planNotes")) lines.push("Note: " + val("planNotes"));
-    planBtn.href = "https://wa.me/917710788800?text=" + encodeURIComponent(lines.join("\n"));
+    // Store the private prefill in a closure, not in a DOM link URL that
+    // could be picked up by automatic outbound-link measurement.
+    planHref = "https://wa.me/917710788800?text=" + encodeURIComponent(lines.join("\n"));
   };
   ["planPlotSize", "planFacing", "planFloors", "planType", "planRooms", "planCity", "planName", "planNotes"]
     .forEach((id) => {
@@ -58,6 +62,13 @@ function bindPlanForm() {
       if (el) { el.addEventListener("input", refresh); el.addEventListener("change", refresh); }
     });
   refresh();
+  planBtn.disabled = false;
+  planBtn.removeAttribute("aria-disabled");
+  planBtn.addEventListener("click", () => {
+    if (!planHref) return;
+    trackIntent("click_whatsapp");
+    window.open(planHref, "_blank", "noopener,noreferrer");
+  });
 }
 
 
@@ -137,8 +148,14 @@ function bindCompassForPage() {
 
 function bindFinder(){
 const form=document.getElementById('finderForm');if(form && !form.dataset.evBound){form.dataset.evBound="1";form.querySelector("[type=submit]").disabled=false;const result=document.getElementById('finderResult'),error=document.getElementById('formError');let lastData=null;
-function recommend(d){const h=document.documentElement.lang==='hi-Latn';let r=d.property==='New home / plot'?['New Home Vastu Map','Naye ghar ka Vastu map','Start with your plot size, facing and floor requirements.']:d.property==='Shop / office / factory'?['Business Space Vastu Check','Business space ka Vastu check','Share your business layout and the main concern.']:d.property==='Interiors'?['Interior Design Consultation','Interior design consultation','Share your existing layout and design priorities.']:['Built Home Vastu Check','Bane hue ghar ka Vastu check','Share your map and photos for the consultant to review.'];document.getElementById('recommendation').textContent=h?r[1]:r[0];document.getElementById('resultText').textContent=r[2]+' Final scope and fee will be confirmed by the consultant.';const msg='Hello EcoVastu Spaces, I would like a consultation.\n\nProperty: '+d.property+'\nLocation: '+d.location+'\nStage: '+d.stage+'\nConcern: '+d.concern+'\nTimeline: '+d.timeline+'\nMap available: '+d.map+'\nPreference: '+d.mode+'\nSuggested service: '+r[0];document.getElementById('summary').textContent=msg;document.getElementById('finderWhatsApp').href='https://wa.me/917710788800?text='+encodeURIComponent(msg);document.getElementById('finderWhatsApp').removeAttribute('aria-disabled');result.hidden=false}
-form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity()){error.textContent='Please complete the required fields.';return}error.textContent='';lastData=Object.fromEntries(new FormData(form));recommend(lastData);result.scrollIntoView({behavior:'smooth',block:'nearest'})});document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{if(lastData)recommend(lastData)}))}
+let started=false,briefReady=false,finderHref="";
+const whatsappButton=document.getElementById("finderWhatsApp");
+whatsappButton.addEventListener("click",()=>{if(!finderHref)return;trackIntent("click_whatsapp");window.open(finderHref,"_blank","noopener,noreferrer")});
+const markStart=()=>{if(!started){started=true;trackIntent("consultation_start")}};
+form.addEventListener("input",markStart);
+form.addEventListener("change",markStart);
+function recommend(d){const h=document.documentElement.lang==='hi-Latn';let r=d.property==='New home / plot'?['New Home Vastu Map','Naye ghar ka Vastu map','Start with your plot size, facing and floor requirements.']:d.property==='Shop / office / factory'?['Business Space Vastu Check','Business space ka Vastu check','Share your business layout and the main concern.']:d.property==='Interiors'?['Interior Design Consultation','Interior design consultation','Share your existing layout and design priorities.']:['Built Home Vastu Check','Bane hue ghar ka Vastu check','Share your map and photos for the consultant to review.'];document.getElementById('recommendation').textContent=h?r[1]:r[0];document.getElementById('resultText').textContent=r[2]+' Final scope and fee will be confirmed by the consultant.';const msg='Hello EcoVastu Spaces, I would like a consultation.\n\nProperty: '+d.property+'\nLocation: '+d.location+'\nStage: '+d.stage+'\nConcern: '+d.concern+'\nTimeline: '+d.timeline+'\nMap available: '+d.map+'\nPreference: '+d.mode+'\nSuggested service: '+r[0];document.getElementById('summary').textContent=msg;finderHref='https://wa.me/917710788800?text='+encodeURIComponent(msg);whatsappButton.disabled=false;whatsappButton.removeAttribute('aria-disabled');result.hidden=false}
+form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity()){error.textContent='Please complete the required fields.';return}error.textContent='';markStart();lastData=Object.fromEntries(new FormData(form));recommend(lastData);if(!briefReady){briefReady=true;trackIntent('consultation_brief_ready')}result.scrollIntoView({behavior:'smooth',block:'nearest'})});document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{if(lastData)recommend(lastData)}))}
 
 }
 
@@ -177,6 +194,15 @@ export default function SiteEffects() {
       e.preventDefault();
       router.push(url.pathname + url.search + url.hash);
     };
+    // Capture contact intent before routing/default navigation, including
+    // target=_blank WhatsApp links. Never send the href or link/form contents.
+    const onContactClick = (event) => {
+      const anchor = event.target.closest?.("a[href]");
+      if (!anchor || anchor.getAttribute("aria-disabled") === "true") return;
+      const name = contactIntent(anchor.getAttribute("href"));
+      if (name) trackIntent(name);
+    };
+    document.addEventListener("click", onContactClick, true);
     document.addEventListener("click", onClick);
     const prefetchMain = () => {
       ["/", "/services", "/areas", "/blog", "/stories", "/reviews", "/faq", "/about", "/contact", "/plan", "/compass"]
@@ -186,6 +212,7 @@ export default function SiteEffects() {
     if ("requestIdleCallback" in window) idleId = window.requestIdleCallback(prefetchMain, { timeout: 3000 });
     else idleId = setTimeout(prefetchMain, 1200);
     return () => {
+      document.removeEventListener("click", onContactClick, true);
       document.removeEventListener("click", onClick);
       if ("cancelIdleCallback" in window) window.cancelIdleCallback(idleId);
       else clearTimeout(idleId);
