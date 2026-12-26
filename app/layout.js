@@ -60,9 +60,7 @@ export default function RootLayout({ children }) {
       <head>
         <meta name="color-scheme" content="only light" />
         <script src="/appearance.js?v=15-light"></script>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet" />
+        <link rel="preload" href="/assets/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       </head>
       <body>
         <SiteEffects />
