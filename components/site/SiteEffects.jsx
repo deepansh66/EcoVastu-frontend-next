@@ -26,7 +26,7 @@ function setLang(lang) {
     const v = n.getAttribute(lang === "hi" ? "data-alt-hi" : "data-alt-en");
     if (v !== null) n.alt = v;
   });
-  document.documentElement.lang = lang === "hi" ? "hi" : "en";
+  document.documentElement.lang = lang === "hi" ? "hi-Latn" : "en";
   document.querySelectorAll(".lang-btn").forEach((b) => {
     const on = b.getAttribute("data-lang") === lang;
     b.classList.toggle("on", on);
@@ -135,6 +135,13 @@ function bindCompassForPage() {
   }
 }
 
+function bindFinder(){
+const form=document.getElementById('finderForm');if(form && !form.dataset.evBound){form.dataset.evBound="1";form.querySelector("[type=submit]").disabled=false;const result=document.getElementById('finderResult'),error=document.getElementById('formError');let lastData=null;
+function recommend(d){const h=document.documentElement.lang==='hi-Latn';let r=d.property==='New home / plot'?['New Home Vastu Map','Naye ghar ka Vastu map','Start with your plot size, facing and floor requirements.']:d.property==='Shop / office / factory'?['Business Space Vastu Check','Business space ka Vastu check','Share your business layout and the main concern.']:d.property==='Interiors'?['Interior Design Consultation','Interior design consultation','Share your existing layout and design priorities.']:['Built Home Vastu Check','Bane hue ghar ka Vastu check','Share your map and photos for the consultant to review.'];document.getElementById('recommendation').textContent=h?r[1]:r[0];document.getElementById('resultText').textContent=r[2]+' Final scope and fee will be confirmed by the consultant.';const msg='Hello EcoVastu Spaces, I would like a consultation.\n\nProperty: '+d.property+'\nLocation: '+d.location+'\nStage: '+d.stage+'\nConcern: '+d.concern+'\nTimeline: '+d.timeline+'\nMap available: '+d.map+'\nPreference: '+d.mode+'\nSuggested service: '+r[0];document.getElementById('summary').textContent=msg;document.getElementById('finderWhatsApp').href='https://wa.me/917710788800?text='+encodeURIComponent(msg);document.getElementById('finderWhatsApp').removeAttribute('aria-disabled');result.hidden=false}
+form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity()){error.textContent='Please complete the required fields.';return}error.textContent='';lastData=Object.fromEntries(new FormData(form));recommend(lastData);result.scrollIntoView({behavior:'smooth',block:'nearest'})});document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{if(lastData)recommend(lastData)}))}
+
+}
+
 export default function SiteEffects() {
   const pathname = usePathname();
   const router = useRouter();
@@ -192,6 +199,7 @@ export default function SiteEffects() {
       menuBtn.addEventListener("click", () => {
         const open = nav.classList.toggle("open");
         menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        menuBtn.setAttribute("aria-label",open?"Close menu":"Open menu");
       });
     }
     document.querySelectorAll(".lang-btn").forEach((b) => {
@@ -202,17 +210,20 @@ export default function SiteEffects() {
     // Fresh navigation: close the mobile menu, mark the active nav link,
     // re-apply the stored language to the newly rendered page, bind the
     // plan form when it is present.
-    if (nav) nav.classList.remove("open");
+    if (nav) { nav.classList.remove("open"); nav.querySelectorAll("a").forEach(a=>{a.onclick=()=>{nav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false")}}); }
     if (menuBtn) menuBtn.setAttribute("aria-expanded", "false");
     const active = pathname === "/"
       ? "home"
       : (NAV_FOR_PATH.find(([p]) => pathname === p || pathname.startsWith(p + "/")) || [])[1];
-    document.querySelectorAll("nav.links a[data-nav]").forEach((a) => {
-      a.classList.toggle("on", a.getAttribute("data-nav") === active);
+    document.querySelectorAll("#mainNav a, .desktop-links a").forEach((a) => {
+      const href = a.getAttribute("href");
+      if (href === pathname || (href !== "/" && !href.includes("#") && pathname.startsWith(href + "/"))) a.setAttribute("aria-current", "page");
+      else a.removeAttribute("aria-current");
     });
     bindCompassForPage();
     setLang(storedLang());
     bindPlanForm();
+    bindFinder();
   }, [pathname]);
   return null;
 }

@@ -1,4 +1,5 @@
-import "./preview.css";
+import "./approved-legacy.css";
+import "./approved.css";
 // Self-hosted fonts via Fontsource (npm) — the woff2 files ship with the
 // packages, so the build needs no Google Fonts network access. The @font-face
 // family names match the CSS font-family names ("Playfair Display",
@@ -51,15 +52,17 @@ export const viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f0de" },
-    { media: "(prefers-color-scheme: dark)", color: "#141413" },
+    { media: "(prefers-color-scheme: light)", color: "#f8f5ed" },
+    { media: "(prefers-color-scheme: dark)", color: "#1d2a22" },
   ],
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <meta name="color-scheme" content="light dark" />
+        <script src="/appearance.js?v=14a"></script>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet" />
@@ -69,12 +72,6 @@ export default function RootLayout({ children }) {
         <SiteHeader />
         <main id="main-content">{children}</main>
         <SiteFooter />
-        {/* Language toggle fallback: delegated click, works even if React hydration is delayed/blocked */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){function setLang(lang){document.querySelectorAll("[data-en],[data-hi]").forEach(function(n){var v=n.getAttribute(lang==="hi"?"data-hi":"data-en");if(v!==null)n.innerHTML=v;});document.querySelectorAll("img[data-alt-en]").forEach(function(n){var v=n.getAttribute(lang==="hi"?"data-alt-hi":"data-alt-en");if(v!==null)n.alt=v;});document.documentElement.lang=lang==="hi"?"hi":"en";document.querySelectorAll(".lang-btn").forEach(function(b){var on=b.getAttribute("data-lang")===lang;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on?"true":"false");});try{localStorage.setItem("ecovastu-lang",lang);}catch(e){}}document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".lang-btn");if(b)setLang(b.getAttribute("data-lang"));});function apply(){try{setLang(localStorage.getItem("ecovastu-lang")||"en");}catch(e){}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",apply);else apply();})();`,
-          }}
-        />
         {/* Google Analytics 4 — loaded after page load so it never delays LCP */}
         <script
           dangerouslySetInnerHTML={{
