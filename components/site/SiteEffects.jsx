@@ -201,6 +201,10 @@ export default function SiteEffects() {
       if (!anchor || anchor.getAttribute("aria-disabled") === "true") return;
       const name = contactIntent(anchor.getAttribute("href"));
       if (name) trackIntent(name);
+      if (name && window.location.pathname === "/blog/west-facing-property") {
+        const events = {checklist_top:"west_checklist_click", construction:"west_construction_click", flat_comparison:"west_flat_comparison_click", article_end:"west_consultation_click", article_call:"west_call_click"};
+        if (events[anchor.dataset.cta]) trackIntent(events[anchor.dataset.cta]);
+      }
     };
     document.addEventListener("click", onContactClick, true);
     document.addEventListener("click", onClick);
